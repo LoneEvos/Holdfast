@@ -1,0 +1,29 @@
+<!doctype html><meta charset=utf-8><title>render</title><body style="margin:0;background:#222"><canvas id=c style="max-width:100vw;max-height:100vh"></canvas><script type=module>
+const gl=c.getContext("webgl2",{preserveDrawingBuffer:true,powerPreference:"high-performance"}); gl.getExtension("EXT_color_buffer_float"); const par=gl.getExtension("KHR_parallel_shader_compile");
+const VS=`#version 300 es
+void main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.-1.,0,1);}`;
+const SHOW=`#version 300 es
+precision highp float;uniform sampler2D t;out vec4 o;
+vec3 f(vec3 x){return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.);}
+void main(){vec4 a=texelFetch(t,ivec2(gl_FragCoord.xy),0);vec3 x=a.rgb/max(a.a,1.);x=f(x*.60);o=vec4(pow(x,vec3(1./2.2)),1);}`;
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function prog(fs){const p=gl.createProgram();for(const [t,s] of [[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,fs]]){const h=gl.createShader(t);gl.shaderSource(h,s);gl.compileShader(h);gl.attachShader(p,h);p["s"+t]=h}gl.linkProgram(p);if(par)while(!gl.getProgramParameter(p,par.COMPLETION_STATUS_KHR))await sleep(100);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(p)+gl.getShaderInfoLog(p["s"+gl.FRAGMENT_SHADER]));return p}
+const show=await prog(SHOW);
+window.S={};
+window.render=async(name,scene,W,H,spp)=>{const T0=performance.now();S[name]="compiling";try{
+ const src=(await(await fetch(new URLSearchParams(location.search).get("s")??"scene.glsl")).text()).replace("precision highp int;","precision highp int;\n#define SCENE "+scene);
+ const p=await prog(src);S[name]="compiled "+Math.round(performance.now()-T0);c.width=W;c.height=H;
+ const mk=()=>{const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texStorage2D(gl.TEXTURE_2D,1,gl.RGBA32F,W,H);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.NEAREST);const f=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,f);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,t,0);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);return{t,f}};
+ let a=mk(),b=mk();gl.viewport(0,0,W,H);let Q=+(new URLSearchParams(location.search).get('t')??100);const px=new Float32Array(4);
+ for(let i=0;i<spp;i++){gl.useProgram(p);gl.uniform1i(gl.getUniformLocation(p,"frame"),i+1000*+(new URLSearchParams(location.search).get("k")??0));gl.uniform1i(gl.getUniformLocation(p,"zero"),0);gl.uniform2f(gl.getUniformLocation(p,"res"),W,H);gl.bindTexture(gl.TEXTURE_2D,a.t);gl.bindFramebuffer(gl.FRAMEBUFFER,b.f);gl.enable(gl.SCISSOR_TEST);
+  for(let y=0;y<H;y+=Q)for(let x=0;x<W;x+=Q){gl.scissor(x,y,Q,Q);gl.drawArrays(gl.TRIANGLES,0,3);gl.readPixels(x,y,1,1,gl.RGBA,gl.FLOAT,px)}
+  if(gl.isContextLost())throw new Error('context lost at sample '+i);
+  gl.disable(gl.SCISSOR_TEST);[a,b]=[b,a];if(i%2==1){S[name]=`${i+1}/${spp} ${Math.round(performance.now()-T0)}ms`;if(i%16==15)draw();await sleep(0)}}
+ function draw(){gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.useProgram(show);gl.bindTexture(gl.TEXTURE_2D,a.t);gl.drawArrays(gl.TRIANGLES,0,3)}
+ draw();const blob=await new Promise(r=>c.toBlob(r));await fetch("/save?name="+name+".png",{method:"POST",body:blob});for(const x of[a,b]){gl.deleteTexture(x.t);gl.deleteFramebuffer(x.f)}gl.deleteProgram(p);S[name]="done "+Math.round(performance.now()-T0)}catch(e){S[name]="ERR "+e.message.slice(0,900)}};
+window.wait=async ms=>{const t=Date.now();while(S.all!=="done"&&Date.now()-t<ms)await sleep(100);return JSON.stringify(S)};
+window.queue=async l=>{S.all="";for(const x of l)await render(...x);S.all="done"};
+window.ready=true;
+const job=new URLSearchParams(location.search).get("q");
+if(job){const t=setInterval(()=>fetch("/save?name=_status"+(new URLSearchParams(location.search).get("id")??"")+".json",{method:"POST",body:JSON.stringify(S)}),500);await queue(JSON.parse(job));clearInterval(t);await fetch("/save?name=_status"+(new URLSearchParams(location.search).get("id")??"")+".json",{method:"POST",body:JSON.stringify(S)})}
+</script>

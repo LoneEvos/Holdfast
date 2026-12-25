@@ -109,6 +109,6 @@ export function testPage(band) {
         ["It never hides a stopped run", "A run that fails says so, and lists the deliveries to look at by hand."],
         ["It never contacts anyone", "No message goes to a customer or a supplier. Telling people is left to people."])),
     el("section", {}, el("h2", {}, "Built with"),
-      el("p", { className: "lede" }, "Recalls from the U.S. FDA and openFDA. AI by Google Gemini, with open models at Groq as backup. Runs on Cloudflare Workers, Workflows and D1. Typeface Geist, icons by Phosphor.")),
+      el("p", { className: "lede" }, "Recalls from the U.S. FDA and openFDA. AI by Google Gemini, with open models at Groq as backup. Runs on Cloudflare Workers, Workflows and D1. Typeface Geist, icons by Phosphor. The food pictures are drawn by our own code and show no real brands.")),
   ];
 }

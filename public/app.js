@@ -1,5 +1,6 @@
 import { ago, count, date, el, icon, post, quote, step, tag } from "./dom.js";
 import { codeForm, given } from "./label.js";
+import { free, picture } from "./shelf.js";
 import { testPage } from "./test.js";
 
 const main = document.getElementById("main");
@@ -75,13 +76,18 @@ const decided = (c, l) => {
 
 // --- Home ----------------------------------------------------------------------------------------------------------
 
-const ticket = (c, l, verdict) =>
-  el("article", { className: `ticket ${verdict}` },
-    el("p", { className: "stamp" }, icon(verdict === "hold" ? "hand-palm" : "warning"), verdict === "hold" ? "Hold" : "Check", el("small", {}, verdict === "hold" ? "Do not use" : "Do not use yet")),
+const STAMP = { hold: ["hand-palm", "Hold", "Do not use"], check: ["warning", "Check", "Do not use yet"], released: ["check", "Released", "By a person"], removed: ["x", "Taken out", "By a person"] };
+
+/** The food on the shelf behind the strips, and its ticket on the shelf edge. The strips part when a person ends the hold. */
+const ticket = (c, l, verdict) => {
+  const [sign, word, order] = STAMP[l.decision?.action ?? verdict];
+  return el("article", { className: `ticket ${open(l) ? verdict : "over"}` }, picture(`home ${c.id}`, l, open(l)),
+    el("p", { className: "stamp" }, icon(sign), word, el("small", {}, order)),
     el("h2", {}, name(l)),
     el("dl", {}, el("dt", {}, "Size"), el("dd", {}, l.size), el("dt", {}, "Received"), el("dd", {}, date(l.received)), el("dt", {}, "Code"), el("dd", { className: "mono" }, l.label?.code ?? l.code ?? "Not known")),
     el("p", { className: "why" }, `${c.hazard.replace(/\.$/, "")}.`, l.heldEarlier && " Also held by another recall."),
-    l.askedCode && verdict === "check" ? link("/label", "Check this label", "button") : link(`/recall/${c.id}`, "See the proof", "button plain"));
+    open(l) && l.askedCode && verdict === "check" ? link("/label", "Check this label", "button") : link(`/recall/${c.id}`, "See the proof", "button plain"));
+};
 
 /** Every dish that contains a held delivery, with the batches made since it arrived. */
 function dishes(cases) {
@@ -105,7 +111,7 @@ const source = (s) =>
 const STATUS = { new: "Waiting for its turn", open: "Being checked now", done: "", failed: "Stopped before it finished. A person should read this notice" };
 
 function home(d) {
-  const all = d.cases.flatMap((c) => [...c.hold.map((l) => [c, l, "hold"]), ...c.check.map((l) => [c, l, "check"])]);
+  const all = ["hold", "check"].flatMap((v) => d.cases.flatMap((c) => c[v].map((l) => [c, l, v])));
   const live = all.filter(([, l]) => open(l));
   const ids = (v) => new Set(live.filter((x) => x[2] === v).map(([, l]) => l.id)).size;
   const [held, check] = [ids("hold"), ids("check")];
@@ -117,8 +123,8 @@ function home(d) {
   const menu = dishes(d.cases);
   const done = all.filter(([, l]) => !open(l));
   return [
-    live.length > 0
-      ? el("div", { className: "tickets" }, ...live.map((x) => ticket(...x)))
+    all.length > 0 // a decided delivery keeps its place, so everyone sees what happened to it
+      ? el("div", { className: "tickets" }, ...all.map((x) => ticket(...x)), ...Array.from({ length: (4 - (all.length % 4)) % 4 }, free))
       : el("div", { className: "tickets" }, el("p", { className: "ticket none" }, `No match found in the records supplied, for ${count(d.clear.count, "recall")} checked so far.`)),
     menu.length > 0 && section("Take these off the menu",
       el("p", { className: "lede" }, "Every dish that contains one of these deliveries, also through a dip or a dough, and the batches made since it arrived."),
@@ -275,14 +281,12 @@ document.addEventListener("click", (e) => {
   show();
 });
 function show() {
-  document.body.classList.remove("first");
   render();
   scrollTo(0, 0);
   hero.querySelector("h1").focus({ preventScroll: true });
 }
 addEventListener("popstate", show);
 
-document.body.classList.add("first"); // tickets drop from the rail only when the app opens
 render();
 const refresh = async () => setTimeout(refresh, await load());
 refresh();
