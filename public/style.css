@@ -1,0 +1,10 @@
+/* Plain on purpose: the real screens are Tuesday's job. */
+body { font: 16px/1.5 system-ui, sans-serif; margin: 0; }
+main { max-width: 820px; margin: 2rem auto; padding: 0 1rem; }
+/* 16px text stops phones from zooming in; 44px is a comfortable finger target. */
+.code fieldset { margin: .75rem 0; border: 1px solid #767676; }
+.code label { display: block; margin: .5rem 0; }
+.code textarea, .code input { display: block; box-sizing: border-box; width: 100%; font: inherit; }
+.code textarea { font-family: ui-monospace, monospace; }
+.code button, .code input { min-height: 44px; }
+.code button { font: inherit; padding: .5rem 1rem; }

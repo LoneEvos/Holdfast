@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pullback",
+  "main": "worker.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "directory": "./public" },
+  "d1_databases": [{ "binding": "DB", "database_name": "pullback", "database_id": "e7160d6e-db7e-43b0-9fcd-fc0cf21e6900" }],
+  "workflows": [{ "name": "pullback-recall", "binding": "RECALL", "class_name": "RecallWorkflow" }],
+  "triggers": { "crons": ["*/30 * * * *"] },
+  "vars": {
+    "OPENFDA_URL": "https://api.fda.gov/food/enforcement.json",
+    // Both protect the free AI allowance: a run reads one notice (1 to 3 of 500 requests a day) and takes up to about 30 of 3,000 workflow steps.
+    // Automatic runs stop first, so visitors always have some left.
+    "RUNS_PER_DAY": "60",
+    "AUTO_RUNS_PER_DAY": "40",
+    "PHOTOS_PER_DAY": "50"
+  },
+  "observability": { "enabled": true }
+}

@@ -1,0 +1,2332 @@
+{
+ "set": "dev",
+ "label": "run2",
+ "started": "2026-12-25T16:01:06.757Z",
+ "code": "c4844b34cb89",
+ "data": "60f1909b9a28",
+ "requests": {
+  "generativelanguage.googleapis.com/decisions 200": 118,
+  "generativelanguage.googleapis.com/decisions 429": 1
+ },
+ "reads": {
+  "ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible": {
+   "facts": {
+    "hazard": "Potential for Clostridium botulinum contamination",
+    "products": [
+     {
+      "brand": "Ballerina Farm",
+      "product": "Tomato Relish",
+      "size": "16 oz",
+      "codes": [],
+      "quote": "Ballerina Farm of Kamas, Utah is voluntarily recalling all jars of Ballerina Farm Tomato Relish",
+      "printed": "Ballerina Farm of Kamas, Utah is voluntarily recalling all jars of Ballerina Farm Tomato Relish and Chunky Pear & Apple Sauce because they have the potential to be contaminated with Clostridium botulinum , a bacterium that can cause life-threatening illness or death. Consumers are warned not to use these products even if the jar and food do not look or smell spoiled."
+     },
+     {
+      "brand": "Ballerina Farm",
+      "product": "Chunky Pear & Apple Sauce",
+      "size": "16 oz",
+      "codes": [],
+      "quote": "Chunky Pear & Apple Sauce",
+      "printed": "Ballerina Farm of Kamas, Utah is voluntarily recalling all jars of Ballerina Farm Tomato Relish and Chunky Pear & Apple Sauce because they have the potential to be contaminated with Clostridium botulinum , a bacterium that can cause life-threatening illness or death. Consumers are warned not to use these products even if the jar and food do not look or smell spoiled."
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 4705
+  },
+  "church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg": {
+   "facts": {
+    "hazard": "Undeclared eggs",
+    "products": [
+     {
+      "brand": "Church Brothers Farms",
+      "product": "Little Gems Salad Kit, Champagne",
+      "size": "8.4 oz plastic bag",
+      "codes": [
+       "N345-CB17262-16A-G",
+       "N345-CB17262-16B-G",
+       "12/27/2026"
+      ],
+      "quote": "Little Gems Salad Kit, Champagne",
+      "printed": "Little Gems Salad Kit, Champagne 8.4 oz plastic bag | Little Gem lettuce blend, golden figs, feta cheese, sourdough crumbles, Champagne dressing | N345-CB17262-16A-G* N345-CB17262-16B-G* | 12/27/2026* *Can be found in upper right-hand corner of the package |"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 4299
+  },
+  "gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due": {
+   "facts": {
+    "hazard": "May contain cherry pits, presenting choking or dental injury risk",
+    "products": [
+     {
+      "brand": "GoMacro",
+      "product": "Cherries + Berries MacroBar",
+      "size": "2 oz",
+      "codes": [
+       "Lot 7099",
+       "Best by June 5, 2027",
+       "Lot 1163",
+       "Best by June 12, 2027",
+       "Lot 7130",
+       "Best by July 9, 2027",
+       "Lot 7146",
+       "Best by July 29, 2027"
+      ],
+      "quote": "Product: Cherries + Berries MacroBar, Net Weight 2oz",
+      "printed": "Lot Numbers Affected + Best by Dates: Lot 7099 - Best by June 5, 2027"
+     },
+     {
+      "brand": "GoMacro",
+      "product": "Breakfast Variety Pack",
+      "size": "",
+      "codes": [
+       "Lot 7148",
+       "Best by March 6, 2027",
+       "Lot 7149",
+       "Best by June 3, 2027",
+       "Lot 7150",
+       "Best by June 3, 2027",
+       "Lot 7151",
+       "Best by June 13, 2027",
+       "Lot 7152",
+       "Best by June 13, 2027"
+      ],
+      "quote": "Product: Breakfast Variety Pack",
+      "printed": "Lot Numbers Affected + Best by Dates: Lot 7148 - Best by March 6, 2027"
+     }
+    ]
+   },
+   "provider": "openai/gpt-oss-120b",
+   "ms": 4086
+  },
+  "kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils": {
+   "facts": {
+    "hazard": "Undeclared milk present, may cause allergic reaction",
+    "products": [
+     {
+      "brand": "Klein’s",
+      "product": "Chocolate Lentils",
+      "size": "6/10oz.",
+      "codes": [
+       "88220",
+       "EXP 08/03/27"
+      ],
+      "quote": "88220- Chocolate Lentils 6/10oz. | EXP 08/03/27 |",
+      "printed": "88220- Chocolate Lentils 6/10oz. | EXP 08/03/27 |"
+     },
+     {
+      "brand": "Klein’s",
+      "product": "Chocolate Mini Lentils",
+      "size": "6/10oz.",
+      "codes": [
+       "88221",
+       "EXP 01/02/28"
+      ],
+      "quote": "88221- Chocolate Mini Lentils 6/10oz. | EXP 01/02/28 |",
+      "printed": "88221- Chocolate Mini Lentils 6/10oz. | EXP 01/02/28 |"
+     },
+     {
+      "brand": "Klein’s",
+      "product": "Mint Chocolate Lentils",
+      "size": "6/10oz.",
+      "codes": [
+       "88222",
+       "EXP 07/01/27"
+      ],
+      "quote": "88222- Mint Chocolate Lentils 6/10oz | EXP 07/01/27 |",
+      "printed": "88222- Mint Chocolate Lentils 6/10oz | EXP 07/01/27 |"
+     },
+     {
+      "brand": "Klein’s",
+      "product": "Mini Mint Chocolate Lentils",
+      "size": "6/10oz.",
+      "codes": [
+       "88223",
+       "EXP 05/14/27"
+      ],
+      "quote": "88223- Mini Mint Chocolate Lentils 6/10oz | EXP 05/14/27 |",
+      "printed": "88223- Mini Mint Chocolate Lentils 6/10oz | EXP 05/14/27 |"
+     },
+     {
+      "brand": "Klein’s",
+      "product": "Mini Mocha & Coffee Lentils",
+      "size": "#44",
+      "codes": [
+       "987",
+       "LOT #98701524"
+      ],
+      "quote": "987- Mini Mocha & Coffee Lentils #44 | LOT #98701524 |",
+      "printed": "987- Mini Mocha & Coffee Lentils #44 | LOT #98701524 |"
+     },
+     {
+      "brand": "Klein’s",
+      "product": "Mocha & Coffee Lentils",
+      "size": "#44",
+      "codes": [
+       "984",
+       "LOT #17526"
+      ],
+      "quote": "984- Mocha & Coffee Lentils #44 | LOT #17526 |",
+      "printed": "984- Mocha & Coffee Lentils #44 | LOT #17526 |"
+     },
+     {
+      "brand": "Klein’s",
+      "product": "Chocolate Mini Mint Lentils",
+      "size": "#44",
+      "codes": [
+       "986",
+       "LOT #17426"
+      ],
+      "quote": "986- Chocolate Mini Mint Lentils #44 | Lot #17426 |",
+      "printed": "986- Chocolate Mini Mint Lentils #44 | Lot #17426 |"
+     },
+     {
+      "brand": "Klein’s",
+      "product": "Chocolate Mint Lentils",
+      "size": "#44",
+      "codes": [
+       "983",
+       "LOT #15525",
+       "LOT #17426"
+      ],
+      "quote": "983- Chocolate Mint Lentils #44 | LOT #15525 |",
+      "printed": "983- Chocolate Mint Lentils #44 | Lot #15525 |"
+     },
+     {
+      "brand": "Klein’s",
+      "product": "Chocolate Mini Lentils",
+      "size": "#44",
+      "codes": [
+       "985",
+       "LOT #17426"
+      ],
+      "quote": "985- Chocolate Mini Lentils #44 | Lot #17426 |",
+      "printed": "985- Chocolate Mini Lentils #44 | Lot #17426 |"
+     },
+     {
+      "brand": "Klein’s",
+      "product": "Chocolate Lentils",
+      "size": "#44",
+      "codes": [
+       "980",
+       "LOT #17326",
+       "LOT #15525"
+      ],
+      "quote": "980- Chocolate Lentils #44 | Lot #17326 |",
+      "printed": "980- Chocolate Lentils #44 | Lot #17326 |"
+     }
+    ]
+   },
+   "provider": "openai/gpt-oss-120b",
+   "ms": 2524
+  },
+  "mondelez-global-llc-conducts-limited-voluntary-recall-1-sku-ritz-peanut-butter-cracker-sandwiches": {
+   "facts": {
+    "hazard": "Undeclared peanut allergen risk",
+    "products": [
+     {
+      "brand": "RITZ",
+      "product": "Peanut Butter Cracker Sandwiches",
+      "size": "27.6 oz. RITZ Peanut Butter Cracker Sandwiches - 20 Count (20 x 1.38-oz. 6-pack carton)",
+      "codes": [
+       "8 JAN 26",
+       "15 JAN 26"
+      ],
+      "quote": "RITZ Peanut Butter Cracker Sandwiches",
+      "printed": "27.6 oz. RITZ Peanut Butter Cracker Sandwiches - 20 Count (20 x 1.38-oz. 6-pack carton) | 44000 07584 2 | 8 JAN 26 15 Jan 26 “AE” Plant Code Only (located on top of package) | See Image Below |"
+     }
+    ]
+   },
+   "provider": "openai/gpt-oss-120b",
+   "ms": 1133
+  },
+  "openfda-100167": {
+   "facts": {
+    "hazard": "Product may contain glass fragments approximately 5 mm in diameter.",
+    "products": [
+     {
+      "brand": "Vitamin Cottage Natural Food Markets, Inc",
+      "product": "ORGANIC MUNG BEANS",
+      "size": "2lb (907g)",
+      "codes": [
+       "26-160",
+       "26-173",
+       "26- 196",
+       "26-224",
+       "26-258"
+      ],
+      "quote": "ORGANIC MUNG BEANS. 2lb (907g)",
+      "printed": "Product 1: ORGANIC MUNG BEANS. 2lb (907g) - packed in a plastic bag. UPC - 000080112600 Shelf stable. Packaged by Vitamin Cottage Natural Food Markets, Inc. Lakewood, CO 80228 | Codes: Packed On: 26-160, 26-173, 26- 196, 26-224 and 26-258"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 13135
+  },
+  "openfda-97071": {
+   "facts": {
+    "hazard": "Undeclared soy and wheat allergens",
+    "products": [
+     {
+      "brand": "Turkeyfoot Creek Creamery",
+      "product": "Avalanche Artisan Ice Cream",
+      "size": "One Pint (473 ml)",
+      "codes": [],
+      "quote": "Turkeyfoot Creek Creamery Avalanche Artisan Ice Cream, One Pint (473 ml)",
+      "printed": "Product 1: Turkeyfoot Creek Creamery Avalanche Artisan Ice Cream, One Pint (473 ml), packaged individually in a paper carton with paper lid | Codes: All expiration dates (MM/DD/YY; written on bottom of carton)"
+     },
+     {
+      "brand": "Turkeyfoot Creek Creamery",
+      "product": "Chocolate Peanut Butter Artisan Ice Cream",
+      "size": "One Pint (473 ml)",
+      "codes": [],
+      "quote": "Turkeyfoot Creek Creamery Chocolate Peanut Butter Artisan Ice Cream, One Pint (473 ml)",
+      "printed": "Product 2: Turkeyfoot Creek Creamery Chocolate Peanut Butter Artisan Ice Cream, One Pint (473 ml), packaged individually in a paper carton with paper lid | Codes: All expiration dates (MM/DD/YY; written on bottom of carton)"
+     },
+     {
+      "brand": "Turkeyfoot Creek Creamery",
+      "product": "Cacao Brownie Bites Artisan Ice Cream",
+      "size": "One Pint (473 ml)",
+      "codes": [],
+      "quote": "Turkeyfoot Creek Creamery Cacao Brownie Bites Artisan Ice Cream, One Pint (473 ml)",
+      "printed": "Product 3: Turkeyfoot Creek Creamery Cacao Brownie Bites Artisan Ice Cream, One Pint (473 ml), packaged individually in a paper carton with paper lid | Codes: All expiration dates (MM/DD/YY; written on bottom of carton)"
+     },
+     {
+      "brand": "Turkeyfoot Creek Creamery",
+      "product": "Cookies and Cream Artisan Ice Cream",
+      "size": "One Pint (473 ml)",
+      "codes": [],
+      "quote": "Turkeyfoot Creek Creamery Cookies and Cream Artisan Ice Cream, One Pint (473 ml)",
+      "printed": "Product 4: Turkeyfoot Creek Creamery Cookies and Cream Artisan Ice Cream, One Pint (473 ml), packaged individually in a paper carton with paper lid | Codes: All expiration dates (MM/DD/YY; written on bottom of carton)"
+     },
+     {
+      "brand": "Turkeyfoot Creek Creamery",
+      "product": "Cookie Dough Artisan Ice Cream",
+      "size": "One Pint (473 ml)",
+      "codes": [],
+      "quote": "Turkeyfoot Creek Creamery Cookie Dough Artisan Ice Cream, One Pint (473 ml)",
+      "printed": "Product 5: Turkeyfoot Creek Creamery Cookie Dough Artisan Ice Cream, One Pint (473 ml), packaged individually in a paper carton with paper lid | Codes: All expiration dates (MM/DD/YY; written on bottom of carton)"
+     },
+     {
+      "brand": "Turkeyfoot Creek Creamery",
+      "product": "Cacao Artisan Ice Cream",
+      "size": "One Pint (473 ml)",
+      "codes": [],
+      "quote": "Turkeyfoot Creek Creamery Cacao Artisan Ice Cream, One Pint (473 ml)",
+      "printed": "Product 6: Turkeyfoot Creek Creamery Cacao Artisan Ice Cream, One Pint (473 ml), packaged individually in a paper carton with paper lid | Codes: All expiration dates (MM/DD/YY; written on bottom of carton)"
+     },
+     {
+      "brand": "Turkeyfoot Creek Creamery",
+      "product": "Mocha Artisan Ice Cream",
+      "size": "One Pint (473 ml)",
+      "codes": [],
+      "quote": "Turkeyfoot Creek Creamery Mocha Artisan Ice Cream, One Pint (473 ml)",
+      "printed": "Product 7: Turkeyfoot Creek Creamery Mocha Artisan Ice Cream, One Pint (473 ml), packaged individually in a paper carton with paper lid | Codes: All expiration dates (MM/DD/YY; written on bottom of carton)"
+     },
+     {
+      "brand": "Turkeyfoot Creek Creamery",
+      "product": "Cacao Strawberry Artisan Ice Cream",
+      "size": "One Pint (473 ml)",
+      "codes": [],
+      "quote": "Turkeyfoot Creek Creamery Cacao Strawberry Artisan Ice Cream, One Pint (473 ml)",
+      "printed": "Product 8: Turkeyfoot Creek Creamery Cacao Strawberry Artisan Ice Cream, One Pint (473 ml), packaged individually in a paper carton with paper lid | Codes: All expiration dates (MM/DD/YY; written on bottom of carton)"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 9039
+  },
+  "openfda-97632": {
+   "facts": {
+    "hazard": "May have been contaminated with Cesium-137",
+    "products": [
+     {
+      "brand": "",
+      "product": "Shrimp Cocktail Bowl",
+      "size": "7oz",
+      "codes": [
+       "11325-H3A1",
+       "11425-H3A1",
+       "11525-H3A1",
+       "11625-H3A1",
+       "04/22/2027",
+       "04/23/2027",
+       "04/24/2027",
+       "04/25/2027"
+      ],
+      "quote": "Shrimp Cocktail Bowl; 7oz clear plastic retail packaging.",
+      "printed": "Product 1: Shrimp Cocktail Bowl; 7oz clear plastic retail packaging. UPC: 011110622952 Shrimp Cocktail Bowl; 17oz clear plastic retail packaging. UPC: 011110624840 | Codes: 7oz Lot numbers: 11325-H3A1, 11425-H3A1, 11525-H3A1, 11625-H3A1 Best By: 04/22/2027, 04/23/2027, 04/24/2027, 04/25/2027 17oz Lot numbers: 13725-H3A1, 13825-H3A1 Best By: 05/16/2027, 05/17/2027"
+     },
+     {
+      "brand": "",
+      "product": "Shrimp Cocktail Bowl",
+      "size": "17oz",
+      "codes": [
+       "13725-H3A1",
+       "13825-H3A1",
+       "05/16/2027",
+       "05/17/2027"
+      ],
+      "quote": "Shrimp Cocktail Bowl; 17oz clear plastic retail packaging.",
+      "printed": "Product 1: Shrimp Cocktail Bowl; 7oz clear plastic retail packaging. UPC: 011110622952 Shrimp Cocktail Bowl; 17oz clear plastic retail packaging. UPC: 011110624840 | Codes: 7oz Lot numbers: 11325-H3A1, 11425-H3A1, 11525-H3A1, 11625-H3A1 Best By: 04/22/2027, 04/23/2027, 04/24/2027, 04/25/2027 17oz Lot numbers: 13725-H3A1, 13825-H3A1 Best By: 05/16/2027, 05/17/2027"
+     },
+     {
+      "brand": "",
+      "product": "16/25 Frozen Cooked Tail-On Farm Raised Shrimp",
+      "size": "12oz",
+      "codes": [
+       "11925-H3A1",
+       "12025-H3A1",
+       "04/28/2027",
+       "04/29/2027"
+      ],
+      "quote": "16/25 Frozen Cooked Tail-On Farm Raised Shrimp; 12oz clear plastic retail bag.",
+      "printed": "Product 2: 16/25 Frozen Cooked Tail-On Farm Raised Shrimp; 12oz clear plastic retail bag. UPC: 011110649812 51/60 Frozen Cooked Tail-On Farm Raised Shrimp; 32oz clear plastic retail bag. UPC: 011110967015 | Codes: 12oz Lot numbers: 11925-H3A1, 12025-H3A1 Best By: 04/28/2027, 04/29/2027 32oz Lot numbers: 12225-H3A1, 12325-H3A1 Best By: 05/01/2027, 05/02/2027"
+     },
+     {
+      "brand": "",
+      "product": "51/60 Frozen Cooked Tail-On Farm Raised Shrimp",
+      "size": "32oz",
+      "codes": [
+       "12225-H3A1",
+       "12325-H3A1",
+       "05/01/2027",
+       "05/02/2027"
+      ],
+      "quote": "51/60 Frozen Cooked Tail-On Farm Raised Shrimp; 32oz clear plastic retail bag.",
+      "printed": "Product 2: 16/25 Frozen Cooked Tail-On Farm Raised Shrimp; 12oz clear plastic retail bag. UPC: 011110649812 51/60 Frozen Cooked Tail-On Farm Raised Shrimp; 32oz clear plastic retail bag. UPC: 011110967015 | Codes: 12oz Lot numbers: 11925-H3A1, 12025-H3A1 Best By: 04/28/2027, 04/29/2027 32oz Lot numbers: 12225-H3A1, 12325-H3A1 Best By: 05/01/2027, 05/02/2027"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 4372
+  },
+  "openfda-97685": {
+   "facts": {
+    "hazard": "Label claims Soy free but contains Soy ingredient",
+    "products": [
+     {
+      "brand": "Toto",
+      "product": "S'Mores Ooey Gooey Cookie",
+      "size": "2.25 OZ",
+      "codes": [
+       "BB 01.15.26 - 04.27.26"
+      ],
+      "quote": "Toto S'Mores Ooey Gooey Cookie",
+      "printed": "Product 1: Toto S'Mores Ooey Gooey Cookie; Gluten Free & Dairy Free; Net Wt. 2.25 OZ Rear panel: Packed with superfoods; Gluten, Dairy & Soy Free UPC: 860010409398 | Codes: BB 01.15.26 - 04.27.26"
+     }
+    ]
+   },
+   "provider": "openai/gpt-oss-120b",
+   "ms": 949
+  },
+  "openfda-97759": {
+   "facts": {
+    "hazard": "Undeclared pecans present",
+    "products": [
+     {
+      "brand": "Wegmans",
+      "product": "Wegmans Large Ultimate Plain Cheesecake",
+      "size": "Net Wt. 50 oz. (3.13lb) (1.42kg)",
+      "codes": [
+       "Item #37889",
+       "Sell By 9/24-10/01",
+       "Product Purchased between 9/19 and 9/26"
+      ],
+      "quote": "Wegmans Large Ultimate Plain Cheesecake, Net Wt. 50 oz. (3.13lb) (1.42kg)",
+      "printed": "Product 1: Wegmans Large Ultimate Plain Cheesecake, Net Wt. 50 oz. (3.13lb) (1.42kg) | Codes: Item #37889 Sell By 9/24-10/01 Product Purchased between 9/19 and 9/26 UPC Codes: 0-77890-37889-2 OR 037889-XXXXX (Xs are for price)"
+     },
+     {
+      "brand": "Wegmans",
+      "product": "Wegmans Large Ultimate Cherry Topped Cheesecake",
+      "size": "Net Wt. 58 oz. (3.63 lb) (1.64kg)",
+      "codes": [
+       "Item #38135",
+       "Sell By 9/24 - 10/01",
+       "Purchased between 9/19 and 9/26"
+      ],
+      "quote": "Wegmans Large Ultimate Cherry Topped Cheesecake, Net Wt. 58 oz. (3.63 lb) (1.64kg)",
+      "printed": "Product 2: Wegmans Large Ultimate Cherry Topped Cheesecake, Net Wt. 58 oz. (3.63 lb) (1.64kg) | Codes: Item #38135 Sell By 9/24 - 10/01 Purchased between 9/19 and 9/26 UPC Codes: 0-77890-38135-9 OR 038135-XXXXX (Xs are for price)"
+     },
+     {
+      "brand": "Wegmans",
+      "product": "Wegmans Large Ultimate Blueberry Topped Cheesecake",
+      "size": "Net Wt. 58 oz (3.63 lb) (1.64 kg)",
+      "codes": [
+       "Item #38136",
+       "Sell By 9/24 - 10/01",
+       "Product purchase between 9/19 and 9/26"
+      ],
+      "quote": "Wegmans Large Ultimate Blueberry Topped Cheesecake, Net Wt. 58 oz (3.63 lb) (1.64 kg)",
+      "printed": "Product 3: Wegmans Large Ultimate Blueberry Topped Cheesecake, Net Wt. 58 oz (3.63 lb) (1.64 kg) | Codes: Item #38136 Sell By 9/24 - 10/01 Product purchase between 9/19 and 9/26 UPC Codes: 0-77890-38136-6 OR 038136-XXXXX(Xs are for price)"
+     },
+     {
+      "brand": "Wegmans",
+      "product": "Wegmans Large Ultimate Strawberry Topped Cheesecake",
+      "size": "Net Wt. 58 oz. (3.63 lb) (1.64 kg)",
+      "codes": [
+       "Item #51474",
+       "Sell By 9/24 - 10/01",
+       "Purchased between 9/19 and 9/26"
+      ],
+      "quote": "Wegmans Large Ultimate Strawberry Topped Cheesecake, Net Wt. 58 oz. (3.63 lb) (1.64 kg)",
+      "printed": "Product 4: Wegmans Large Ultimate Strawberry Topped Cheesecake, Net Wt. 58 oz. (3.63 lb) (1.64 kg) | Codes: Item #51474 Sell By 9/24 - 10/01 Purchased between 9/19 and 9/26 UPC Codes: 0-77890-51474-0 OR 051474-XXXXX (Xs are price)"
+     },
+     {
+      "brand": "Wegmans",
+      "product": "Wegmans Brulee Cheesecake Large",
+      "size": "Net Wt. 51 oz. (3.19 lb) (1.45kg)",
+      "codes": [
+       "Item #54015",
+       "Sell By 9/24 - 10/01",
+       "Purchased between 9/19 and 9/26"
+      ],
+      "quote": "Wegmans Brulee Cheesecake Large, Net Wt. 51 oz. (3.19 lb) (1.45kg)",
+      "printed": "Product 5: Wegmans Brulee Cheesecake Large, Net Wt. 51 oz. (3.19 lb) (1.45kg) | Codes: Item #54015 Sell By 9/24 - 10/01 Purchased between 9/19 and 9/26 UPC Codes: 0-77890-54015-2 or 054015-XXXXX (Xs are price)"
+     },
+     {
+      "brand": "Wegmans",
+      "product": "Large Ultimate Fresh Fruit Topped Cheesecake",
+      "size": "Net Wt. 55 oz. (3.44 lb) (1.56kg)",
+      "codes": [
+       "Item #38152",
+       "Sell By 9/24 - 10/01",
+       "purchased between 9/19 and 9/26"
+      ],
+      "quote": "Large Ultimate Fresh Fruit Topped Cheesecake, Net Wt. 55 oz. (3.44 lb) (1.56kg)",
+      "printed": "Product 6: Large Ultimate Fresh Fruit Topped Cheesecake, Net Wt. 55 oz. (3.44 lb) (1.56kg) | Codes: Item #38152 Sell By 9/24 - 10/01 purchased between 9/19 and 9/26 UPC Codes: 0-77890-38152-6 OR 038152-XXXXX (Xs are price)"
+     }
+    ]
+   },
+   "provider": "openai/gpt-oss-20b",
+   "ms": 2724
+  },
+  "openfda-97829": {
+   "facts": {
+    "hazard": "Undeclared peanuts present in product",
+    "products": [
+     {
+      "brand": "Jody's Inc.",
+      "product": "CaBOT CREAMERY SEA SALT CARAMEL CHEDDAR SWEET & CHEESY POPCORN",
+      "size": "6.0oz bag",
+      "codes": [
+       "Lot 2519907B1",
+       "BEST IF ENJOYED BY: 07 15 26"
+      ],
+      "quote": "CaBOT CREAMERY SEA SALT CARAMEL CHEDDAR SWEET & CHEESY POPCORN 6.0oz bag",
+      "printed": "Product 1: CaBOT CREAMERY SEA SALT CARAMEL CHEDDAR SWEET & CHEESY POPCORN 6.0oz bag CONTAINS: SOY & MILK UPC 8 50016 94430 6 MANUFACTURED FOR: VERMONT CHEESE PRODUCTS, INC 60 LAKE STREET, SUITE 2A BURLINGTON, VT 05401 | Codes: Lot 2519907B1 BEST IF ENJOYED BY: 07 15 26"
+     }
+    ]
+   },
+   "provider": "openai/gpt-oss-20b",
+   "ms": 1181
+  },
+  "openfda-97959": {
+   "facts": {
+    "hazard": "Contaminated with Clostridium botulinum",
+    "products": [
+     {
+      "brand": "ByHeart",
+      "product": "Whole Nutrition Infant Formula cans",
+      "size": "24 OZ 680 grams",
+      "codes": [
+       "08NOV2023 to 08NOV2025"
+      ],
+      "quote": "ByHeart Whole Nutrition Infant Formula cans 24 OZ 680 grams",
+      "printed": "Product 1: 1. ByHeart Whole Nutrition Infant Formula cans 24 OZ 680 grams; Cans sold in 1 pack, 2 packs, 4 packs, or 6 packs 2. ByHeart Whole Nutrition Infant Formula Anywhere Packs Single Serve Packet 17 grams in packages containing 14 Single Serve Packets | Codes: All batches and codes within expiry Finished Product Quantity 08NOV2023 to 08NOV2025 UPC Codes: Single Can: 8 50044 96800 8; Sams Club 2PK: 00850044968893; Amazon 2PK: 00850044968053; Anywhere pack: 8 50044 96802 2; 1-Count Sample Un"
+     },
+     {
+      "brand": "ByHeart",
+      "product": "Whole Nutrition Infant Formula Anywhere Packs Single Serve Packet",
+      "size": "17 grams in packages containing 14 Single Serve Packets",
+      "codes": [
+       "08NOV2023 to 08NOV2025"
+      ],
+      "quote": "ByHeart Whole Nutrition Infant Formula Anywhere Packs Single Serve Packet 17 grams in packages containing 14 Single Serve Packets",
+      "printed": "Product 1: 1. ByHeart Whole Nutrition Infant Formula cans 24 OZ 680 grams; Cans sold in 1 pack, 2 packs, 4 packs, or 6 packs 2. ByHeart Whole Nutrition Infant Formula Anywhere Packs Single Serve Packet 17 grams in packages containing 14 Single Serve Packets | Codes: All batches and codes within expiry Finished Product Quantity 08NOV2023 to 08NOV2025 UPC Codes: Single Can: 8 50044 96800 8; Sams Club 2PK: 00850044968893; Amazon 2PK: 00850044968053; Anywhere pack: 8 50044 96802 2; 1-Count Sample Un"
+     }
+    ]
+   },
+   "provider": "openai/gpt-oss-20b",
+   "ms": 2131
+  },
+  "openfda-98020": {
+   "facts": {
+    "hazard": "Potential Salmonella contamination.",
+    "products": [
+     {
+      "brand": "American Nuts, LLC",
+      "product": "Dry Roasted Baking Macadamia Nuts, Unsalted Halves Ideal for Baking, Cooking, Salads or Ice Cream",
+      "size": "NET WT 20 OZ (1 LB 4 OZ) 567g",
+      "codes": [
+       "307HMNC25L3"
+      ],
+      "quote": "Dry Roasted Baking Macadamia Nuts, Unsalted Halves Ideal for Baking, Cooking, Salads or Ice Cream",
+      "printed": "Product 1: Dry Roasted Baking Macadamia Nuts, Unsalted Halves Ideal for Baking, Cooking, Salads or Ice Cream; NET WT 20 OZ (1 LB 4 OZ) 567g UPC: 8 60011 44301 8 | Codes: Lot Code: 307HMNC25L3"
+     }
+    ]
+   },
+   "provider": "openai/gpt-oss-20b",
+   "ms": 785
+  },
+  "openfda-98065": {
+   "facts": {
+    "hazard": "Potential Salmonella contamination",
+    "products": [
+     {
+      "brand": "Bell Industries LLC",
+      "product": "Zen Cleanse Blend herbal tea",
+      "size": ".95 oz (27g) pouch",
+      "codes": [
+       "Lot: A8205",
+       "Expiration date: 11/2028"
+      ],
+      "quote": "Zen Cleanse Blend herbal tea; .95 oz (27g) pouch; 18 pouches/box",
+      "printed": "Product 1: Zen Cleanse Blend herbal tea; .95 oz (27g) pouch; 18 pouches/box UPC: 819005011504 | Codes: Lot: A8205 Expiration date: 11/2028"
+     }
+    ]
+   },
+   "provider": "openai/gpt-oss-20b",
+   "ms": 983
+  },
+  "openfda-98335": {
+   "facts": {
+    "hazard": "Potential contamination with Salmonella.",
+    "products": [
+     {
+      "brand": "NAVITAS ORGANICS",
+      "product": "ORGANIC CHIA SEEDS",
+      "size": "NET WT 8 OZ (227g)",
+      "codes": [
+       "W31025283",
+       "Best If Used By: End APR 2027",
+       "W31025286",
+       "Best If Used By: End APR 2027",
+       "W31025287",
+       "Best If Used By: End APR 2027",
+       "W31025311",
+       "Best If Used By: End MAY 2027",
+       "W31025314",
+       "Best If Used By: End MAY 2027",
+       "W31025315",
+       "Best If Used By: End MAY 2027",
+       "W31025316",
+       "Best If Used By: End MAY 2027",
+       "W31025317",
+       "Best If Used By: End MAY 2027"
+      ],
+      "quote": "NAVITAS ORGANICS ORGANIC CHIA SEEDS NET WT 8 OZ (227g)",
+      "printed": "Product 1: NAVITAS ORGANICS ORGANIC CHIA SEEDS NET WT 8 OZ (227g) INGREDIENTS: CERTIFIED ORGANIC CHIA SEED (SALVIA HISPANICA). Product of Mexico/Argentina/Paraguay. Distributed by Navitas Organics Novato, CA USA 94949 UPC: 858847000284 | Codes: W31025283 - Best If Used By: End APR 2027 W31025286 - Best If Used By: End APR 2027 W31025287 - Best If Used By: End APR 2027 W31025311 - Best If Used By: End MAY 2027 W31025314 - Best If Used By: End MAY 2027 W31025315 - Best If Used By: End MAY 2027 W31"
+     }
+    ]
+   },
+   "provider": "openai/gpt-oss-20b",
+   "ms": 1378
+  },
+  "openfda-98375": {
+   "facts": {
+    "hazard": "Undeclared hazelnut allergen.",
+    "products": [
+     {
+      "brand": "Kirkland Signature",
+      "product": "Mini Beignets filled with Caramel",
+      "size": "22CT",
+      "codes": [
+       "Jan 16, 26 - Jan 30, 26",
+       "Jan 19, 26 - Feb 2, 26"
+      ],
+      "quote": "Product 1: Kirkland Signature Costco item #1181272 Mini Beignets filled with Caramel 22CT.",
+      "printed": "Product 1: Kirkland Signature Costco item #1181272 Mini Beignets filled with Caramel 22CT. UPC 000011 812722. Product is packaged in a clear clamshell container. ALLERGENS INFORMATION: CONTAINS WHEAT, EGG, MILK, SOY. Distributed by Costco Wholesale Corp. PO Box 34535 Seattle, WA. | Codes: Pack Dates: Jan 16, 26 - Jan 30, 26 Sell by Dates: Jan 19, 26 - Feb 2, 26"
+     }
+    ]
+   },
+   "provider": "openai/gpt-oss-20b",
+   "ms": 1316
+  },
+  "openfda-98406": {
+   "facts": {
+    "hazard": "Undeclared wheat and milk in pasta and cream ingredients",
+    "products": [
+     {
+      "brand": "Coco's Italian Market",
+      "product": "Heat-n-Eat Fettuccini Alfredo in homemade Alfredo Sauce",
+      "size": "Net Wt. 19 oz. (510g)",
+      "codes": [
+       "993607"
+      ],
+      "quote": "Coco's Italian Market Heat-n-Eat Fettuccini Alfredo in homemade Alfredo Sauce",
+      "printed": "Product 1: Coco's Italian Market Heat-n-Eat Fettuccini Alfredo in homemade Alfredo Sauce, Net Wt. 19 oz. (510g), Keep Frozen, packaged in a microwaveable plastic container, UPC 0680334993607 | Codes: Product Number: 993607; all lot codes within shelf life"
+     },
+     {
+      "brand": "Coco's Italian Market",
+      "product": "Cannoli Making Kit with 6 Cannoli Shells & Cream",
+      "size": "Net Wt. 8 oz. (227g)",
+      "codes": [
+       "9927816"
+      ],
+      "quote": "Coco's Italian Market Cannoli Making Kit with 6 Cannoli Shells & Cream",
+      "printed": "Product 2: Coco's Italian Market Cannoli Making Kit with 6 Cannoli Shells & Cream, Net Wt. 8 oz. (227g), Keep Frozen, packaged in a plastic container, UPC 0680334992716 | Codes: Product Number: 9927816; all lot codes within shelf life"
+     }
+    ]
+   },
+   "provider": "openai/gpt-oss-20b",
+   "ms": 1666
+  },
+  "openfda-98427": {
+   "facts": {
+    "hazard": "Undeclared milk and soy allergens present.",
+    "products": [
+     {
+      "brand": "Juniper Granola, LLC",
+      "product": "Junebar Peanut Chocolate Chip All Natural Snack Bar",
+      "size": "",
+      "codes": [
+       "Lot L1300"
+      ],
+      "quote": "Junebar Peanut Chocolate Chip All Natural Snack Bar",
+      "printed": "Product 1: Junebar Peanut Chocolate Chip All Natural Snack Bar; INGREDIENTS: ORGANIC PEANUT BUTTER, DATE PASTE, ORGANIC BLACK BEANS, ORGANIC SWEET POTATOES, GLUTEN FREE ROLLED OATS, SEMI-SWEET SOY FREE VEGAN SHOCOLATE CHIPS (ORGANIC CANE SUGAR, UNSWEETENED CHOCOLATE, COCOA BUTTER), PEANUTS, OAT FLOUR, VANILLA EXTRACT (VANILLA BEAN EXTRATIVES IN WATER, ALCOHOL), FLAX, CINNAMON, SEA SALT, BAKING POWDER; ALLERGEN WARNING: CONTAINS PEANUTS, TREE NUTS (ALMOND, COCONUT), PRODUCED ON EQUIPMENT ALSO HAN"
+     },
+     {
+      "brand": "Juniper Granola, LLC",
+      "product": "Junebar Chocolate Cherry All Natural Snack Bar",
+      "size": "",
+      "codes": [
+       "Lot L1300"
+      ],
+      "quote": "Junebar Chocolate Cherry All Natural Snack Bar",
+      "printed": "Product 1: Junebar Peanut Chocolate Chip All Natural Snack Bar; INGREDIENTS: ORGANIC PEANUT BUTTER, DATE PASTE, ORGANIC BLACK BEANS, ORGANIC SWEET POTATOES, GLUTEN FREE ROLLED OATS, SEMI-SWEET SOY FREE VEGAN SHOCOLATE CHIPS (ORGANIC CANE SUGAR, UNSWEETENED CHOCOLATE, COCOA BUTTER), PEANUTS, OAT FLOUR, VANILLA EXTRACT (VANILLA BEAN EXTRATIVES IN WATER, ALCOHOL), FLAX, CINNAMON, SEA SALT, BAKING POWDER; ALLERGEN WARNING: CONTAINS PEANUTS, TREE NUTS (ALMOND, COCONUT), PRODUCED ON EQUIPMENT ALSO HAN"
+     }
+    ]
+   },
+   "provider": "openai/gpt-oss-20b",
+   "ms": 1232
+  },
+  "openfda-98808": {
+   "facts": {
+    "hazard": "Undeclared Yellow No. 5 present.",
+    "products": [
+     {
+      "brand": "King Juice Company, Inc.",
+      "product": "Calypso Tropic Tango Lemonade",
+      "size": "16 FL oz (1PT) (473 ML)",
+      "codes": [
+       "All Lot Codes including and prior to 01APR2027"
+      ],
+      "quote": "Product 1: Calypso Tropic Tango Lemonade. 16 FL oz (1PT) (473 ML).",
+      "printed": "Product 1: Calypso Tropic Tango Lemonade. 16 FL oz (1PT) (473 ML). UPC 0 79581-18709 7. Keep Refrigerated After Opening. King Juice Company, Inc., Milwaukee, Wisconsin 53221. | Codes: All Lot Codes including and prior to 01APR2027"
+     }
+    ]
+   },
+   "provider": "openai/gpt-oss-20b",
+   "ms": 1016
+  },
+  "openfda-99479": {
+   "facts": {
+    "hazard": "Possible Salmonella Enteritidis",
+    "products": [
+     {
+      "brand": "Simple Truth",
+      "codes": [
+       "P-1950",
+       "0840962",
+       "Julian Date between 157 and 184",
+       "Best By/Sell By date Between July 20 - August 17, 2026"
+      ],
+      "product": "Natural Cage Free Grain Fed, Medium, 12 Eggs, Net Wt 21 oz (1lb 5oz) 596g",
+      "quote": "Simple Truth, Natural Cage Free Grain Fed, Medium, 12 Eggs, Net Wt 21 oz (1lb 5oz) 596g",
+      "size": "12 Eggs, Net Wt 21 oz (1lb 5oz) 596g",
+      "printed": "Product 1: Grade A Brown In-shell Chicken eggs packaged in the following configurations: 1. Simple Truth, Natural Cage Free Grain Fed, Medium, 12 Eggs, Net Wt 21 oz (1lb 5oz) 596g, UPC 0 11110-87032 0. Distributed by The Kroger Co., Cincinnati, OH 45202. 2. Simple Truth, Natural Cage Free Grain Fed, Large, 12 Eggs, Net Wt 24 oz (1lb 8oz) 681g, UPC 0 11110-79770 4. Distributed by The Kroger Co., Cincinnati, OH 45202. 3. Simple Truth, Natural Cage Free Grain Fed, Large, 18 Eggs, Net Wt 36 oz (2lb "
+     },
+     {
+      "brand": "Simple Truth",
+      "codes": [
+       "P-1950",
+       "0840962",
+       "Julian Date between 157 and 184",
+       "Best By/Sell By date Between July 20 - August 17, 2026"
+      ],
+      "product": "Natural Cage Free Grain Fed, Large, 12 Eggs, Net Wt 24 oz (1lb 8oz) 681g",
+      "quote": "Simple Truth, Natural Cage Free Grain Fed, Large, 12 Eggs, Net Wt 24 oz (1lb 8oz) 681g",
+      "size": "12 Eggs, Net Wt 24 oz (1lb 8oz) 681g",
+      "printed": "Product 1: Grade A Brown In-shell Chicken eggs packaged in the following configurations: 1. Simple Truth, Natural Cage Free Grain Fed, Medium, 12 Eggs, Net Wt 21 oz (1lb 5oz) 596g, UPC 0 11110-87032 0. Distributed by The Kroger Co., Cincinnati, OH 45202. 2. Simple Truth, Natural Cage Free Grain Fed, Large, 12 Eggs, Net Wt 24 oz (1lb 8oz) 681g, UPC 0 11110-79770 4. Distributed by The Kroger Co., Cincinnati, OH 45202. 3. Simple Truth, Natural Cage Free Grain Fed, Large, 18 Eggs, Net Wt 36 oz (2lb "
+     },
+     {
+      "brand": "Simple Truth",
+      "codes": [
+       "P-1950",
+       "0840962",
+       "Julian Date between 157 and 184",
+       "Best By/Sell By date Between July 20 - August 17, 2026"
+      ],
+      "product": "Natural Cage Free Grain Fed, Large, 18 Eggs, Net Wt 36 oz (2lb 4oz) 1,031g",
+      "quote": "Simple Truth, Natural Cage Free Grain Fed, Large, 18 Eggs, Net Wt 36 oz (2lb 4oz) 1,031g",
+      "size": "18 Eggs, Net Wt 36 oz (2lb 4oz) 1,031g",
+      "printed": "Product 1: Grade A Brown In-shell Chicken eggs packaged in the following configurations: 1. Simple Truth, Natural Cage Free Grain Fed, Medium, 12 Eggs, Net Wt 21 oz (1lb 5oz) 596g, UPC 0 11110-87032 0. Distributed by The Kroger Co., Cincinnati, OH 45202. 2. Simple Truth, Natural Cage Free Grain Fed, Large, 12 Eggs, Net Wt 24 oz (1lb 8oz) 681g, UPC 0 11110-79770 4. Distributed by The Kroger Co., Cincinnati, OH 45202. 3. Simple Truth, Natural Cage Free Grain Fed, Large, 18 Eggs, Net Wt 36 oz (2lb "
+     },
+     {
+      "brand": "Simple Truth",
+      "codes": [
+       "P-1950",
+       "0840962",
+       "Julian Date between 157 and 184",
+       "Best By/Sell By date Between July 20 - August 17, 2026"
+      ],
+      "product": "Natural Cage Free Grain Fed, Large, 24 Eggs, Net Wt 48 oz (3lb) 1,360g",
+      "quote": "Simple Truth, Natural Cage Free Grain Fed, Large, 24 Eggs, Net Wt 48 oz (3lb) 1,360g",
+      "size": "24 Eggs, Net Wt 48 oz (3lb) 1,360g",
+      "printed": "Product 1: Grade A Brown In-shell Chicken eggs packaged in the following configurations: 1. Simple Truth, Natural Cage Free Grain Fed, Medium, 12 Eggs, Net Wt 21 oz (1lb 5oz) 596g, UPC 0 11110-87032 0. Distributed by The Kroger Co., Cincinnati, OH 45202. 2. Simple Truth, Natural Cage Free Grain Fed, Large, 12 Eggs, Net Wt 24 oz (1lb 8oz) 681g, UPC 0 11110-79770 4. Distributed by The Kroger Co., Cincinnati, OH 45202. 3. Simple Truth, Natural Cage Free Grain Fed, Large, 18 Eggs, Net Wt 36 oz (2lb "
+     },
+     {
+      "brand": "Grade A CFB Large Egg, Bulk - BROWN, TICTAC",
+      "codes": [
+       "P-1950",
+       "0840962",
+       "Julian Date between 157 and 184",
+       "Best By/Sell By date Between July 20 - August 17, 2026"
+      ],
+      "product": "Grade A CFB Large Egg, Bulk - BROWN, TICTAC",
+      "quote": "Grade A CFB Large Egg, Bulk - BROWN, TICTAC, 900 doz",
+      "size": "900 doz",
+      "printed": "Product 1: Grade A Brown In-shell Chicken eggs packaged in the following configurations: 1. Simple Truth, Natural Cage Free Grain Fed, Medium, 12 Eggs, Net Wt 21 oz (1lb 5oz) 596g, UPC 0 11110-87032 0. Distributed by The Kroger Co., Cincinnati, OH 45202. 2. Simple Truth, Natural Cage Free Grain Fed, Large, 12 Eggs, Net Wt 24 oz (1lb 8oz) 681g, UPC 0 11110-79770 4. Distributed by The Kroger Co., Cincinnati, OH 45202. 3. Simple Truth, Natural Cage Free Grain Fed, Large, 18 Eggs, Net Wt 36 oz (2lb "
+     },
+     {
+      "brand": "Kroger",
+      "codes": [
+       "P-1950",
+       "0840962",
+       "Julian Date between 157 and 184",
+       "Best By/Sell By date Between July 20 - August 17, 2026"
+      ],
+      "product": "Medium, 12 Eggs, Net Wt 21 oz (1lb 5oz) 596g",
+      "quote": "Kroger, Medium, 12 Eggs, Net Wt 21 oz (1lb 5oz) 596g",
+      "size": "12 Eggs, Net Wt 21 oz (1lb 5oz) 596g",
+      "printed": "Product 1: Grade A Brown In-shell Chicken eggs packaged in the following configurations: 1. Simple Truth, Natural Cage Free Grain Fed, Medium, 12 Eggs, Net Wt 21 oz (1lb 5oz) 596g, UPC 0 11110-87032 0. Distributed by The Kroger Co., Cincinnati, OH 45202. 2. Simple Truth, Natural Cage Free Grain Fed, Large, 12 Eggs, Net Wt 24 oz (1lb 8oz) 681g, UPC 0 11110-79770 4. Distributed by The Kroger Co., Cincinnati, OH 45202. 3. Simple Truth, Natural Cage Free Grain Fed, Large, 18 Eggs, Net Wt 36 oz (2lb "
+     },
+     {
+      "brand": "Kroger",
+      "codes": [
+       "P-1950",
+       "0840962",
+       "Julian Date between 157 and 184",
+       "Best By/Sell By date Between July 20 - August 17, 2026"
+      ],
+      "product": "Medium, 30 Eggs, Net Wt 52.5 oz (3lb 4.5oz) 596g",
+      "quote": "Kroger, Medium, 30 Eggs, Net Wt 52.5 oz (3lb 4.5oz) 596g",
+      "size": "30 Eggs, Net Wt 52.5 oz (3lb 4.5oz) 596g",
+      "printed": "Product 1: Grade A Brown In-shell Chicken eggs packaged in the following configurations: 1. Simple Truth, Natural Cage Free Grain Fed, Medium, 12 Eggs, Net Wt 21 oz (1lb 5oz) 596g, UPC 0 11110-87032 0. Distributed by The Kroger Co., Cincinnati, OH 45202. 2. Simple Truth, Natural Cage Free Grain Fed, Large, 12 Eggs, Net Wt 24 oz (1lb 8oz) 681g, UPC 0 11110-79770 4. Distributed by The Kroger Co., Cincinnati, OH 45202. 3. Simple Truth, Natural Cage Free Grain Fed, Large, 18 Eggs, Net Wt 36 oz (2lb "
+     },
+     {
+      "brand": "Kroger",
+      "codes": [
+       "P-1950",
+       "0840962",
+       "Julian Date between 157 and 184",
+       "Best By/Sell By date Between July 20 - August 17, 2026"
+      ],
+      "product": "Large 12 Eggs, Net Wt 24 oz (1lb 8oz) 681g",
+      "quote": "Kroger, Large 12 Eggs, Net Wt 24 oz (1lb 8oz) 681g",
+      "size": "12 Eggs, Net Wt 24 oz (1lb 8oz) 681g",
+      "printed": "Product 1: Grade A Brown In-shell Chicken eggs packaged in the following configurations: 1. Simple Truth, Natural Cage Free Grain Fed, Medium, 12 Eggs, Net Wt 21 oz (1lb 5oz) 596g, UPC 0 11110-87032 0. Distributed by The Kroger Co., Cincinnati, OH 45202. 2. Simple Truth, Natural Cage Free Grain Fed, Large, 12 Eggs, Net Wt 24 oz (1lb 8oz) 681g, UPC 0 11110-79770 4. Distributed by The Kroger Co., Cincinnati, OH 45202. 3. Simple Truth, Natural Cage Free Grain Fed, Large, 18 Eggs, Net Wt 36 oz (2lb "
+     },
+     {
+      "brand": "Kroger",
+      "codes": [
+       "P-1950",
+       "0840962",
+       "Julian Date between 157 and 184",
+       "Best By/Sell By date Between July 20 - August 17, 2026"
+      ],
+      "product": "Large 18 Eggs, Net Wt 36 oz (2lb 4oz) 1.03kg",
+      "quote": "Kroger, Large 18 Eggs, Net Wt 36 oz (2lb 4oz) 1.03kg",
+      "size": "18 Eggs, Net Wt 36 oz (2lb 4oz) 1.03kg",
+      "printed": "Product 1: Grade A Brown In-shell Chicken eggs packaged in the following configurations: 1. Simple Truth, Natural Cage Free Grain Fed, Medium, 12 Eggs, Net Wt 21 oz (1lb 5oz) 596g, UPC 0 11110-87032 0. Distributed by The Kroger Co., Cincinnati, OH 45202. 2. Simple Truth, Natural Cage Free Grain Fed, Large, 12 Eggs, Net Wt 24 oz (1lb 8oz) 681g, UPC 0 11110-79770 4. Distributed by The Kroger Co., Cincinnati, OH 45202. 3. Simple Truth, Natural Cage Free Grain Fed, Large, 18 Eggs, Net Wt 36 oz (2lb "
+     },
+     {
+      "brand": "Kroger",
+      "codes": [
+       "P-1950",
+       "0840962",
+       "Julian Date between 157 and 184",
+       "Best By/Sell By date Between July 20 - August 17, 2026"
+      ],
+      "product": "Large 60 Eggs, Net Wt 7lb 8oz (3.40kg)",
+      "quote": "Kroger, Large 60 Eggs, Net Wt 7lb 8oz (3.40kg)",
+      "size": "60 Eggs, Net Wt 7lb 8oz (3.40kg)",
+      "printed": "Product 1: Grade A Brown In-shell Chicken eggs packaged in the following configurations: 1. Simple Truth, Natural Cage Free Grain Fed, Medium, 12 Eggs, Net Wt 21 oz (1lb 5oz) 596g, UPC 0 11110-87032 0. Distributed by The Kroger Co., Cincinnati, OH 45202. 2. Simple Truth, Natural Cage Free Grain Fed, Large, 12 Eggs, Net Wt 24 oz (1lb 8oz) 681g, UPC 0 11110-79770 4. Distributed by The Kroger Co., Cincinnati, OH 45202. 3. Simple Truth, Natural Cage Free Grain Fed, Large, 18 Eggs, Net Wt 36 oz (2lb "
+     },
+     {
+      "brand": "Kroger",
+      "codes": [
+       "P-1950",
+       "0840962",
+       "Julian Date between 157 and 184",
+       "Best By/Sell By date Between July 20 - August 17, 2026"
+      ],
+      "product": "Extra Large 12 Eggs, Net Wt 27 oz (1lb 11oz) 766g",
+      "quote": "Kroger, Extra Large 12 Eggs, Net Wt 27 oz (1lb 11oz) 766g",
+      "size": "12 Eggs, Net Wt 27 oz (1lb 11oz) 766g",
+      "printed": "Product 1: Grade A Brown In-shell Chicken eggs packaged in the following configurations: 1. Simple Truth, Natural Cage Free Grain Fed, Medium, 12 Eggs, Net Wt 21 oz (1lb 5oz) 596g, UPC 0 11110-87032 0. Distributed by The Kroger Co., Cincinnati, OH 45202. 2. Simple Truth, Natural Cage Free Grain Fed, Large, 12 Eggs, Net Wt 24 oz (1lb 8oz) 681g, UPC 0 11110-79770 4. Distributed by The Kroger Co., Cincinnati, OH 45202. 3. Simple Truth, Natural Cage Free Grain Fed, Large, 18 Eggs, Net Wt 36 oz (2lb "
+     },
+     {
+      "brand": "Kroger",
+      "codes": [
+       "P-1950",
+       "0840962",
+       "Julian Date between 157 and 184",
+       "Best By/Sell By date Between July 20 - August 17, 2026"
+      ],
+      "product": "Jumbo 12 Eggs, Net Wt 30 oz (1lb 14oz) 851g",
+      "quote": "Kroger, Jumbo 12 Eggs, Net Wt 30 oz (1lb 14oz) 851g",
+      "size": "12 Eggs, Net Wt 30 oz (1lb 14oz) 851g",
+      "printed": "Product 1: Grade A Brown In-shell Chicken eggs packaged in the following configurations: 1. Simple Truth, Natural Cage Free Grain Fed, Medium, 12 Eggs, Net Wt 21 oz (1lb 5oz) 596g, UPC 0 11110-87032 0. Distributed by The Kroger Co., Cincinnati, OH 45202. 2. Simple Truth, Natural Cage Free Grain Fed, Large, 12 Eggs, Net Wt 24 oz (1lb 8oz) 681g, UPC 0 11110-79770 4. Distributed by The Kroger Co., Cincinnati, OH 45202. 3. Simple Truth, Natural Cage Free Grain Fed, Large, 18 Eggs, Net Wt 36 oz (2lb "
+     }
+    ]
+   },
+   "provider": "qwen/qwen3.8-27b",
+   "ms": 4864
+  },
+  "openfda-99937": {
+   "facts": {
+    "hazard": "Potential contamination with foreign objects: mice.",
+    "products": [
+     {
+      "brand": "G L Mezzetta Inc",
+      "product": "Mezzetta GOLDEN GREEK PEPERONCINI MEDIUM HEAT",
+      "size": "32 FL OZ",
+      "codes": [
+       "720106",
+       "Best if used by: July 2029"
+      ],
+      "quote": "Mezzetta GOLDEN GREEK PEPERONCINI MEDIUM HEAT 32 FL OZ",
+      "printed": "Product 1: Mezzetta GOLDEN GREEK PEPERONCINI MEDIUM HEAT 32 FL OZ G.L. MEZZETTA, INC., AMERICAN CANYON, NAPA VALLEY, CA 94503 PRODUCT OF GREECE UPC: 073214003280 | Codes: Lots: 720106. Best if used by: July 2029."
+     }
+    ]
+   },
+   "provider": "openai/gpt-oss-20b",
+   "ms": 1326
+  },
+  "openfda-99958": {
+   "facts": {
+    "hazard": "Undeclared salt, garlic, and onions present.",
+    "products": [
+     {
+      "brand": "Walker Foods, Inc",
+      "product": "Marca El Pato Salsa para Enchiladas",
+      "size": "28 ounce Can",
+      "codes": [],
+      "quote": "Marca El Pato Salsa para Enchiladas; 28 ounce Can",
+      "printed": "Product 1: Marca El Pato Salsa para Enchiladas; 28 ounce Can: 0 72360 00208 6 Case: 0 72360 20612 5 | Codes: All lots within expiration date"
+     }
+    ]
+   },
+   "provider": "openai/gpt-oss-20b",
+   "ms": 1441
+  },
+  "post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk": {
+   "facts": {
+    "hazard": "Hard, compressed cereal clumps present a potential choking hazard.",
+    "products": [
+     {
+      "brand": "Millville",
+      "codes": [
+       "AUG0127PCA",
+       "AUG0127PDA",
+       "AUG0227PCA",
+       "AUG0227PDA",
+       "AUG0327PCA",
+       "AUG0327PDA",
+       "AUG0427PCA",
+       "AUG0427PDA",
+       "AUG0527PCA",
+       "AUG0527PDA",
+       "AUG0627PCA",
+       "AUG0627PDA",
+       "JUN0927PDA",
+       "JUN1027PDA",
+       "JUN1127PDA",
+       "JUN1227PCA",
+       "JUN1227PDA",
+       "SEP2327PCA",
+       "SEP2327PDA",
+       "SEP2427PC1",
+       "SEP2427PCA",
+       "SEP2427PD1",
+       "SEP2427PDA",
+       "SEP2527PC1",
+       "SEP2527PD1",
+       "SEP2627PC1",
+       "SEP2627PD1",
+       "SEP2727PC1",
+       "SEP2727PD1",
+       "SEP2827PC1",
+       "SEP2827PD1"
+      ],
+      "product": "Berry Kids Krunch 13 oz (46196)",
+      "quote": "Millville Berry Kids Krunch 13 oz (46196)",
+      "size": "13 oz",
+      "printed": "Millville Berry Kids Krunch 13 oz (46196) | 406146143785 | 4099100053166 | AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 SEP2627PC1 SEP2627PD1 SEP2727PC1 SEP2727PD1 SEP2827PC1 SEP2827PD1 |"
+     },
+     {
+      "brand": "Malt-O-Meal",
+      "codes": [
+       "APR1427PDA",
+       "APR1527PDA",
+       "APR1627PDA",
+       "APR1727PDA",
+       "APR1827PDA",
+       "APR1927PDA",
+       "AUG0827PDA",
+       "AUG0927PDA",
+       "AUG1027PDA",
+       "JUN1427PDA",
+       "JUN1527PDA",
+       "JUN1627PDA",
+       "JUN1727PDA",
+       "JUN1827PDA",
+       "OCT0627PDA",
+       "OCT0727PDA",
+       "OCT0827PDA",
+       "OCT0927PDA",
+       "OCT1027PDA"
+      ],
+      "product": "Berry Colossal Crunch with Marshmallows 32 oz (20757)",
+      "quote": "Malt-O-Meal Berry Colossal Crunch with Marshmallows 32 oz (20757)",
+      "size": "32 oz",
+      "printed": "Malt-O-Meal Berry Colossal Crunch with Marshmallows 32 oz (20757) | 042400207573 | 42400062325 | APR1427PDA APR1527PDA APR1627PDA APR1727PDA APR1827PDA APR1927PDA AUG0827PDA AUG0927PDA AUG1027PDA JUN1427PDA JUN1527PDA JUN1627PDA JUN1727PDA JUN1827PDA OCT0627PDA OCT0727PDA OCT0827PDA OCT0927PDA OCT1027PDA |"
+     },
+     {
+      "brand": "Great Value",
+      "codes": [
+       "APR1627PDA",
+       "APR1727PDA",
+       "APR1827PDA",
+       "APR1927PCA",
+       "APR1927PDA",
+       "APR2027PCA",
+       "APR2027PDA",
+       "AUG0727PDA",
+       "AUG0827PDA",
+       "AUG0927PDA",
+       "AUG1027PDA",
+       "JUN1627PDA",
+       "JUN1727PDA",
+       "JUN1827PDA"
+      ],
+      "product": "Berry Crunch 21 oz (48868)",
+      "quote": "Great Value Berry Crunch 21 oz (48868)",
+      "size": "21 oz",
+      "printed": "Malt-O-Meal Berry Colossal Crunch with Marshmallows 32 oz (20757) | 042400207573 | 42400062325 | APR1427PDA APR1527PDA APR1627PDA APR1727PDA APR1827PDA APR1927PDA AUG0827PDA AUG0927PDA AUG1027PDA JUN1427PDA JUN1527PDA JUN1627PDA JUN1727PDA JUN1827PDA OCT0627PDA OCT0727PDA OCT0827PDA OCT0927PDA OCT1027PDA |"
+     },
+     {
+      "brand": "Malt-O-Meal",
+      "codes": [
+       "APR1627PCA",
+       "APR1727PCA",
+       "APR1827PCA",
+       "APR1927PCA",
+       "AUG0827PCA",
+       "AUG0927PCA",
+       "JUN1427PCA",
+       "JUN1527PCA",
+       "JUN1627PCA",
+       "OCT0927PCA",
+       "OCT1027PCA"
+      ],
+      "product": "Berry Colossal Crunch 34.5 oz (92478)",
+      "quote": "Malt-O-Meal Berry Colossal Crunch 34.5 oz (92478)",
+      "size": "34.5 oz",
+      "printed": "Malt-O-Meal Berry Colossal Crunch 34.5 oz (92478) | 042400924784 | 42400924784 | APR1627PCA APR1727PCA APR1827PCA APR1927PCA AUG0827PCA AUG0927PCA JUN1427PCA JUN1527PCA JUN1627PCA OCT0927PCA OCT1027PCA |"
+     },
+     {
+      "brand": "Mom's Best",
+      "codes": [
+       "AUG0127PCA",
+       "AUG0227PCA",
+       "AUG0327PCA",
+       "AUG0427PCA",
+       "JUN0927PCA",
+       "JUN1027PCA",
+       "JUN1127PCA",
+       "JUN1227PCA",
+       "SEP2327PCA",
+       "SEP2427PC1",
+       "SEP2527PC1"
+      ],
+      "product": "Jungle Berry Crunch 13 oz (46293)",
+      "quote": "Mom's Best Jungle Berry Crunch 13 oz (46293)",
+      "size": "13 oz",
+      "printed": "Millville Berry Kids Krunch 13 oz (46196) | 406146143785 | 4099100053166 | AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 SEP2627PC1 SEP2627PD1 SEP2727PC1 SEP2727PD1 SEP2827PC1 SEP2827PD1 |"
+     },
+     {
+      "brand": "Malt-O-Meal",
+      "codes": [
+       "APR1327PDA",
+       "APR1427PDA",
+       "APR1527PDA",
+       "APR1627PDA",
+       "APR1927PCA",
+       "AUG0727PCA",
+       "AUG0827PCA",
+       "AUG0927PCA",
+       "AUG1027PCA",
+       "JUN1627PCA",
+       "JUN1727PCA",
+       "JUN1827PCA",
+       "OCT0727PCA",
+       "OCT0827PCA",
+       "OCT0927PCA"
+      ],
+      "product": "Berry Colossal Crunch 38.50 oz (14862)",
+      "quote": "Malt-O-Meal Berry Colossal Crunch 38.50 oz (14862)",
+      "size": "38.50 oz",
+      "printed": "Malt-O-Meal Berry Colossal Crunch 38.50 oz (14862) | 042400148623 | 42400148623 | APR1327PDA APR1427PDA APR1527PDA APR1627PDA APR1927PCA AUG0727PCA AUG0827PCA AUG0927PCA AUG1027PCA JUN1627PCA JUN1727PCA JUN1827PCA OCT0727PCA OCT0827PCA OCT0927PCA |"
+     },
+     {
+      "brand": "Malt-O-Meal",
+      "codes": [
+       "APR1327PCA",
+       "APR1427PCA",
+       "APR1527PCA",
+       "AUG0727PCA",
+       "AUG0827PCA",
+       "JUN1627PCA",
+       "JUN1727PCA",
+       "OCT0727PCA",
+       "OCT0827PCA",
+       "OCT0927PCA",
+       "OCT1027PCA"
+      ],
+      "product": "Berry Colossal Crunch 16.5 oz (40299)",
+      "quote": "Malt-O-Meal Berry Colossal Crunch 16.5 oz (40299)",
+      "size": "16.5 oz",
+      "printed": "Malt-O-Meal Berry Colossal Crunch 16.5 oz (40299) | 042400402992 | 42400265146 | APR1327PCA APR1427PCA APR1527PCA AUG0727PCA AUG0827PCA JUN1627PCA JUN1727PCA OCT0727PCA OCT0827PCA OCT0927PCA OCT1027PCA |"
+     },
+     {
+      "brand": "Malt-O-Meal",
+      "codes": [
+       "APR1327PCA",
+       "APR1427PCA",
+       "APR1527PCA",
+       "APR1627PCA",
+       "AUG0727PCA",
+       "AUG0827PCA",
+       "JUN1327PCA",
+       "JUN1427PCA",
+       "OCT0727PCA",
+       "OCT0827PCA",
+       "OCT0927PCA"
+      ],
+      "product": "Berry Colossal Crunch 26.00 oz (18897)",
+      "quote": "Malt-O-Meal Berry Colossal Crunch 26.00 oz (18897)",
+      "size": "26.00 oz",
+      "printed": "Malt-O-Meal Berry Colossal Crunch 16.5 oz (40299) | 042400402992 | 42400265146 | APR1327PCA APR1427PCA APR1527PCA AUG0727PCA AUG0827PCA JUN1627PCA JUN1727PCA OCT0727PCA OCT0827PCA OCT0927PCA OCT1027PCA |"
+     },
+     {
+      "brand": "Great Value",
+      "codes": [
+       "OCT0127PCA",
+       "OCT0127PDA",
+       "OCT0227PCA",
+       "OCT0227PDA",
+       "OCT0327PCA",
+       "OCT0327PDA",
+       "OCT0427PCA",
+       "OCT0427PDA",
+       "OCT0527PCA",
+       "OCT0527PDA",
+       "SEP2927PCA",
+       "SEP3027PCA",
+       "SEP3027PDA"
+      ],
+      "product": "Berry Crunch 21 oz (50434)",
+      "quote": "Great Value Berry Crunch 21 oz (50434)",
+      "size": "21 oz",
+      "printed": "Great Value Berry Crunch 21 oz (50434) | 194346679058 | 194346679058 | OCT0127PCA OCT0127PDA OCT0227PCA OCT0227PDA OCT0327PCA OCT0327PDA OCT0427PCA OCT0427PDA OCT0527PCA OCT0527PDA SEP2927PCA SEP3027PCA SEP3027PDA |"
+     },
+     {
+      "brand": "Chestnut Hill",
+      "codes": [
+       "APR1527PDA",
+       "APR1627PDA",
+       "AUG0827PDA",
+       "AUG0927PDA",
+       "JUN1527PDA",
+       "JUN1627PDA",
+       "OCT0827PDA",
+       "OCT0927PDA"
+      ],
+      "product": "Berry Crunch 13 oz (46980)",
+      "quote": "Chestnut Hill Berry Crunch 13 oz (46980)",
+      "size": "13 oz",
+      "printed": "Malt-O-Meal Berry Colossal Crunch with Marshmallows 32 oz (20757) | 042400207573 | 42400062325 | APR1427PDA APR1527PDA APR1627PDA APR1727PDA APR1827PDA APR1927PDA AUG0827PDA AUG0927PDA AUG1027PDA JUN1427PDA JUN1527PDA JUN1627PDA JUN1727PDA JUN1827PDA OCT0627PDA OCT0727PDA OCT0827PDA OCT0927PDA OCT1027PDA |"
+     }
+    ]
+   },
+   "provider": "qwen/qwen3.8-27b",
+   "ms": 4701
+  },
+  "straus-family-creamery-voluntarily-recalls-select-flavors-organic-ice-cream-due-potential-presence": {
+   "facts": {
+    "hazard": "Potential presence of metal fragments in ice cream.",
+    "products": [
+     {
+      "brand": "Straus Family Creamery",
+      "product": "Straus Family Creamery Organic Super Premium Ice Cream",
+      "size": "Pint",
+      "codes": [
+       "23-Dec-2026",
+       "28-Dec-2026"
+      ],
+      "quote": "Ice Cream Vanilla Bean | Pint | 23-Dec-2026",
+      "printed": "Ice Cream Vanilla Bean | Pint | 23-Dec-2026 | 7-84830-10030-6 |"
+     },
+     {
+      "brand": "Straus Family Creamery",
+      "product": "Straus Family Creamery Organic Super Premium Ice Cream",
+      "size": "Quart",
+      "codes": [
+       "24-Dec-2026"
+      ],
+      "quote": "Ice Cream Strawberry | Quart | 24-Dec-2026",
+      "printed": "Ice Cream Strawberry | Quart | 24-Dec-2026 | 7-84830-10097-9 |"
+     },
+     {
+      "brand": "Straus Family Creamery",
+      "product": "Straus Family Creamery Organic Super Premium Ice Cream",
+      "size": "Pint",
+      "codes": [
+       "25-Dec-2026"
+      ],
+      "quote": "Ice Cream Strawberry | Pint | 25-Dec-2026",
+      "printed": "Ice Cream Strawberry | Pint | 25-Dec-2026 | 7-84830-10095-5 |"
+     },
+     {
+      "brand": "Straus Family Creamery",
+      "product": "Straus Family Creamery Organic Super Premium Ice Cream",
+      "size": "Pint",
+      "codes": [
+       "26-Dec-2026"
+      ],
+      "quote": "Ice Cream Cookie Dough | Pint | 26-Dec-2026",
+      "printed": "Ice Cream Cookie Dough | Pint | 26-Dec-2026 | 7-84830-10104-4 |"
+     },
+     {
+      "brand": "Straus Family Creamery",
+      "product": "Straus Family Creamery Organic Super Premium Ice Cream",
+      "size": "Quart",
+      "codes": [
+       "27-Dec-2026"
+      ],
+      "quote": "Ice Cream Dutch Chocolate | Quart | 27-Dec-2026",
+      "printed": "Ice Cream Dutch Chocolate | Quart | 27-Dec-2026 | 7-84830-10012-2 |"
+     },
+     {
+      "brand": "Straus Family Creamery",
+      "product": "Straus Family Creamery Organic Super Premium Ice Cream",
+      "size": "Pint",
+      "codes": [
+       "30-Dec-2026"
+      ],
+      "quote": "Ice Cream Mint Chip | Pint | 30-Dec-2026",
+      "printed": "Ice Cream Mint Chip | Pint | 30-Dec-2026 | 7-84830-10050-4 |"
+     }
+    ]
+   },
+   "provider": "openai/gpt-oss-20b",
+   "ms": 1561
+  },
+  "van-leeuwen-ice-cream-issues-allergy-alert-undeclared-peanuts-vegan-pumpkin-cinnamon-roll-non-dairy": {
+   "facts": {
+    "hazard": "Undeclared peanut allergen in product",
+    "products": [
+     {
+      "brand": "Van Leeuwen",
+      "product": "Vegan Pumpkin Cinnamon Roll",
+      "size": "14 oz",
+      "codes": [
+       "24V094",
+       "04/03/2026"
+      ],
+      "quote": "Vegan Pumpkin Cinnamon Roll Lot 24V094 pints",
+      "printed": "NOTICE TO CUSTOMERS – Van Leeuwen Ice Cream of Brooklyn, NY is voluntarily recalling its Vegan Pumpkin Cinnamon Roll Lot 24V094 pints sold at the 81 Bergen Street Brooklyn, NY location. These pints contain an undeclared allergen, peanuts. People who have an allergy or severe sensitivity to peanuts run the risk of serious or life-threatening allergic reaction if they consume these products."
+     }
+    ]
+   },
+   "provider": "openai/gpt-oss-20b",
+   "ms": 1096
+  }
+ },
+ "unread": {},
+ "cases": {
+  "D12": {
+   "verdict": "hold",
+   "code": "all",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 706
+  },
+  "D19": {
+   "verdict": "no_match",
+   "code": "all",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, another kind of food, another variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 806
+  },
+  "D02": {
+   "verdict": "hold",
+   "code": "listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (97% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 544
+  },
+  "D13": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (97% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 586
+  },
+  "D57": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, another kind of food, another variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 428
+  },
+  "D33": {
+   "verdict": "hold",
+   "code": "listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (97% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 415
+  },
+  "D50": {
+   "verdict": "no_match",
+   "code": "not_listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (97% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 618
+  },
+  "D60": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, another kind of food, another variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 602
+  },
+  "D25": {
+   "verdict": "hold",
+   "code": "listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (76% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 550
+  },
+  "D43": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, another kind of food, another variety (95% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (95% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 650
+  },
+  "D03": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, another kind of food, another variety (97% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (92% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 659
+  },
+  "D39": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 411
+  },
+  "D48": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, another kind of food, another variety (96% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 650
+  },
+  "D31": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (74% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (73% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 577
+  },
+  "D45": {
+   "verdict": "no_match",
+   "code": "not_listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (74% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (73% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 651
+  },
+  "D20": {
+   "verdict": "hold",
+   "code": "all",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 474
+  },
+  "D51": {
+   "verdict": "no_match",
+   "code": "all",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, another kind of food, another variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 614
+  },
+  "D37": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "Another brand, same kind of food, same variety (72% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (75% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 673
+  },
+  "D21": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, kind of food unclear, variety unclear (49% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (43% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 575
+  },
+  "D40": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, kind of food unclear, variety unclear (49% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (43% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 679
+  },
+  "D42": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, another kind of food, another variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (97% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 844
+  },
+  "D11": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (94% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (96% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 654
+  },
+  "D36": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (91% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (89% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 701
+  },
+  "D59": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (93% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (94% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 570
+  },
+  "D06": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, another kind of food, another variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 497
+  },
+  "D34": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (94% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (95% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 560
+  },
+  "D47": {
+   "verdict": "no_match",
+   "code": "not_listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (94% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (95% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 644
+  },
+  "D01": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 679
+  },
+  "D28": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, same kind of food, another variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (97% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 660
+  },
+  "D22": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, another kind of food, another variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (94% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 622
+  },
+  "D30": {
+   "verdict": "check",
+   "code": "listed",
+   "step": "agents",
+   "judge": {
+    "decision": "check",
+    "reason": "Another brand, same kind of food, variety unclear (57% sure)"
+   },
+   "challenger": {
+    "decision": "check",
+    "reason": "The notice itself does not settle it (58% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 561
+  },
+  "D55": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "check",
+    "reason": "Another brand, same kind of food, variety unclear (57% sure)"
+   },
+   "challenger": {
+    "decision": "check",
+    "reason": "The notice itself does not settle it (58% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 632
+  },
+  "D46": {
+   "verdict": "hold",
+   "code": "listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "Another brand, same kind of food, same variety (55% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (61% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 570
+  },
+  "D49": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "Another brand, same kind of food, same variety (55% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (61% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 614
+  },
+  "D07": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 33546
+  },
+  "D44": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 575
+  },
+  "D23": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (97% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 582
+  },
+  "D32": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (97% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 549
+  },
+  "D56": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, another kind of food, another variety (84% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (89% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 667
+  },
+  "D15": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 634
+  },
+  "D29": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (88% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (91% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 619
+  },
+  "D10": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, another kind of food, another variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 395
+  },
+  "D18": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (97% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (97% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 614
+  },
+  "D27": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, another kind of food, another variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 626
+  },
+  "D04": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, kind of food unclear, another variety (97% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (93% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 585
+  },
+  "D26": {
+   "verdict": "hold",
+   "code": "listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (88% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (95% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 609
+  },
+  "D35": {
+   "verdict": "hold",
+   "code": "listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (88% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (95% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 659
+  },
+  "D08": {
+   "verdict": "no_match",
+   "code": "not_listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (95% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (96% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 567
+  },
+  "D38": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (95% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (96% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 573
+  },
+  "D05": {
+   "verdict": "hold",
+   "code": "all",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (79% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (86% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 536
+  },
+  "D16": {
+   "verdict": "no_match",
+   "step": "word test on the notice",
+   "providers": [],
+   "ms": 0
+  },
+  "D24": {
+   "verdict": "no_match",
+   "code": "all",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, another kind of food, another variety (92% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (90% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 621
+  },
+  "D17": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 669
+  },
+  "D41": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, another kind of food, another variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 499
+  },
+  "D53": {
+   "verdict": "no_match",
+   "code": "not_listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (95% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 733
+  },
+  "D14": {
+   "verdict": "no_match",
+   "code": "not_listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (82% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 687
+  },
+  "D54": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, same kind of food, another variety (59% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (96% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 617
+  },
+  "D58": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (82% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (95% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 707
+  },
+  "D09": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, variety unclear (65% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (89% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 693
+  },
+  "D52": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, another kind of food, another variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 432
+  }
+ },
+ "readsFrom": "run1"
+}
