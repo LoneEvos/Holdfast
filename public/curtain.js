@@ -17,14 +17,14 @@ void main() {
     float on = 1. - smoothstep(1. - pixel, 1. + pixel, abs(u));
     if (on <= 0.) continue;
     float wave = sin(at.y * 7. + f * 2.4) * .5 + sin(at.y * 17. + f * 5.1) * .2, turn = clamp(swing * 7., -.6, .6);
-    bend += on * wide * (-.17 * u + .10 * (fract(sin(f * 91.7) * 437.5) - .5) + .035 * wave);
+    bend += on * wide * (-.09 * u + .03 * (fract(sin(f * 91.7) * 437.5) - .5) + .02 * wave);
     layers += on;
     shade *= 1. - on * .16 * smoothstep(.78, .97, abs(u));
     light += on * (.26 * exp(-pow((u - .34 - turn - .05 * wave) / .11, 2.)) + .13 * exp(-pow((u + .58 - turn) / .05, 2.))) * (.72 + .28 * sin(at.y * 5. + f));
     light += on * .34 * smoothstep(1. - 5. * pixel, 1. - 2. * pixel, abs(u));
   }
   vec2 to = crop.xy + (at + vec2(bend, 0)) * crop.zw;
-  float blur = .0065 * min(layers, 2.);
+  float blur = .0035 * min(layers, 2.);
   vec3 c = vec3(0);
   if (layers < .01) c = textureLod(pic, to, 0.).rgb;
   else {
@@ -75,8 +75,8 @@ function painter() {
 
 const still = matchMedia("(prefers-reduced-motion: reduce)");
 
-/** Hangs strips in front of the img inside box. strips: how many. open: starts parted. view: the part of the picture to show, from top to bottom. react: strips move out of the way of the pointer. */
-export function hang(box, { strips = 7, open = false, react = false, view = [0, 1] } = {}) {
+/** Hangs strips in front of the img inside box. strips: how many. open: starts parted. react: strips move out of the way of the pointer. */
+export function hang(box, { strips = 7, open = false, react = false } = {}) {
   const img = box.querySelector("img");
   const canvas = document.createElement("canvas");
   canvas.setAttribute("aria-hidden", "true");
@@ -103,11 +103,10 @@ export function hang(box, { strips = 7, open = false, react = false, view = [0, 
     if (p.canvas.width < W || p.canvas.height < H) Object.assign(p.canvas, { width: Math.max(p.canvas.width, W), height: Math.max(p.canvas.height, H) });
     gl.bindTexture(gl.TEXTURE_2D, p.texture(img));
     gl.viewport(0, 0, W, H);
-    // Every width shows the same height of the picture. In a wide box the plain wall and shelf at its edges simply go on.
-    const high = view[1] - view[0], across = (high * img.naturalHeight * W) / (img.naturalWidth * H);
+    const across = (img.naturalHeight * W) / (img.naturalWidth * H); // the full height and the middle of the picture, like object-fit: cover
     gl.uniform2f(at.size, W, H);
     gl.uniform2f(at.texels, img.naturalWidth, img.naturalHeight);
-    gl.uniform4f(at.crop, (1 - across) / 2, view[0], across, high);
+    gl.uniform4f(at.crop, (1 - across) / 2, 0, across, 1);
     gl.uniform1i(at.count, n);
     gl.uniform1f(at.wide, wide);
     gl.uniform2fv(at.strip, all.flatMap((b) => [b.x, b.s]));

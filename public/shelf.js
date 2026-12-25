@@ -10,7 +10,7 @@ const PICTURE = {
 };
 const src = (item) => `/shelf/${Object.keys(PICTURE).find((k) => PICTURE[k].includes(item)) ?? "carton"}.webp`;
 const EMPTY = "/shelf/empty.webp";
-const photo = (from) => el("img", { src: from, alt: "", width: 560, height: 700, decoding: "async" }); // the words next to it say what it is
+const photo = (from) => el("img", { src: from, alt: "", width: 1464, height: 400, decoding: "async" }); // the words next to it say what it is
 
 /** Decided in the last minute: the strips still hang when the shelf appears, and part in front of the person who looks. */
 const fresh = (line) => line.decision && Date.now() - Date.parse(`${line.decision.at.replace(" ", "T")}Z`) < 60_000;
@@ -19,7 +19,7 @@ const kept = new Map();
 /** The same strips stay on the screen between refreshes, so they part in front of the person who ends a hold. */
 export function picture(where, line, closed) {
   const key = `${where} ${line.id}`;
-  if (!kept.has(key)) kept.set(key, hang(el("div", {}, photo(src(line.item))), { strips: 7, open: !closed && !fresh(line), react: true, view: [0.27, 0.815] }));
+  if (!kept.has(key)) kept.set(key, hang(el("div", {}, photo(src(line.item))), { strips: 7, open: !closed && !fresh(line), react: true }));
   const curtain = kept.get(key), img = curtain.box.querySelector("img");
   const now = line.decision?.action === "removed" ? EMPTY : src(line.item);
   if (img.getAttribute("src") !== now) img.src = now;
