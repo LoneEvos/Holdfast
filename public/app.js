@@ -14,7 +14,7 @@ const link = (href, text, className = "") => el("a", { href, className }, text);
 const outside = (href, text) => el("a", { href, target: "_blank", rel: "noreferrer", className: "out" }, text, icon("arrow-square-out"), el("span", { className: "sr" }, " (opens in a new tab)"));
 const section = (title, ...kids) => el("section", {}, el("h2", {}, title), ...kids);
 /** The blue band on top of every screen. */
-const band = (title, ...kids) => hero.replaceChildren(el("h1", { tabIndex: -1 }, title), ...kids.filter(Boolean));
+const band = (title, ...kids) => hero.replaceChildren(el("h1", { tabIndex: -1 }, ...[title].flat()), ...kids.filter(Boolean));
 
 // --- What a person decides -----------------------------------------------------------------------------------------
 
@@ -111,19 +111,19 @@ const source = (s) =>
 const STATUS = { new: "Waiting for its turn", open: "Being checked now", done: "", failed: "Stopped before it finished. A person should read this notice" };
 
 function home(d) {
-  const all = ["hold", "check"].flatMap((v) => d.cases.flatMap((c) => c[v].map((l) => [c, l, v])));
+  const all = ["hold", "check"].flatMap((v) => d.cases.flatMap((c) => c[v].map((l) => [c, l, v]))).sort((a, b) => !open(a[1]) - !open(b[1])); // what still needs care comes first
   const live = all.filter(([, l]) => open(l));
   const ids = (v) => new Set(live.filter((x) => x[2] === v).map(([, l]) => l.id)).size;
   const [held, check] = [ids("hold"), ids("check")];
   const label = live.find(([, l, v]) => v === "check" && l.askedCode);
-  const title = [held ? `${count(held, "delivery is", "deliveries are")} on hold.` : "Nothing is on hold.", check > 0 && `${count(check, "more needs", "more need")} a check.`].filter(Boolean).join(" ");
+  const title = [held ? `${count(held, "delivery is", "deliveries are")} on hold.` : "Nothing is on hold.", check > 0 && `${count(check, "more needs", "more need")} a check.`].filter(Boolean).flatMap((s, i) => [i > 0 && " ", el("span", {}, s)]); // each sentence stays in one piece on a phone
   band(title,
     el("p", {}, "Holdfast reads new food recalls, finds them in the café’s deliveries, and holds the stock until a person decides."),
     label && link("/label", `Check the ${label[1].brand} label`, "button light"));
   const menu = dishes(d.cases);
   const done = all.filter(([, l]) => !open(l));
   return [
-    all.length > 0 // a decided delivery keeps its place, so everyone sees what happened to it
+    all.length > 0 // a decided delivery stays on the shelf, so everyone sees what happened to it
       ? el("div", { className: "tickets" }, ...all.map((x) => ticket(...x)), ...Array.from({ length: (4 - (all.length % 4)) % 4 }, free))
       : el("div", { className: "tickets" }, el("p", { className: "ticket none" }, `No match found in the records supplied, for ${count(d.clear.count, "recall")} checked so far.`)),
     menu.length > 0 && section("Take these off the menu",
