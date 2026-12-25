@@ -11,7 +11,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, writeFile
 import { challenge, judge, read, type Opinion } from "../lib/agents.ts";
 import type { Line } from "../lib/bakery.ts";
 import { productText } from "../lib/openfda.ts";
-import { parts, settle, shortlist, verifyFacts, type Facts, type Product, type Verdict } from "../lib/rules.ts";
+import { candidates, parts, settle, shortlist, verifyFacts, type Facts, type Product, type Verdict } from "../lib/rules.ts";
 
 type Notice = { source: string; id: string; title: string; company: string; body: string };
 type Case = { id: string; kind: string; tags: string[]; notice: string; line: { brand: string; name: string; size: string; code?: string }; expected: Verdict; why: string };
@@ -153,7 +153,7 @@ async function check(s: Saved, c: Case, n: Notice): Promise<Result> {
   const r = await readOnce(s, c.notice, n.body);
   if (!r) return { verdict: "unread", step: "reading", error: s.unread[c.notice], providers, ms: 0 };
   const { facts } = r;
-  if (!shortlist(facts.products.map((p) => `${p.brand} ${p.product}`).join(" "), [line]).length) return { verdict: "no_match", step: "word test on the Reader's list", providers, ms: 0 };
+  if (!candidates(facts, productText(n.id, n.body), [line]).length) return { verdict: "no_match", step: "word test on the Reader's list", providers, ms: 0 };
   // From here on the same as checkLine in workflows/recall.ts: a failed call becomes "check".
   let first: Opinion = { decision: "check", reason: "The AI could not be reached, so a person should look" };
   let second = first;

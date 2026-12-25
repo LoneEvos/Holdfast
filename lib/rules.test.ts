@@ -4,7 +4,7 @@ import { batches, lines, recipes } from "./bakery.ts";
 import { compare, describe, keepHold, place, plan, reach, RELEASE, sharedCode, type Page } from "./changes.ts";
 import { feedLinks, noticeId, parseNotice, toReread, type SavedPage } from "./notice.ts";
 import { productText, toNotices, type OpenFdaRecord } from "./openfda.ts";
-import { ASK_CODE, ASK_PRINTED, closest, codeCheck, decide, mayStartRun, nearest, parts, settle, shortlist, tidyCodes, trace, verifyFacts, type Product } from "./rules.ts";
+import { ASK_CODE, ASK_PRINTED, candidates, closest, expect, byWords, readWell, codeCheck, decide, mayStartRun, nearest, parts, settle, shortlist, tidyCodes, trace, verifyFacts, type Product } from "./rules.ts";
 
 const p = (codes: string[] | null, brand = "Rize", product = "Cookies and Cream"): Product => ({ brand, product, size: "", codes, quote: "" });
 const line = (item: string) => lines.find((l) => l.item === item)!;
@@ -169,6 +169,37 @@ test("the printed row keeps the flavor even when the reader drops it", () => {
   const bar = (code: string) => ({ brand: "Rize", product: "chocolate bar", size: "80 g", codes: [code], quote: "Rize of Hope chocolate bar" });
   const f = verifyFacts({ hazard: "milk", products: [bar("368762"), bar("032643")] }, body);
   assert.equal(closest(line("choc-bar"), f.products)?.printed, "Rize | Cookies and Cream | 80 g | 032643 |");
+});
+
+test("a delivery named in one line of the notice is checked even when the Reader was talked out of it", () => {
+  const notice = "Dave's Killer Bread Good Seed 27 oz. | Dec 22 26 |\nGreat Value New York Rye 24 oz. | Dec 29 26 |\nThe only recalled product is Great Value New York Rye.";
+  const fooled = { hazard: "", products: [{ brand: "Great Value", product: "New York Rye", size: "24 oz", codes: ["Dec 29 26"], quote: "Great Value New York Rye" }] };
+  assert.deepEqual(candidates(fooled, notice, lines).map((l) => l.id), ["L06"]);
+  assert.deepEqual(candidates({ hazard: "", products: [] }, "We sell bread.\nGood seed is what Dave plants.", lines), []); // its words in different lines are not its name
+  assert.deepEqual(byWords(notice, lines).map((x) => [x.line.id, x.quote]), [["L06", "Dave's Killer Bread Good Seed 27 oz. | Dec 22 26 |"], ["L07", "Dave's Killer Bread Good Seed 27 oz. | Dec 22 26 |"]]);
+  assert.deepEqual(byWords("Undeclared milk, wheat, and soy allergens", lines), []); // one shared word is not a name
+});
+
+test("a reading that leaves out the dates of a table row is not good enough", () => {
+  const body = "Good Seed 27 oz. | Dec 22 26 |\nAll lots of Rye 24 oz. | 73402115603 |";
+  const read = (quote: string, codes: string[]) => readWell(verifyFacts({ hazard: "", products: [{ brand: "", product: "", size: "", codes, quote }] }, body));
+  assert.equal(read("Good Seed 27 oz.", []), false);
+  assert.equal(read("Good Seed 27 oz.", ["Dec 22 26"]), true);
+  assert.equal(read("All lots of Rye 24 oz.", []), true); // a barcode is not a date
+});
+
+test("a practice run passes only on what it really saved", () => {
+  const step = (key: string, agent: string, attempt = 1, provider = "gemini-decision-2") => ({ key, agent, provider, attempt });
+  const steps = [step("read", "Reader"), step("judge:L06", "Judge"), step("challenge:L06", "Challenger")];
+  const good = { status: "done", runs: 1, steps, findings: [{ id: "L06", verdict: "hold" }, { id: "L07", verdict: "no_match" }] };
+  const passes = (f: Parameters<typeof expect>[0], o = good) => expect(f, o).every((c) => c.ok);
+  assert.equal(passes("none"), true);
+  assert.equal(passes("google"), false); // Google answered after all
+  assert.equal(passes("crash"), false); // nothing was cut off
+  assert.equal(passes("crash", { ...good, steps: [...steps.slice(0, 2), step("failed:challenge L06:1", "Failure"), step("challenge:L06", "Challenger", 2)] }), true);
+  assert.equal(passes("orders", { ...good, findings: [{ id: "L06", verdict: "no_match" }, { id: "L07", verdict: "no_match" }] }), false);
+  assert.equal(passes("ai", { ...good, status: "failed", steps: [step("failed:read notice:1", "Failure")], findings: good.findings.map((f) => ({ ...f, verdict: "check" })) }), true);
+  assert.equal(passes("ai"), false);
 });
 
 test("shortlist keeps the recalled item", () => {

@@ -1,6 +1,8 @@
 import { DailyLimit, caseSteps, openCase, overview } from "./lib/cases.ts";
+import { drillState, isFault, startDrill } from "./lib/drills.ts";
 import { findNotice } from "./lib/fda.ts";
 import { Refused, giveCode, givePhoto } from "./lib/labels.ts";
+import { decideByHand, isDecision } from "./lib/people.ts";
 import { mayStartRun, tidyCodes } from "./lib/rules.ts";
 import { watch } from "./lib/watch.ts";
 
@@ -48,6 +50,28 @@ async function answerLabel(request: Request, caseId: number, lineId: string, kin
   }
 }
 
+/** Body: { "action", "reason", "role" }, each one of the answers in lib/people.ts. */
+async function answerByHand(request: Request, caseId: number, lineId: string) {
+  const body = await request.json().catch(() => null);
+  if (!isDecision(body)) return refuse(400, "Choose what to do, why, and who decides.");
+  if (!(await decideByHand(caseId, lineId, body))) return refuse(409, "This delivery is no longer on hold here. Reload the page.");
+  return Response.json({ ok: true });
+}
+
+/** Body: { "fault": one of FAULTS in lib/practice.ts } */
+async function breakIt(request: Request) {
+  const body = await request.json<{ fault?: unknown }>().catch(() => null);
+  if (!isFault(body?.fault)) return refuse(400, "Unknown test");
+  // With every AI switched off nothing is sent to Google, so that test may run anywhere.
+  if (body.fault !== "ai" && !mayStartRun(request.cf?.country)) return refuse(403, "Google does not allow its free AI in your region. The test that switches off every AI still works.");
+  try {
+    return Response.json(await startDrill(body.fault));
+  } catch (e) {
+    if (e instanceof DailyLimit) return refuse(429, "Today's practice runs are used up, to protect the free AI allowance. More become free every hour.");
+    throw e;
+  }
+}
+
 // Everything else is a file in public/, which Cloudflare serves without running this code.
 export default {
   async fetch(request) {
@@ -58,6 +82,14 @@ export default {
     if (steps && request.method === "GET") return Response.json(await caseSteps(Number(steps[1])));
     const label = /^\/api\/cases\/(\d{1,9})\/lines\/(L\d{2})\/(photo|code)$/.exec(pathname);
     if (label && request.method === "POST") return answerLabel(request, Number(label[1]), label[2], label[3] as "photo" | "code");
+    const hand = /^\/api\/cases\/(\d{1,9})\/lines\/(L\d{2})\/decision$/.exec(pathname);
+    if (hand && request.method === "POST") return answerByHand(request, Number(hand[1]), hand[2]);
+    const drill = /^\/api\/practice\/(\d{1,9})$/.exec(pathname);
+    if (drill && request.method === "GET") {
+      const state = await drillState(Number(drill[1]));
+      return state ? Response.json(state) : refuse(404, "Not found");
+    }
+    if (pathname === "/api/practice" && request.method === "POST") return breakIt(request);
     if (pathname !== "/api/cases") return refuse(404, "Not found");
     if (request.method === "GET") return Response.json(await overview());
     if (request.method === "POST") return startCase(request);

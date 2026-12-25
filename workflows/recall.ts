@@ -3,8 +3,10 @@ import { challenge, judge, read, type Opinion } from "../lib/agents.ts";
 import { lines, type Line } from "../lib/bakery.ts";
 import { describe, keepHold, plan, reach, reasonOf, RELEASE } from "../lib/changes.ts";
 import { q, qAll, type Row } from "../lib/db.ts";
+import { practice, type Fault } from "../lib/practice.ts";
 import { productText } from "../lib/openfda.ts";
-import { closest, codeCheck, settle, shortlist, type Facts } from "../lib/rules.ts";
+import { byWords, candidates, closest, codeCheck, settle, shortlist, type Facts } from "../lib/rules.ts";
+import { readOpenFda } from "../lib/watch.ts";
 
 /** How this notice differs from the one of the case it reopens. named: deliveries the new text shares a word with. facts is set when no delivery needs the AI. */
 type Change = { earlier: number; done: boolean; named: string[]; touched: string[]; codes: boolean; facts: Facts | null };
@@ -12,18 +14,21 @@ type Change = { earlier: number; done: boolean; named: string[]; touched: string
 const AI = { retries: { limit: 3, delay: "10 seconds", backoff: "linear" }, timeout: "5 minutes" } as const;
 
 /** One recall, start to finish. Each step's result is saved, so a crash resumes from the last finished one. */
-export class RecallWorkflow extends WorkflowEntrypoint<Env, { caseId: number }> {
-  async run(event: WorkflowEvent<{ caseId: number }>, step: WorkflowStep) {
-    const { caseId } = event.payload;
+export class RecallWorkflow extends WorkflowEntrypoint<Env, { caseId: number; fault?: Fault }> {
+  async run(event: WorkflowEvent<{ caseId: number; fault?: Fault }>, real: WorkflowStep) {
+    const { caseId, fault } = event.payload;
+    const step = fault ? broken(real, caseId, fault) : real;
     try {
+      if (fault === "feed") await step.do("read openFDA while it is down", () => readFeed(caseId, "down"));
       const change = await step.do("compare with earlier", () => compareWithEarlier(caseId));
       const facts = change?.facts ?? (await step.do("read notice", AI, (ctx) => readNotice(caseId, ctx.attempt)));
-      const candidates = await step.do("shortlist deliveries", () => (change ? findChanged(caseId, facts, change) : findCandidates(caseId, facts)));
+      const chosen = await step.do("shortlist deliveries", () => (change ? findChanged(caseId, facts, change) : findCandidates(caseId, facts)));
       // Two at a time keeps us inside the free AI limits.
-      for (let i = 0; i < candidates.length; i += 2) {
-        await Promise.all(candidates.slice(i, i + 2).map((l) => this.checkLine(step, caseId, facts, l)));
+      for (let i = 0; i < chosen.length; i += 2) {
+        await Promise.all(chosen.slice(i, i + 2).map((l) => this.checkLine(step, caseId, facts, l)));
       }
       await step.do("finish", () => finish(caseId, "done", null));
+      if (fault === "feed") await real.do("read openFDA again", QUICK, () => practice("none", () => readFeed(caseId, "back")));
     } catch (e) {
       // Never leave a case looking busy, or finished, when it is neither.
       await step.do("mark as stopped", () => finish(caseId, "failed", (e as Error).message));
@@ -42,6 +47,31 @@ export class RecallWorkflow extends WorkflowEntrypoint<Env, { caseId: number }> 
     }
     await step.do(`decide ${line.id}`, () => saveFinding(caseId, facts, line, first, second));
   }
+}
+
+const QUICK = { retries: { limit: 2, delay: "1 second", backoff: "constant" }, timeout: "2 minutes" } as const;
+
+/** A practice run goes through the very same steps. This only adds the fault, shortens the waits, and lists every failed try. */
+function broken(step: WorkflowStep, caseId: number, fault: Fault): WorkflowStep {
+  type Work = (ctx: { attempt: number }) => Promise<unknown>;
+  const wrap = (name: string, work: Work): Work => (ctx) =>
+    practice(fault, async () => {
+      try {
+        if (fault === "crash" && name.startsWith("challenge") && ctx.attempt === 1) throw new Error("the run was cut off here");
+        return await work(ctx);
+      } catch (e) {
+        await log(caseId, `failed:${name}:${ctx.attempt}`, "Failure", `Step "${name}", try ${ctx.attempt}: ${(e as Error).message.slice(0, 300)}`);
+        throw e;
+      }
+    });
+  return { do: (name: string, a: Work | object, b?: Work) => step.do(name, QUICK, wrap(name, b ?? (a as Work)) as never) } as unknown as WorkflowStep;
+}
+
+/** Only in practice: reads openFDA for real, once while it is switched off and once after it is back. */
+async function readFeed(caseId: number, state: "down" | "back") {
+  const ok = await readOpenFda(0);
+  const [s] = await q("select ok_at from sources where name = 'openFDA'");
+  await log(caseId, `feed:${state}`, "Watcher", ok ? "openFDA answers again and the missed days were read" : `openFDA could not be read. ${s?.ok_at ? `The last good copy is from ${s.ok_at} UTC and stays in use` : "There is no earlier copy"}. Recalls from the FDA announcements go on`);
 }
 
 async function log(caseId: number, key: string, agent: string, summary: string, provider = "code", ms = 0, attempt = 1) {
@@ -87,14 +117,15 @@ const allCodes = (l: Line, labels: Row[]) => [l.code, labels.find((x) => x.line_
 async function findChanged(caseId: number, facts: Facts, change: Change): Promise<Line[]> {
   const [rows, notices, labels] = await qAll([
     ["select line_id, verdict, coalesce(kept_from, case_id) origin from findings where case_id = ?1", [change.earlier]],
-    ["select c.facts, v.body from cases c join notice_versions v on v.id = c.version_id where c.id in (?1, ?2)", [change.earlier, caseId]],
+    ["select c.id, c.facts, v.body, v.notice_id from cases c join notice_versions v on v.id = c.version_id where c.id in (?1, ?2)", [change.earlier, caseId]],
     ["select line_id, code from labels", []],
   ]);
   // The code result under each of the two notices. Two readings of one text can differ, so it only counts when codes or dates in the text changed too.
   const codes = (l: Line) => notices.map((n) => codeCheck(allCodes(l, labels), JSON.parse(n.facts ?? "null")?.products ?? [], n.body));
   const moved = (l: Line) => change.codes && new Set(codes(l)).size > 1;
   const earlier = new Map(rows.map((r) => [r.line_id, r.verdict]));
-  const found = shortlist(facts.products.map((p) => `${p.brand} ${p.product}`).join(" "), lines);
+  const mine = notices.find((n) => n.id === caseId)!;
+  const found = candidates(facts, productText(mine.notice_id, mine.body), lines);
   const { again, keep, drop } = plan(
     lines,
     earlier,
@@ -129,7 +160,8 @@ async function readNotice(caseId: number, attempt: number): Promise<Facts> {
 }
 
 async function findCandidates(caseId: number, facts: Facts): Promise<Line[]> {
-  const found = shortlist(facts.products.map((p) => `${p.brand} ${p.product}`).join(" "), lines);
+  const [r] = await q("select v.notice_id, v.body from cases c join notice_versions v on v.id = c.version_id where c.id = ?1", [caseId]);
+  const found = candidates(facts, productText(r.notice_id, r.body), lines);
   await log(caseId, "shortlist", "Matcher", `${found.length} of ${lines.length} deliveries share a brand or product word`);
   return found;
 }
@@ -171,13 +203,25 @@ async function saveFinding(caseId: number, facts: Facts, line: Line, first: Opin
   await log(caseId, `decide:${line.id}`, "Rules", `${line.brand} ${line.name}: ${verdict} (code ${now.code}${row.before ? `, was ${row.before}` : ""})`);
 }
 
+const UNREAD = "No AI could finish this notice. The name of this delivery resembles a line in it";
+
 async function finish(caseId: number, status: "done" | "failed", error: string | null) {
   await qAll([
+    // A stopped run still tells people which deliveries to look at, found without AI. A later run may replace these (kept_from), and one that finishes removes the rest.
+    ...(status === "failed" ? await byWordsAlone(caseId) : [["delete from findings where case_id = ?1 and reason = ?2", [caseId, UNREAD]] as [string, unknown[]]]),
     // Last guard, also for an earlier case that was still running when this one began: a hold or check in the earlier case is never "no match" here.
     [`insert into findings (case_id, line_id, verdict, reason, quote, ask, kept_from)
       select c.id, f.line_id, 'check', ?2, f.quote, ?3, c.id from cases c join findings f on f.case_id = c.reopens
       where ?1 in (c.id, c.reopens) and f.verdict <> 'no_match'
       on conflict (case_id, line_id) do update set verdict = 'check', ask = excluded.ask where findings.verdict = 'no_match'`, [caseId, GONE, RELEASE]],
     ["update cases set status = ?2, error = ?3, finished_at = datetime('now') where id = ?1 and status = 'open'", [caseId, status, error]],
+  ]);
+}
+
+async function byWordsAlone(caseId: number): Promise<[string, unknown[]][]> {
+  const [r] = await q("select v.notice_id, v.body from cases c join notice_versions v on v.id = c.version_id where c.id = ?1", [caseId]);
+  return byWords(productText(r.notice_id, r.body), lines).map(({ line, quote }) => [
+    "insert into findings (case_id, line_id, verdict, reason, quote, ask, kept_from) values (?1,?2,'check',?3,?4,'Compare this label with the notice',?1) on conflict do nothing",
+    [caseId, line.id, UNREAD, quote],
   ]);
 }

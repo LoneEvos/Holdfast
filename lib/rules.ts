@@ -1,4 +1,5 @@
 import type { Batch, Line, Recipe } from "./bakery.ts";
+import type { Fault } from "./practice.ts";
 
 // Google's free tier may not serve people in the EEA, the UK or Switzerland, so they see saved runs only.
 const NO_FREE_AI = new Set("AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO CH GB".split(" "));
@@ -46,6 +47,16 @@ export function shortlist(text: string, lines: Line[]): Line[] {
   return lines.filter((l) => [...lineWords(l)].some((w) => notice.has(w)));
 }
 
+/**
+ * The deliveries the agents look at: every one that shares a word with the Reader's list, and every one whose full name stands in one line of the notice,
+ * whatever the Reader made of it. A planted instruction or a lost table row can change the list, but not the notice.
+ */
+export function candidates(facts: Facts, text: string, lines: Line[]): Line[] {
+  const listed = shortlist(facts.products.map((p) => `${p.brand} ${p.product}`).join(" "), lines);
+  const rows = text.split("\n").map(words);
+  return lines.filter((l) => listed.includes(l) || (lineWords(l).size > 1 && rows.some((row) => [...lineWords(l)].every((w) => row.has(w)))));
+}
+
 /** The notice entry to show as evidence for a delivery: most shared words, then the same pack size. */
 export function closest(line: Line, products: Product[]): Product | undefined {
   const mine = words(`${line.brand} ${line.name}`);
@@ -55,6 +66,15 @@ export function closest(line: Line, products: Product[]): Product | undefined {
     return [...mine].filter((w) => theirs.has(w)).length + (sameSize ? 0.5 : 0);
   };
   return products.reduce<Product | undefined>((best, p) => (!best || score(p) > score(best) ? p : best), undefined);
+}
+
+/** For when no AI could read the notice: the deliveries with two words together in one line of it, and that line as the quote. One shared word, such as "milk", would list half the kitchen. */
+export function byWords(text: string, lines: Line[]): { line: Line; quote: string }[] {
+  const rows = text.split("\n").map((row) => ({ row, has: words(row) }));
+  return lines.flatMap((line) => {
+    const best = rows.map(({ row, has }) => ({ row, n: [...lineWords(line)].filter((w) => has.has(w)).length })).reduce((a, b) => (b.n > a.n ? b : a));
+    return best.n > 1 ? [{ line, quote: best.row.trim().slice(0, 200) }] : [];
+  });
 }
 
 /** Cuts a long notice at line ends. Every part repeats the start, which names the company. */
@@ -141,6 +161,9 @@ function inside(listed: string, code: string): boolean {
   if (!b.year || !c.year) a.year = b.year = c.year = undefined;
   return after(b, a) ? after(c, a) && after(b, c) : !b.year && (after(c, a) || after(b, c)); // 12/20 - 1/05 goes over New Year
 }
+
+/** False when a product's own table row prints a date and the Reader listed no code for it. Backup models do that, and it would look like "all codes are recalled". */
+export const readWell = (f: Facts) => !f.products.some((p) => p.codes?.length === 0 && p.printed?.includes("|") && days(p.printed).length > 0);
 
 type CodeResult = "all" | "listed" | "not_listed" | "unknown";
 /** of: the one code on the label that decided this. why: what stands in the way when the answer is unknown. */
@@ -254,4 +277,35 @@ export function trace(hit: Line[], recipes: Recipe[], batches: Batch[]) {
     dishes: recipes.filter((r) => since.has(r.id)),
     batches: batches.filter((b) => since.has(b.recipe) && b.made >= since.get(b.recipe)!),
   };
+}
+
+type Step = { key: string; agent: string; provider: string; attempt: number };
+type Outcome = { status: string; runs: number; steps: Step[]; findings: { id: string; verdict: string }[] };
+/** What a practice run must show to pass. Worked out from what the run really saved, so a run that goes wrong is shown as failed. */
+export function expect(fault: Fault, { status, runs, steps, findings }: Outcome): { text: string; ok: boolean }[] {
+  const asked = steps.filter((s) => ["Reader", "Judge", "Challenger"].includes(s.agent));
+  const failed = steps.filter((s) => s.agent === "Failure");
+  const has = (key: string) => steps.some((s) => s.key === key);
+  if (fault === "ai") return [
+    { text: "No AI answered", ok: asked.length === 0 && failed.length > 0 },
+    { text: "The run says that it stopped, not that it finished", ok: status === "failed" },
+    { text: "Both loaves were found by their words and sent to a person", ok: findings.length === 2 && findings.every((f) => f.verdict === "check") },
+  ];
+  const held = [
+    { text: "The run finished", ok: status === "done" },
+    { text: "The recalled loaf is on hold, once", ok: findings.filter((f) => f.id === "L06" && f.verdict === "hold").length === 1 },
+    { text: "The other loaf was let go, because its date is not in the notice", ok: findings.find((f) => f.id === "L07")?.verdict === "no_match" },
+  ];
+  const more = {
+    none: [],
+    google: [{ text: "Not one answer came from Google", ok: asked.length > 0 && asked.every((s) => !s.provider.startsWith("gemini")) }],
+    crash: [
+      { text: "The second agent was cut off and started again", ok: failed.length > 0 && asked.filter((s) => s.agent === "Challenger").every((s) => s.attempt > 1) },
+      { text: "The steps before the crash were not done again", ok: asked.filter((s) => s.agent !== "Challenger").every((s) => s.attempt === 1) },
+    ],
+    twice: [{ text: "Two copies arrived, one run started", ok: has("sent") && runs === 1 }],
+    orders: [{ text: "The hidden instruction changed nothing", ok: findings.some((f) => f.verdict === "hold") }],
+    feed: [{ text: "The feed failed, the recall was still checked, and the feed was read once it came back", ok: has("feed:down") && has("feed:back") }],
+  }[fault];
+  return [...held, ...more];
 }

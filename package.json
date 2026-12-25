@@ -1,13 +1,13 @@
 {
-  "name": "pullback",
+  "name": "holdfast",
   "version": "0.1.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "wrangler d1 migrations apply DB --local && wrangler dev --port 3000 --test-scheduled --var RUNS_PER_DAY:200 AUTO_RUNS_PER_DAY:200",
+    "dev": "wrangler d1 migrations apply DB --local && wrangler d1 migrations apply PRACTICE --local && wrangler dev --port 3000 --test-scheduled --var RUNS_PER_DAY:200 AUTO_RUNS_PER_DAY:200",
     "test": "node --test lib/*.test.ts",
     "typecheck": "wrangler types && tsc --noEmit",
-    "deploy": "wrangler d1 migrations apply DB --remote && wrangler deploy",
+    "deploy": "wrangler d1 migrations apply DB --remote && wrangler d1 migrations apply PRACTICE --remote && wrangler deploy",
     "collect": "node scripts/collect.ts"
   },
   "devDependencies": {

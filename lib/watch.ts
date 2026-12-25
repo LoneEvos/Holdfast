@@ -2,9 +2,10 @@ import { env } from "cloudflare:workers";
 import { lines } from "./bakery.ts";
 import { CURRENT, openCase, places, RUNS_TODAY } from "./cases.ts";
 import { q, qAll, type Row } from "./db.ts";
+import { fault } from "./practice.ts";
 import { saveCheck, saveNotice, versionHash } from "./notice.ts";
 import { productText, toNotices, type OpenFdaRecord } from "./openfda.ts";
-import { shortlist } from "./rules.ts";
+import { ASK_CODE, shortlist } from "./rules.ts";
 
 const CHECK_EVERY_DAYS = 0.25; // openFDA is updated about once a week
 const OPEN_PER_TICK = 1; // one recall alone can fill Gemini's free 15 requests a minute
@@ -26,6 +27,7 @@ export async function watch() {
     [`select v.id version_id, 'new' status from notice_versions v left join cases c on c.version_id = v.id
       where c.id is null and v.related = 1 and v.id = (select max(id) from notice_versions where notice_id = v.notice_id) order by v.id desc limit ${OPEN_PER_TICK}`, []],
     [RUNS_TODAY, []],
+    ...resetDemo(),
   ]);
   const days: number | null = source?.days ?? null;
   if ((days === null || days > CHECK_EVERY_DAYS) && (await readOpenFda(days))) return;
@@ -33,7 +35,22 @@ export async function watch() {
   await open([...unfinished, ...related], Math.min(OPEN_PER_TICK, Number(env.AUTO_RUNS_PER_DAY) - today));
 }
 
+/**
+ * Everyone who tries the demo shares one café, so what visitors enter is cleared again after a while. Decisions stop counting by themselves
+ * (see overview), codes are removed here. Set DEMO_RESET_MINUTES to "" for a real kitchen, where both must stay.
+ */
+function resetDemo(): [string, unknown[]][] {
+  if (!env.DEMO_RESET_MINUTES) return [];
+  const old = "(select line_id from labels where at < strftime('%Y-%m-%d %H:%M:%f', 'now', ?1))";
+  const age = [`-${env.DEMO_RESET_MINUTES} minutes`];
+  return [
+    [`update findings set verdict = 'check', reason = 'Same product, but the code on its label is not known' where ask = '${ASK_CODE}' and line_id in ${old}`, age],
+    [`delete from labels where line_id in ${old}`, age],
+  ];
+}
+
 async function records(search: string) {
+  if (fault() === "feed") throw new Error("openFDA is switched off for this practice run");
   const r = await fetch(`${env.OPENFDA_URL}?search=${search}&limit=1000`, { signal: AbortSignal.timeout(20_000) });
   if (!r.ok) throw new Error(`openFDA answered ${r.status}`);
   const { meta, results } = await r.json<{ meta?: { results?: { total?: number } }; results: OpenFdaRecord[] }>();
@@ -42,7 +59,7 @@ async function records(search: string) {
 }
 
 /** Returns false when openFDA could not be read. That must not stop the work on recalls we already have. */
-async function readOpenFda(days: number | null) {
+export async function readOpenFda(days: number | null) {
   try {
     // Always two extra weeks, because records are changed after they are published. Longer after an outage.
     const back = days === null ? 30 : Math.min(Math.ceil(days) + 14, 90);

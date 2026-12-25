@@ -1,4 +1,6 @@
 // The only file that talks to an AI provider. Gemini first, then three models at Groq when Gemini fails.
+import { fault } from "./practice.ts";
+
 type Schema = Record<string, unknown>;
 export type Answer<T> = { data: T; provider: string; ms: number };
 
@@ -11,6 +13,8 @@ class Busy extends Error {
 }
 
 async function post(url: string, headers: Record<string, string>, body: unknown): Promise<any> {
+  const off = fault();
+  if (off === "ai" || (off === "google" && url.includes("googleapis.com"))) throw new Error("is switched off for this practice run");
   const r = await fetch(url, {
     method: "POST",
     headers: { "content-type": "application/json", ...headers },
@@ -104,8 +108,10 @@ export async function weigh(input: string, questions: Record<string, Question>):
   return { data: answers, provider: DECIDER, ms: Date.now() - t };
 }
 
-export async function ask<T>(system: string, user: string, schema: Schema): Promise<Answer<T>> {
+/** good: a check in code. An answer that fails it is only used when no other model gives a better one. */
+export async function ask<T>(system: string, user: string, schema: Schema, good: (data: T) => boolean = () => true): Promise<Answer<T>> {
   const errors: string[] = [];
+  let weak: Answer<T> | undefined;
   for (const p of providers) {
     const key = p.key();
     if (!key) continue;
@@ -114,10 +120,13 @@ export async function ask<T>(system: string, user: string, schema: Schema): Prom
       const data = (await (p.patient ? patiently(() => p.ask(key, system, user, schema)) : p.ask(key, system, user, schema))) as T;
       const missing = (schema.required as string[]).filter((k) => !(k in (data as object)));
       if (missing.length) throw new Error("incomplete answer");
-      return { data, provider: p.name, ms: Date.now() - t };
+      const answer = { data, provider: p.name, ms: Date.now() - t };
+      if (good(data)) return answer;
+      weak ??= answer;
     } catch (e) {
       errors.push(`${p.name}: ${(e as Error).message}`);
     }
   }
+  if (weak) return weak;
   throw new Error(errors.join("; ") || "No AI key is set");
 }

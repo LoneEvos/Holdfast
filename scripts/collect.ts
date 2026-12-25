@@ -23,7 +23,7 @@ function save(statements: Statement[]) {
 }
 
 async function toRead() {
-  const r = await fetch(FEED, { headers: { "user-agent": "Mozilla/5.0 (Pullback recall reader)" }, signal: AbortSignal.timeout(20_000) });
+  const r = await fetch(FEED, { headers: { "user-agent": "Mozilla/5.0 (Holdfast recall reader)" }, signal: AbortSignal.timeout(20_000) });
   const links = r.ok ? feedLinks(await r.text()) : [];
   if (!links.length) throw new Error(`The FDA feed could not be read (${r.status})`);
   const pages: SavedPage[] = JSON.parse(database("--command", SAVED_PAGES.replace(/\s+/g, " ")))[0].results;

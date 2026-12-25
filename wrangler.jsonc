@@ -1,12 +1,17 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "pullback",
+  "name": "holdfast",
   "main": "worker.ts",
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat"],
-  "assets": { "directory": "./public" },
-  "d1_databases": [{ "binding": "DB", "database_name": "pullback", "database_id": "e7160d6e-db7e-43b0-9fcd-fc0cf21e6900" }],
-  "workflows": [{ "name": "pullback-recall", "binding": "RECALL", "class_name": "RecallWorkflow" }],
+  // Screens have addresses of their own (/recall/35), and all of them are the one page in public/.
+  "assets": { "directory": "./public", "not_found_handling": "single-page-application", "run_worker_first": ["/api/*"] },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "holdfast", "database_id": "e7160d6e-db7e-43b0-9fcd-fc0cf21e6900" },
+    // Where visitors break things on purpose. Same tables, nothing live.
+    { "binding": "PRACTICE", "database_name": "holdfast-practice", "database_id": "da08b1e7-4342-4a40-a2d7-651661ba1180", "migrations_dir": "migrations" }
+  ],
+  "workflows": [{ "name": "holdfast-recall", "binding": "RECALL", "class_name": "RecallWorkflow" }],
   "triggers": { "crons": ["*/30 * * * *"] },
   "vars": {
     "OPENFDA_URL": "https://api.fda.gov/food/enforcement.json",
@@ -14,7 +19,10 @@
     // Automatic runs stop first, so visitors always have some left.
     "RUNS_PER_DAY": "60",
     "AUTO_RUNS_PER_DAY": "40",
-    "PHOTOS_PER_DAY": "50"
+    "PHOTOS_PER_DAY": "50",
+    "PRACTICE_PER_DAY": "60",
+    // Visitors share one demo café. Their codes and decisions are cleared after this long. Empty for a real kitchen.
+    "DEMO_RESET_MINUTES": "60"
   },
   "observability": { "enabled": true }
 }

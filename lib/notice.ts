@@ -50,7 +50,7 @@ export type Statement = [sql: string, params: (string | null)[]];
 export async function fetchNotice(url: string): Promise<Notice> {
   const id = noticeId(url);
   const link = `https://www.fda.gov${PREFIX}${id}`;
-  const r = await fetch(link, { headers: { "user-agent": "Mozilla/5.0 (Pullback recall reader)" }, signal: AbortSignal.timeout(20_000) });
+  const r = await fetch(link, { headers: { "user-agent": "Mozilla/5.0 (Holdfast recall reader)" }, signal: AbortSignal.timeout(20_000) });
   if (!r.ok || !r.url.includes(id)) throw new Error(`The FDA site refused or moved this page (${r.status})`);
   const n = parseNotice(await r.text());
   if (!n.title || n.body.length < 200) throw new Error("This page does not look like a recall notice");
