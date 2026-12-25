@@ -19,9 +19,8 @@ void main() {
     float wave = sin(at.y * 7. + f * 2.4) * .5 + sin(at.y * 17. + f * 5.1) * .2, turn = clamp(swing * 7., -.6, .6);
     bend += on * wide * (-.09 * u + .03 * (fract(sin(f * 91.7) * 437.5) - .5) + .02 * wave);
     layers += on;
-    shade *= 1. - on * .16 * smoothstep(.78, .97, abs(u));
-    light += on * (.26 * exp(-pow((u - .34 - turn - .05 * wave) / .11, 2.)) + .13 * exp(-pow((u + .58 - turn) / .05, 2.))) * (.72 + .28 * sin(at.y * 5. + f));
-    light += on * .34 * smoothstep(1. - 5. * pixel, 1. - 2. * pixel, abs(u));
+    shade *= 1. - on * .08 * smoothstep(.78, .97, abs(u));
+    light += on * .2 * exp(-pow((u - .2 - turn - .05 * wave) / .3, 2.)) * (.8 + .2 * sin(at.y * 5. + f)); // one soft shine for each strip
   }
   vec2 to = crop.xy + (at + vec2(bend, 0)) * crop.zw;
   float blur = .0035 * min(layers, 2.);
@@ -84,7 +83,7 @@ export function hang(box, { strips = 7, open = false, react = false } = {}) {
   box.classList.add("curtain");
   box.classList.toggle("parted", open);
   const pen = canvas.getContext("2d");
-  const n = Math.min(strips, MOST), wide = 1.24 / n;
+  const n = Math.min(strips, MOST), wide = 1.04 / n; // side by side with a small overlap: more overlap looks like a second curtain
   // Each strip slides on the rail (x, speed v) and swings below it (s, speed w), in parts of the width.
   const all = Array.from({ length: n }, (_, i) => ({ home: (i + 0.5) / n, x: 0, v: 0, s: 0, w: 0 }));
   let parted = open ? 1 : 0, seen = false, frame = 0, last = 0, hand = null;
