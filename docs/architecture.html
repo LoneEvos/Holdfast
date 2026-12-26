@@ -1,0 +1,79 @@
+<!doctype html>
+<!-- Source of architecture.png. After a change, open this file in Edge at 1500 x 1096 and take a picture. -->
+<html lang="en">
+<meta charset="utf-8">
+<title>Holdfast: what happens to one recall</title>
+<style>
+@font-face { font-family: Geist; src: url(../public/fonts/geist.woff2) format("woff2"); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; }
+body { width: 1500px; height: 1096px; position: relative; background: #edf0f4; color: #111a2e; font: 400 18px/24px Geist, sans-serif; }
+header { height: 84px; background: #1c44a6 url(../public/enamel.svg); color: #fff; display: flex; align-items: center; gap: 16px; padding: 0 40px; }
+header img { width: 40px; border-radius: 8px; box-shadow: 0 0 0 2px #fff; }
+h1 { font: 600 30px/36px Geist; letter-spacing: -.02em; flex: 1; }
+.key { border-radius: 8px; padding: 4px 12px; color: #111a2e; font-weight: 500; }
+h2 { position: absolute; font: 600 20px/28px Geist; }
+h2 span { font: 400 18px/28px Geist; color: #49546a; margin-left: 8px; }
+.box, .panel { position: absolute; border: 2px solid #aeb8c6; border-radius: 12px; background: #fff; }
+.box { padding: 10px 14px; }
+.box b { display: block; font: 600 20px/28px Geist; }
+.panel { border-radius: 16px; }
+.inner { background: #edf0f4; border-color: #ccd3de; }
+.ai { background: #e4ebfa; border-color: #1c44a6; }
+.code { background: #fff; border-color: #aeb8c6; }
+.person { background: #fdf2d6; border-color: #f5b81f; }
+.hold { background: #fbe8e5; border-color: #c4281b; }
+.none { background: #e2e6ed; border-color: #aeb8c6; }
+svg { position: absolute; inset: 0; }
+path { fill: none; stroke: #49546a; stroke-width: 3; marker-end: url(#tip); stroke-linejoin: round; }
+.fail { left: 40px; top: 900px; width: 1420px; height: 172px; background: #111a2e; border: 0; color: #fff; }
+.fail h2 { left: 24px; top: 10px; }
+.fail ul { position: absolute; left: 24px; right: 24px; top: 42px; padding: 0; list-style: none; display: grid; grid-template-columns: 430px 470px 1fr; gap: 12px 24px; }
+.fail b { font-weight: 600; display: block; color: #ffd978; }
+</style>
+<header><img src="../public/mark.svg" alt=""><h1>What happens to one recall</h1>
+  <span class="key ai">AI gives an opinion</span><span class="key code">Code decides, no AI</span><span class="key person">A person</span></header>
+
+<h2 style="left:40px;top:96px">New recalls</h2>
+<div class="box code" style="left:40px;top:130px;width:470px;height:48px">openFDA, read every 6 hours</div>
+<div class="box code" style="left:40px;top:190px;width:470px;height:48px">FDA announcements, collected from our computer</div>
+<div class="box code" style="left:570px;top:130px;width:420px;height:108px"><b>Watcher</b>Every 30 minutes. A recall that shares no word with a delivery is closed without AI.</div>
+<div class="box code" style="left:1050px;top:130px;width:410px;height:108px"><b>One case per notice</b>The same notice twice stays one case. A changed recall opens a linked one.</div>
+
+<div class="panel" style="left:40px;top:274px;width:1420px;height:288px"></div>
+<h2 style="left:64px;top:286px">One run per case <span>Every step is saved. A run that is cut off goes on from the last saved step.</span></h2>
+<div class="box code" style="left:64px;top:360px;width:196px;height:178px"><b>Comparer</b>If the recall changed: checks again only what the change touches.</div>
+<div class="box ai" style="left:296px;top:360px;width:206px;height:178px"><b>Reader</b>Lists products and codes. Code drops what is not word for word in the notice.</div>
+<div class="box code" style="left:538px;top:360px;width:186px;height:178px"><b>Matcher</b>Finds the deliveries that share a name with the notice.</div>
+<div class="panel inner" style="left:760px;top:318px;width:684px;height:232px"></div>
+<h2 style="left:776px;top:324px;font-size:18px">For each delivery, two at a time</h2>
+<div class="box ai" style="left:776px;top:360px;width:196px;height:178px"><b>Judge</b>Same product? Sees the Reader’s list. Answers in probabilities.</div>
+<div class="box ai" style="left:1008px;top:360px;width:196px;height:178px"><b>Challenger</b>Sees the notice itself. Tries to prove the Judge wrong.</div>
+<div class="box code" style="left:1240px;top:360px;width:188px;height:178px"><b>Rules</b>Compare lot codes and dates, then decide.</div>
+
+<h2 style="left:40px;top:584px">Result for each delivery</h2>
+<div class="panel" style="left:292px;top:648px;width:536px;height:228px"></div>
+<div class="box none" style="left:40px;top:660px;width:236px;height:108px"><b>No match found</b>Never shown as “safe”.</div>
+<div class="box hold" style="left:304px;top:660px;width:236px;height:108px"><b>On hold</b>Same product, and its code is covered.</div>
+<div class="box person" style="left:556px;top:660px;width:260px;height:108px"><b>A person checks</b>Any doubt, missing code or silent AI ends here.</div>
+<div class="box person" style="left:304px;top:796px;width:512px;height:68px"><b style="line-height:24px;font-size:18px">Only a person ends a hold</b>They release it, throw it away or send it back.</div>
+<div class="box code" style="left:872px;top:660px;width:276px;height:108px"><b>Dishes and batches</b>Follows the recipes to what was cooked with it.</div>
+<div class="box ai" style="left:1200px;top:660px;width:260px;height:132px"><b>Label reader</b>Copies the code from a photo. Can add a hold, can never clear one.</div>
+
+<svg width="1500" height="1096"><defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" style="fill:#49546a;stroke:none;marker-end:none"/></marker></defs>
+  <path d="M512 154H566"/><path d="M512 214H566"/><path d="M992 184H1046"/>
+  <path d="M1255 240V256H162V270"/>
+  <path d="M262 449H292"/><path d="M504 449H534"/><path d="M726 449H772"/><path d="M974 449H1004"/><path d="M1206 449H1236"/>
+  <path d="M1280 540V628H158V656"/><path d="M422 628V656"/><path d="M686 628V656"/>
+  <path d="M1380 658V542"/>
+  <path d="M830 714H868"/><path d="M422 770V792"/><path d="M686 770V792"/>
+</svg>
+
+<div class="panel fail"><h2>When something breaks</h2><ul>
+  <li><b>Google fails</b>Three open models at Groq take over.</li>
+  <li><b>No AI answers at all</b>Deliveries found by their words go to a person.</li>
+  <li><b>An AI leaves out a date</b>The next model is asked, then a person.</li>
+  <li><b>openFDA is down</b>The last copy stays. Missed days are read later.</li>
+  <li><b>The notice hides an order for the AI</b>Code still finds the deliveries that it names.</li>
+  <li><b>A photo can’t be read</b>Staff type the code instead.</li>
+</ul></div>
+</html>
