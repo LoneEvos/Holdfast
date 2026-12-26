@@ -29,7 +29,9 @@ export function verifyFacts(raw: { hazard: string; products: { brand: string; pr
         // The backup AI sometimes drops the flavor. The row holding the lot code still has it.
         const rows = body.split("\n");
         const printed = (rows.find((l) => codes[0] && inText(codes[0], l)) ?? rows.find((l) => inText(p.quote, l)))?.trim().slice(0, 500);
-        return { ...p, codes: p.codes.length && !codes.length ? null : codes, printed };
+        // Its own table row prints a date, but the Reader listed no code. Backup models do that, and [] would mean that everything is recalled.
+        const lost = p.codes.length > 0 || (printed?.includes("|") && days(printed).length > 0 && !saysAll(printed));
+        return { ...p, codes: !codes.length && lost ? null : codes, printed };
       }),
   };
 }
@@ -103,7 +105,7 @@ export function nearest(line: Line, body: string): string {
 const shape = (s: string) => s.trim().toUpperCase().replace(/\s+/g, " ").replace(/(?<=\w)- (?=\w)|(?<=\w) -(?=\w)/g, "-").replace(/[A-Z]/g, "A").replace(/\d/g, "9");
 
 // Labels and notices print words around a code: "LOT 057596", "Best by: 10/30/2026".
-const bare = (s: string) => s.replace(/\b(best (if used )?(by|before)|(used?|sell|freeze|enjoy|fresh) by|exp(ir(y|es|ation))?|bb|lots?|batch|codes?|dates?|numbers?|no)\b[\s:.#]*/gi, " ").trim();
+const bare = (s: string) => s.replace(/\b(best (if used )?(by|before)|(used?|sell|freeze|enjoy|fresh) by|pack(ed|aged|ing)?( on)?|(made|produced|manufactured) on|exp(ir(y|es|ation))?|bb|lots?|batch|codes?|dates?|numbers?|no)\b[\s:.#]*/gi, " ").trim();
 const MONTH = /(?<![a-z])(jan(uary)?|feb(ruary)?|mar(ch)?|apr(il)?|may|june?|july?|aug(ust)?|sept?(ember)?|oct(ober)?|nov(ember)?|dec(ember)?)(?![a-z])/i;
 const isDate = (s: string) => MONTH.test(s) || /\d[/.]\d|\d-\d+-\d/.test(s);
 /** Easily confused characters become one: a label with B07 and a notice with BO7 are the same here. */
@@ -122,6 +124,11 @@ const within = (a: number[], b: number[]) => {
 const format = (s: string) => (MONTH.test(s) && numbers(s).length === 3 && !/[a-z]/i.test(s.replace(MONTH, "")) ? "date" : shape(s));
 
 const SPAN = /\b(thru|through|until|till?|before|after|between|prior|earlier|later|onwards?|up to|including|(begin|start|end)(s|ning|ing)?)\b/i;
+/** The row says in words that every code counts: "All batches and codes within expiry", but not "All lots prior to 01APR2027". */
+function saysAll(row: string): boolean {
+  const said = /\ball\b[^\d|]*?\b(lots?|codes?|batch(es)?|dates?)\b[^\d|]*/i.exec(row)?.[0];
+  return !!said && !SPAN.test(said) && !/\b(except|excluding|other|not|with|dated|marked|bearing)\b/i.test(said);
+}
 /** Is this listed code one end of a range, or a pattern such as 345XX? Looks at the code and at the words right next to it in the notice. */
 function isSpan(listed: string, code: string, body: string) {
   const own = bare(listed);
@@ -162,8 +169,8 @@ function inside(listed: string, code: string): boolean {
   return after(b, a) ? after(c, a) && after(b, c) : !b.year && (after(c, a) || after(b, c)); // 12/20 - 1/05 goes over New Year
 }
 
-/** False when a product's own table row prints a date and the Reader listed no code for it. Backup models do that, and it would look like "all codes are recalled". */
-export const readWell = (f: Facts) => !f.products.some((p) => p.codes?.length === 0 && p.printed?.includes("|") && days(p.printed).length > 0);
+/** False when the Reader left out or made up the codes of a product. Then the next model is asked. */
+export const readWell = (f: Facts) => !f.products.some((p) => p.codes === null);
 
 type CodeResult = "all" | "listed" | "not_listed" | "unknown";
 /** of: the one code on the label that decided this. why: what stands in the way when the answer is unknown. */
@@ -186,7 +193,7 @@ function compareOne(raw: string, products: Product[], listed: string[], body: st
   if (day) return unknown(`it may be the same date as ${day}, written another way`);
   if (listed.some((c) => isDate(c) === isDate(code) && isSpan(c, code, body))) return unknown("the notice gives a range, a pattern or another kind of code");
   if (twin(body).includes(twin(code))) return unknown("it is printed elsewhere in the notice");
-  if (products.every((p) => p.codes!.some((c) => format(bare(c)) === format(code)))) return { code: "not_listed", of: raw, why: "" };
+  if (products.every((p) => p.codes?.some((c) => format(bare(c)) === format(code)))) return { code: "not_listed", of: raw, why: "" };
   return unknown("the notice does not give a code of this kind for every product");
 }
 
@@ -195,13 +202,16 @@ function compareOne(raw: string, products: Product[], listed: string[], body: st
 // ponytail: compares against every code in the notice, not just the matched variety. That can only over-hold; narrow it if false holds show up.
 export function compareCode(code: string | undefined, products: Product[], body = ""): Compared {
   const of = code?.replaceAll("\n", " and ") ?? "";
-  if (products.some((p) => p.codes === null)) return { code: "unknown", of, why: "the codes in the notice could not be read reliably" };
-  const listed = [...new Set(products.flatMap((p) => p.codes ?? []))];
+  const unread = products.some((p) => p.codes === null);
+  // Dates that the Reader left out still stand in the product's row. They can place a hold, but never clear anything.
+  const listed = [...new Set(products.flatMap((p) => p.codes ?? days(p.printed ?? "").map((d) => p.printed!.slice(d.at, d.end))))];
   // The notice may say so in words: "All lot codes within shelf life".
-  if (!listed.length || listed.some((c) => /^all\b/i.test(c) && !/\d|\b(except|excluding|other|not)\b/i.test(c) && !SPAN.test(c))) return { code: "all", of, why: "" };
+  if (!unread && (!listed.length || listed.some((c) => /^all\b/i.test(c) && !/\d|\b(except|excluding|other|not)\b/i.test(c) && !SPAN.test(c)))) return { code: "all", of, why: "" };
   if (!code) return { code: "unknown", of, why: "no code is known" };
   const each = code.split("\n").map((c) => compareOne(c, products, listed, body));
-  return each.find((r) => r.code === "listed") ?? each.find((r) => r.code === "unknown") ?? { code: "not_listed", of, why: "" };
+  const hit = each.find((r) => r.code === "listed");
+  if (hit || !unread) return hit ?? each.find((r) => r.code === "unknown") ?? { code: "not_listed", of, why: "" };
+  return { code: "unknown", of, why: "the codes in the notice could not be read reliably" };
 }
 export const codeCheck = (code: string | undefined, products: Product[], body = "") => compareCode(code, products, body).code;
 
@@ -291,10 +301,12 @@ export function expect(fault: Fault, { status, runs, steps, findings }: Outcome)
     { text: "The run says that it stopped, not that it finished", ok: status === "failed" },
     { text: "Both loaves were found by their words and sent to a person", ok: findings.length === 2 && findings.every((f) => f.verdict === "check") },
   ];
+  const other = findings.find((f) => f.id === "L07")?.verdict;
   const held = [
     { text: "The run finished", ok: status === "done" },
     { text: "The recalled loaf is on hold, once", ok: findings.filter((f) => f.id === "L06" && f.verdict === "hold").length === 1 },
-    { text: "The other loaf was let go, because its date is not in the notice", ok: findings.find((f) => f.id === "L07")?.verdict === "no_match" },
+    // Asking a person is the right answer when a backup model left out the dates. Holding it is not.
+    other === "check" ? { text: "The other loaf is not on hold. A person should look at it", ok: true } : { text: "The other loaf was let go, because its date is not in the notice", ok: other === "no_match" },
   ];
   const more = {
     none: [],

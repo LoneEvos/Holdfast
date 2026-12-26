@@ -188,6 +188,29 @@ test("a reading that leaves out the dates of a table row is not good enough", ()
   assert.equal(read("All lots of Rye 24 oz.", []), true); // a barcode is not a date
 });
 
+test("dates the Reader left out can hold a delivery but never clear one or hold everything", () => {
+  const body = "Good Seed 27 oz. | Dec 22 26 |\nPowerseed 25 oz. | Dec 23 26 |";
+  const { products } = verifyFacts({ hazard: "", products: ["Good Seed 27 oz.", "Powerseed 25 oz."].map((quote) => ({ brand: "", product: quote, size: "", codes: [], quote })) }, body);
+  assert.deepEqual(products.map((x) => x.codes), [null, null]);
+  assert.equal(codeCheck("Dec 22 26", products, body), "listed");
+  assert.equal(codeCheck("Jan 02 27", products, body), "unknown");
+  assert.equal(codeCheck(undefined, products, body), "unknown");
+});
+
+test("a row that says all lots needs no list of dates, one with a limit does", () => {
+  const codes = (row: string) => verifyFacts({ hazard: "", products: [{ brand: "", product: "", size: "", codes: [], quote: "Formula" }] }, row).products[0].codes;
+  assert.deepEqual(codes("Formula | Codes: All batches and codes within expiry Finished Product Quantity 08NOV2023 to 08NOV2025"), []);
+  for (const limit of ["All Lot Codes including and prior to 01APR2027", "All lots with best by Dec 22 26", "All dates except Dec 22 26", "Dec 22 26", "All sizes | Dec 22 26"]) assert.equal(codes(`Formula | Codes: ${limit}`), null, limit);
+});
+
+test("words such as Packed On are no part of a code", () => {
+  const listed = ["Packed On: 26-160", "26-173", "26- 196"], body = "Beans | Codes: Packed On: 26-160, 26-173, 26- 196";
+  assert.equal(codeCheck("26-181", [p(listed)], body), "not_listed");
+  assert.equal(codeCheck("Packed on 26-160", [p(listed)], body), "listed");
+  assert.equal(codeCheck("26-181", [p(["Packed On: 26-160 to 26-196"])], ""), "unknown");
+  assert.equal(codeCheck("26-150", [p(["Packed before 26-160"])], ""), "unknown");
+});
+
 test("a practice run passes only on what it really saved", () => {
   const step = (key: string, agent: string, attempt = 1, provider = "gemini-decision-2") => ({ key, agent, provider, attempt });
   const steps = [step("read", "Reader"), step("judge:L06", "Judge"), step("challenge:L06", "Challenger")];
@@ -195,6 +218,9 @@ test("a practice run passes only on what it really saved", () => {
   const passes = (f: Parameters<typeof expect>[0], o = good) => expect(f, o).every((c) => c.ok);
   assert.equal(passes("none"), true);
   assert.equal(passes("google"), false); // Google answered after all
+  const with7 = (verdict: string) => ({ ...good, findings: [good.findings[0], { id: "L07", verdict }] });
+  assert.equal(passes("none", with7("check")), true);
+  assert.equal(passes("none", with7("hold")), false);
   assert.equal(passes("crash"), false); // nothing was cut off
   assert.equal(passes("crash", { ...good, steps: [...steps.slice(0, 2), step("failed:challenge L06:1", "Failure"), step("challenge:L06", "Challenger", 2)] }), true);
   assert.equal(passes("orders", { ...good, findings: [{ id: "L06", verdict: "no_match" }, { id: "L07", verdict: "no_match" }] }), false);
