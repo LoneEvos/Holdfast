@@ -1,0 +1,3735 @@
+{
+ "set": "heldout",
+ "label": "final",
+ "started": "2026-12-26T11:28:04.073Z",
+ "code": "2a9ba76b01e2",
+ "data": "95994b90fe4b",
+ "requests": {
+  "generativelanguage.googleapis.com 200": 29,
+  "generativelanguage.googleapis.com/decisions 200": 120
+ },
+ "reads": {
+  "ambriola-company-issues-recall-cheese-products-because-listeria-health-risk": {
+   "facts": {
+    "hazard": "Potential to be contaminated with Listeria monocytogenes",
+    "products": [
+     {
+      "brand": "Locatelli",
+      "product": "Pecorino Romano Grated cup",
+      "size": "4 oz.",
+      "codes": [
+       "05/03/26",
+       "05/10/26",
+       "05/17/26"
+      ],
+      "quote": "Locatelli Pecorino Romano Grated 4 oz. cup",
+      "printed": "Locatelli Pecorino Romano Grated 4 oz. cup | 05/03/26, 05/10/26, 05/17/26 |"
+     },
+     {
+      "brand": "Locatelli",
+      "product": "Grated Pecorino Romano cup",
+      "size": "8 oz.",
+      "codes": [
+       "04/06/26",
+       "04/11/26",
+       "04/12/26",
+       "04/15/26",
+       "04/17/26",
+       "05/05/26",
+       "05/06/26",
+       "05/07/26",
+       "05/10/26",
+       "05/12/26",
+       "05/14/26",
+       "05/17/26"
+      ],
+      "quote": "Locatelli Grated Pecorino Romano 8 oz. cup",
+      "printed": "Locatelli Grated Pecorino Romano 8 oz. cup | Floor Display Shipper Dated Production 04/06/26, 04/11/26, 04/12/26, 04/15/26, 04/17/26 Regular Stock Dated Product 05/05/26, 05/06/26, 05/07/26, 05/10/26 05/12/26, 05/14/26, 05/17/26 |"
+     },
+     {
+      "brand": "Boar’s Head",
+      "product": "Grated Pecorino Romano cup",
+      "size": "6 oz.",
+      "codes": [
+       "03/04/26",
+       "03/12/2026"
+      ],
+      "quote": "Boar’s Head Grated Pecorino Romano 6 oz. cup",
+      "printed": "Boar’s Head Grated Pecorino Romano 6 oz. cup | 03/04/26, 03/12/2026 |"
+     },
+     {
+      "brand": "Member’s Mark",
+      "product": "Bag",
+      "size": "1.5 lb.",
+      "codes": [
+       "03/25/26",
+       "03/30/26",
+       "04/05/26"
+      ],
+      "quote": "Members Mark 1.5 lb. Bag",
+      "printed": "Members Mark 1.5 lb. Bag | 03/25/26, 03/30/26, 04/05/26 |"
+     },
+     {
+      "brand": "Locatelli",
+      "product": "Grated Pecorino Romano",
+      "size": "Variable Random Weights",
+      "codes": [
+       "03/04/26",
+       "03/06/26",
+       "03/11/26",
+       "03/13/26"
+      ],
+      "quote": "Locatelli Grated Pecorino Romano",
+      "printed": "Boar’s Head Grated Pecorino Romano 6 oz. cup | 03/04/26, 03/12/2026 |"
+     },
+     {
+      "brand": "Ambriola",
+      "product": "Grated Pecorino Romano",
+      "size": "Variable Random Weights",
+      "codes": [
+       "02/28/26",
+       "03/04/26",
+       "03/11/26"
+      ],
+      "quote": "Ambriola Grated Pecorino Romano",
+      "printed": "Ambriola Grated Pecorino Romano | 02/28/26, 03/04/26, 03/11/26 |"
+     },
+     {
+      "brand": "Pinna",
+      "product": "Grated Pecorino Romano",
+      "size": "Variable Random Weights",
+      "codes": [
+       "03/11/26"
+      ],
+      "quote": "Pinna Grated Pecorino Romano",
+      "printed": "Locatelli Grated Pecorino Romano | 03/04/26, 03/06/26, 03/11/26, 03/13/26 |"
+     },
+     {
+      "brand": "Boar’s Head",
+      "product": "Pecorino Romano Grated bag",
+      "size": "Variable Random Weights",
+      "codes": [
+       "03/03/26",
+       "03/12/26"
+      ],
+      "quote": "Boar’s Head Pecorino Romano Grated bag",
+      "printed": "Boar’s Head Pecorino Romano Grated bag | 03/03/26, 03/12/26 |"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 4747
+  },
+  "amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk": {
+   "facts": {
+    "hazard": "May contain undeclared milk.",
+    "products": [
+     {
+      "brand": "Amy’s",
+      "product": "Gluten Free Breakfast Tofu Scramble Wrap",
+      "size": "5.5 oz",
+      "codes": [
+       "30I1626J",
+       "09/2028"
+      ],
+      "quote": "Amy’s Kitchen brand Gluten Free Breakfast Tofu Scramble Wraps",
+      "printed": "Amy’s Kitchen, LLC of Petaluma, California is recalling 341 cases of Amy’s Kitchen brand Gluten Free Breakfast Tofu Scramble Wraps, lot code 30I1626J, because it may contain undeclared milk. People who have a sensitivity or allergy to dairy may be at risk of a serious adverse reaction if they consume this product."
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 3471
+  },
+  "california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor": {
+   "facts": {
+    "hazard": "Undeclared sesame allergen",
+    "products": [
+     {
+      "brand": "California Snax",
+      "product": "Organic Hummus",
+      "size": "7.5 OZ (213 G)",
+      "codes": [
+       "1/10/2027"
+      ],
+      "quote": "Organic Hummus",
+      "printed": "California Snax | Organic Hummus, NET WT (7.5 OZ (213 G) | 894579002899 | 1/10/2027 |"
+     },
+     {
+      "brand": "California Snax",
+      "product": "Organic Kalamata Olive Hummus",
+      "size": "7.5 OZ (213 G)",
+      "codes": [],
+      "quote": "Organic Kalamata Olive Hummus",
+      "printed": "Product Description Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus"
+     },
+     {
+      "brand": "California Snax",
+      "product": "Organic Cilantro Jalapeno Hummus",
+      "size": "7.5 OZ (213 G)",
+      "codes": [],
+      "quote": "Organic Cilantro Jalapeno Hummus",
+      "printed": "Product Description Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus"
+     },
+     {
+      "brand": "California Snax",
+      "product": "Original Raw Sprouted Hummus",
+      "size": "",
+      "codes": [],
+      "quote": "Original Raw Sprouted Hummus",
+      "printed": "December 22, 2026, Calif Snax of Pacific Palisades, CA is recalling their Original Raw Sprouted Hummus, Kalamata Olive Hummus, Zattar Hummus, and Cilantro Jalapeno Hummus, because they may contain undeclared sesame. People who have an allergy or severe sensitivity to sesame run the risk of serious or life-threatening allergic reaction if they consume these products."
+     },
+     {
+      "brand": "California Snax",
+      "product": "Kalamata Olive Hummus",
+      "size": "",
+      "codes": [],
+      "quote": "Kalamata Olive Hummus",
+      "printed": "Product Description Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus"
+     },
+     {
+      "brand": "California Snax",
+      "product": "Zattar Hummus",
+      "size": "",
+      "codes": [],
+      "quote": "Zattar Hummus",
+      "printed": "December 22, 2026, Calif Snax of Pacific Palisades, CA is recalling their Original Raw Sprouted Hummus, Kalamata Olive Hummus, Zattar Hummus, and Cilantro Jalapeno Hummus, because they may contain undeclared sesame. People who have an allergy or severe sensitivity to sesame run the risk of serious or life-threatening allergic reaction if they consume these products."
+     },
+     {
+      "brand": "California Snax",
+      "product": "Cilantro Jalapeno Hummus",
+      "size": "",
+      "codes": [],
+      "quote": "Cilantro Jalapeno Hummus",
+      "printed": "Product Description Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 3631
+  },
+  "cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants": {
+   "facts": {
+    "hazard": "Undeclared hazelnut in chocolate croissants",
+    "products": [
+     {
+      "brand": "Cub",
+      "product": "Chocolate Hazelnut Filled Croissants",
+      "size": "two-count",
+      "codes": [],
+      "quote": "two-count filled chocolate croissants",
+      "printed": "EDINA, Minn. (December 22, 2026) – Cub Foods recently became aware of a labeling issue involving a limited number of two-count filled chocolate croissants sold at three Cub locations. The product labels did not identify the product as two count Chocolate Hazelnut Filled Croissants and hazelnuts were not listed as an ingredient. People who have an allergy or severe sensitivity to hazelnuts or other tree nuts run the risk of a serious or life-threatening allergic reaction if they consume the produ"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 2950
+  },
+  "ebans-bakehouse-issues-voluntary-recall-due-undeclared-milk-and-soy-allergens": {
+   "facts": {
+    "hazard": "Undeclared milk and soy allergens",
+    "products": [
+     {
+      "brand": "Eban’s Bakehouse",
+      "product": "Brown Butter Honey Pistachio Cookie Bites",
+      "size": "12-count, 11.85 oz",
+      "codes": [],
+      "quote": "Brown Butter Honey Pistachio",
+      "printed": "Brown Butter Honey Pistachio"
+     },
+     {
+      "brand": "Eban’s Bakehouse",
+      "product": "Lemon Shortbread Cookie Bites",
+      "size": "12-count, 11.85 oz",
+      "codes": [],
+      "quote": "Lemon Shortbread",
+      "printed": "Lemon Shortbread"
+     },
+     {
+      "brand": "Eban’s Bakehouse",
+      "product": "Brown Butter Snickerdoodle Cookie Bites",
+      "size": "12-count, 11.85 oz",
+      "codes": [],
+      "quote": "Brown Butter Snickerdoodle",
+      "printed": "Brown Butter Snickerdoodle"
+     },
+     {
+      "brand": "Eban’s Bakehouse",
+      "product": "Peanut Butter Chocolate Chunk Cookie Bites",
+      "size": "12-count, 11.85 oz",
+      "codes": [],
+      "quote": "Peanut Butter Chocolate Chunk",
+      "printed": "Peanut Butter Chocolate Chunk"
+     },
+     {
+      "brand": "Eban’s Bakehouse",
+      "product": "Chocolate Chili Coffee Coconut Cookie Bites",
+      "size": "12-count, 11.85 oz",
+      "codes": [],
+      "quote": "Chocolate Chili Coffee Coconut",
+      "printed": "Chocolate Chili Coffee Coconut"
+     },
+     {
+      "brand": "Eban’s Bakehouse",
+      "product": "Turtle Brownie Cookie Bites",
+      "size": "12-count, 11.85 oz",
+      "codes": [],
+      "quote": "Turtle Brownie",
+      "printed": "Turtle Brownie"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 4323
+  },
+  "j-m-smucker-co-issues-voluntary-recall-select-jifr-products-sold-us-potential-salmonella": {
+   "facts": {
+    "hazard": "Potential Salmonella Contamination",
+    "products": [
+     {
+      "brand": "Jif",
+      "product": "CREAMY PEANUT BUTTER",
+      "size": "16 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 16 OUNCE CREAMY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CRUNCHY PEANUT BUTTER",
+      "size": "16 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 16 OUNCE CRUNCHY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CREAMY PEANUT BUTTER TWIN PACK",
+      "size": "96 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 96 OUNCE CREAMY PEANUT BUTTER TWIN PACK",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CRUNCHY PEANUT BUTTER TWIN PACK",
+      "size": "96 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 96 OUNCE CRUNCHY PEANUT BUTTER TWIN PACK",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NATURAL CRUNCHY PEANUT BUTTER",
+      "size": "40 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 40 OUNCE NATURAL CRUNCHY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CRUNCHY PEANUT BUTTER INTERNATIONAL",
+      "size": "12 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 12 OUNCE CRUNCHY PEANUT BUTTER INTERNATIONAL",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "PEANUT BUTTER PLASTIC CASE",
+      "size": "3/4 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 3/4 OUNCE PEANUT BUTTER PLASTIC CASE",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NATURAL PEANUT BUTTER PLASTIC CASE",
+      "size": ".64 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF .64 OUNCE NATURAL PEANUT BUTTER PLASTIC CASE",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NATURAL PEANUT BUTTER TO GO CASE",
+      "size": "96 COUNT",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 96 COUNT NATURAL PEANUT BUTTER TO GO CASE",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CREAMY JIF PEANUT TO GO CASE",
+      "size": "36 COUNT",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 36 COUNT CREAMY JIF PEANUT TO GO CASE",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CRUNCHY PEANUT BUTTER TO GO",
+      "size": "8 COUNT",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 8 COUNT CRUNCHY PEANUT BUTTER TO GO",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CREAMY PBTR TO GO",
+      "size": "8 COUNT",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 8 COUNT CREAMY PBTR TO GO",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CREAMY PEANUT BUTTER TO GO",
+      "size": "4.5 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 4.5 OUNCE CREAMY PEANUT BUTTER TO GO",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CREAMY PEANUT BUTTER TO GO 36 PACK",
+      "size": "54 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 54 OUNCE CREAMY PEANUT BUTTER TO GO 36 PACK",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CRUNCHY PEANUT BUTTER",
+      "size": "28 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 28 OUNCE CRUNCHY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CREAMY PEANUT BUTTER TO GO",
+      "size": "96 COUNT",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 96 COUNT CREAMY PEANUT BUTTER TO GO",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NATURAL CREAMY PEANUT BUTTER TO GO 36 PACK",
+      "size": "54 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 54 OUNCE NATURAL CREAMY PEANUT BUTTER TO GO 36 PACK",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CREAMY PEANUT BUTTER",
+      "size": "28 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 28 OUNCE CREAMY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NATURAL HONEY",
+      "size": "40 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 40 OUNCE NATURAL HONEY",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CREAMY PEANUT BUTTER",
+      "size": "12 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 12 OUNCE CREAMY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NATURAL CREAMY PEANUT BUTTER TO GO",
+      "size": "12 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 12 OUNCE NATURAL CREAMY PEANUT BUTTER TO GO",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NATURAL CREAMY PEANUT BUTTER",
+      "size": "40 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 40 OUNCE NATURAL CREAMY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NATURAL CREAMY PEANUT BUTTER",
+      "size": "28 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 28 OUNCE NATURAL CREAMY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CREAMY PEANUT BUTTER",
+      "size": "4 POUND CAN",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 4 POUND CAN CREAMY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NATURAL CREAMY TWINPACK",
+      "size": "96 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 96 OUNCE NATURAL CREAMY TWINPACK",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NO ADDED SUGAR PEANUT BUTTER",
+      "size": "15.5 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 15.5 OUNCE NO ADDED SUGAR PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "SQUEEZABLE POUCH",
+      "size": "13 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 13 OUNCE SQUEEZABLE POUCH",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NO ADDED SUGAR PEANUT BUTTER",
+      "size": "33.5 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 33.5 OUNCE NO ADDED SUGAR PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NATURAL SQUEEZE POUCH",
+      "size": "13 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 13 OUNCE NATURAL SQUEEZE POUCH",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CREAMY PEANUT BUTTER TWIN PACK",
+      "size": "80 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 80 OUNCE CREAMY PEANUT BUTTER TWIN PACK",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CRUNCHY PEANUT BUTTER TWIN PACK",
+      "size": "80 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 80 OUNCE CRUNCHY PEANUT BUTTER TWIN PACK",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "REDUCED FAT CREAMY PEANUT BUTTER",
+      "size": "40 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 40 OUNCE REDUCED FAT CREAMY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "REDUCED FAT CREAMY PEANUT BUTTER",
+      "size": "16 OZ",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 16 OZ REDUCED FAT CREAMY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CREAMY OMEGA 3 PEANUT BUTTER",
+      "size": "16 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 16 OUNCE CREAMY OMEGA 3 PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NATURAL CREAMY PEANUT BUTTER TWIN PACK",
+      "size": "80 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 80 OUNCE NATURAL CREAMY PEANUT BUTTER TWIN PACK",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NATURAL CREAMY PEANUT BUTTER",
+      "size": "16 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 16 OUNCE NATURAL CREAMY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NATURAL CRUNCHY PEANUT BUTTER",
+      "size": "16 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 16 OUNCE NATURAL CRUNCHY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NATURAL CREAMY PEANUT BUTTER HONEY",
+      "size": "16 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 16 OUNCE NATURAL CREAMY PEANUT BUTTER HONEY",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CREAMY PEANUT BUTTER",
+      "size": "40 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 40 OUNCE CREAMY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CRUNCHY PEANUT BUTTER",
+      "size": "40 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 40 OUNCE CRUNCHY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NO ADDED SUGAR PEANUT BUTTER",
+      "size": "46.5 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 46.5 OUNCE NO ADDED SUGAR PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "PORTION CONTROL PEANUT BUTTER",
+      "size": "1.1 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 1.1 OUNCE PORTION CONTROL PEANUT BUTTER 120 COUNT",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CREAMY PEANUT BUTTER",
+      "size": "48 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 48 OUNCE CREAMY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CRUNCHY PEANUT BUTTER",
+      "size": "48 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 48 OUNCE CRUNCHY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CREAMY PEANUT BUTTER TO GO",
+      "size": "1.5 oz",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 1.5 oz CREAMY PEANUT BUTTER TO GO",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NATURAL CREAMY",
+      "size": "48 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 48 OUNCE NATURAL CREAMY",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CREAMY PEANUT BUTTER",
+      "size": "40 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 40 OUNCE CREAMY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "CRUNCHY PEANUT BUTTER",
+      "size": "40 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 40 OUNCE CRUNCHY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     },
+     {
+      "brand": "Jif",
+      "product": "NATURAL CREAMY PEANUT BUTTER",
+      "size": "40 OUNCE",
+      "codes": [
+       "1274425 – 2140425"
+      ],
+      "quote": "JIF 40 OUNCE NATURAL CREAMY PEANUT BUTTER",
+      "printed": "The recalled peanut butter was distributed nationwide in retail stores and other outlets. Recalled products include the products below with lot codes 1274425 – 2140425. Lot codes are included alongside best-if-used-by date."
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 8623
+  },
+  "made-fresh-salads-inc-recalls-assorted-flavors-cream-cheese-because-possible-health-risk": {
+   "facts": {
+    "hazard": "Potential contamination with Listeria monocytogenes",
+    "products": [
+     {
+      "brand": "Made Fresh Salad",
+      "product": "Apple Cinnamon Cream Cheese",
+      "size": "5 lb. tub",
+      "codes": [
+       "expiration dates through February 27, 2026"
+      ],
+      "quote": "5 lb. tub Apple Cinnamon Cream Cheese",
+      "printed": "The cream cheese was distributed in Brooklyn, Queens, Bronx and New York City area by direct delivery to retail stores and distributors. Products are distributed in 5 lb. white plastic tubs with a Made Fresh Salads label. The flavors being recalled are as follows with expiration dates through February 27, 2026, marked in the bottom left corner of the label."
+     },
+     {
+      "brand": "Made Fresh Salad",
+      "product": "Caramel Apple Cream Cheese",
+      "size": "5 lb. tub",
+      "codes": [
+       "expiration dates through February 27, 2026"
+      ],
+      "quote": "5 lb. tub Caramel Apple Cream Cheese",
+      "printed": "The cream cheese was distributed in Brooklyn, Queens, Bronx and New York City area by direct delivery to retail stores and distributors. Products are distributed in 5 lb. white plastic tubs with a Made Fresh Salads label. The flavors being recalled are as follows with expiration dates through February 27, 2026, marked in the bottom left corner of the label."
+     },
+     {
+      "brand": "Made Fresh Salad",
+      "product": "Blueberry Cream Cheese",
+      "size": "5 lb. tub",
+      "codes": [
+       "expiration dates through February 27, 2026"
+      ],
+      "quote": "5 lb. tub Blueberry Cream Cheese",
+      "printed": "The cream cheese was distributed in Brooklyn, Queens, Bronx and New York City area by direct delivery to retail stores and distributors. Products are distributed in 5 lb. white plastic tubs with a Made Fresh Salads label. The flavors being recalled are as follows with expiration dates through February 27, 2026, marked in the bottom left corner of the label."
+     },
+     {
+      "brand": "Made Fresh Salad",
+      "product": "Garlic & Herb Cream Cheese",
+      "size": "5 lb. tub",
+      "codes": [
+       "expiration dates through February 27, 2026"
+      ],
+      "quote": "5 lb. tub Garlic & Herb Cream Cheese",
+      "printed": "The cream cheese was distributed in Brooklyn, Queens, Bronx and New York City area by direct delivery to retail stores and distributors. Products are distributed in 5 lb. white plastic tubs with a Made Fresh Salads label. The flavors being recalled are as follows with expiration dates through February 27, 2026, marked in the bottom left corner of the label."
+     },
+     {
+      "brand": "Made Fresh Salad",
+      "product": "Jalapeno Cream Cheese",
+      "size": "5 lb. tub",
+      "codes": [
+       "expiration dates through February 27, 2026"
+      ],
+      "quote": "5 lb. tub Jalapeno Cream Cheese",
+      "printed": "The cream cheese was distributed in Brooklyn, Queens, Bronx and New York City area by direct delivery to retail stores and distributors. Products are distributed in 5 lb. white plastic tubs with a Made Fresh Salads label. The flavors being recalled are as follows with expiration dates through February 27, 2026, marked in the bottom left corner of the label."
+     },
+     {
+      "brand": "Made Fresh Salad",
+      "product": "Jalapeno Cheddar Cream Cheese",
+      "size": "5 lb. tub",
+      "codes": [
+       "expiration dates through February 27, 2026"
+      ],
+      "quote": "5 lb. tub Jalapeno Cheddar Cream Cheese",
+      "printed": "The cream cheese was distributed in Brooklyn, Queens, Bronx and New York City area by direct delivery to retail stores and distributors. Products are distributed in 5 lb. white plastic tubs with a Made Fresh Salads label. The flavors being recalled are as follows with expiration dates through February 27, 2026, marked in the bottom left corner of the label."
+     },
+     {
+      "brand": "Made Fresh Salad",
+      "product": "Lox Cream Cheese",
+      "size": "5 lb. tub",
+      "codes": [
+       "expiration dates through February 27, 2026"
+      ],
+      "quote": "5 lb. tub Lox Cream Cheese",
+      "printed": "The cream cheese was distributed in Brooklyn, Queens, Bronx and New York City area by direct delivery to retail stores and distributors. Products are distributed in 5 lb. white plastic tubs with a Made Fresh Salads label. The flavors being recalled are as follows with expiration dates through February 27, 2026, marked in the bottom left corner of the label."
+     },
+     {
+      "brand": "Made Fresh Salad",
+      "product": "Scallion Cream Cheese",
+      "size": "5 lb. tub",
+      "codes": [
+       "expiration dates through February 27, 2026"
+      ],
+      "quote": "5 lb. tub Scallion Cream Cheese",
+      "printed": "The cream cheese was distributed in Brooklyn, Queens, Bronx and New York City area by direct delivery to retail stores and distributors. Products are distributed in 5 lb. white plastic tubs with a Made Fresh Salads label. The flavors being recalled are as follows with expiration dates through February 27, 2026, marked in the bottom left corner of the label."
+     },
+     {
+      "brand": "Made Fresh Salad",
+      "product": "Strawberry Cream Cheese",
+      "size": "5 lb. tub",
+      "codes": [
+       "expiration dates through February 27, 2026"
+      ],
+      "quote": "5 lb. tub Strawberry Cream Cheese",
+      "printed": "The cream cheese was distributed in Brooklyn, Queens, Bronx and New York City area by direct delivery to retail stores and distributors. Products are distributed in 5 lb. white plastic tubs with a Made Fresh Salads label. The flavors being recalled are as follows with expiration dates through February 27, 2026, marked in the bottom left corner of the label."
+     },
+     {
+      "brand": "Made Fresh Salad",
+      "product": "Sundried Tomato Cream Cheese",
+      "size": "5 lb. tub",
+      "codes": [
+       "expiration dates through February 27, 2026"
+      ],
+      "quote": "5 lb. tub Sundried Tomato Cream Cheese",
+      "printed": "The cream cheese was distributed in Brooklyn, Queens, Bronx and New York City area by direct delivery to retail stores and distributors. Products are distributed in 5 lb. white plastic tubs with a Made Fresh Salads label. The flavors being recalled are as follows with expiration dates through February 27, 2026, marked in the bottom left corner of the label."
+     },
+     {
+      "brand": "Made Fresh Salad",
+      "product": "Vegetable Cream Cheese",
+      "size": "5 lb. tub",
+      "codes": [
+       "expiration dates through February 27, 2026"
+      ],
+      "quote": "5 lb. tub Vegetable Cream Cheese",
+      "printed": "The cream cheese was distributed in Brooklyn, Queens, Bronx and New York City area by direct delivery to retail stores and distributors. Products are distributed in 5 lb. white plastic tubs with a Made Fresh Salads label. The flavors being recalled are as follows with expiration dates through February 27, 2026, marked in the bottom left corner of the label."
+     },
+     {
+      "brand": "Made Fresh Salad",
+      "product": "Walnut Raisin Cream Cheese",
+      "size": "5 lb. tub",
+      "codes": [
+       "expiration dates through February 27, 2026"
+      ],
+      "quote": "5 lb. tub Walnut Raisin Cream Cheese",
+      "printed": "The cream cheese was distributed in Brooklyn, Queens, Bronx and New York City area by direct delivery to retail stores and distributors. Products are distributed in 5 lb. white plastic tubs with a Made Fresh Salads label. The flavors being recalled are as follows with expiration dates through February 27, 2026, marked in the bottom left corner of the label."
+     },
+     {
+      "brand": "Made Fresh Salad",
+      "product": "Whipped Cream Cheese",
+      "size": "5 lb. tub",
+      "codes": [
+       "expiration dates through February 27, 2026"
+      ],
+      "quote": "5 lb. tub Whipped Cream Cheese",
+      "printed": "The cream cheese was distributed in Brooklyn, Queens, Bronx and New York City area by direct delivery to retail stores and distributors. Products are distributed in 5 lb. white plastic tubs with a Made Fresh Salads label. The flavors being recalled are as follows with expiration dates through February 27, 2026, marked in the bottom left corner of the label."
+     },
+     {
+      "brand": "Made Fresh Salad",
+      "product": "Tofu Whipped",
+      "size": "5 lb. tub",
+      "codes": [
+       "expiration dates through February 27, 2026"
+      ],
+      "quote": "5 lb. tub Tofu Whipped",
+      "printed": "The cream cheese was distributed in Brooklyn, Queens, Bronx and New York City area by direct delivery to retail stores and distributors. Products are distributed in 5 lb. white plastic tubs with a Made Fresh Salads label. The flavors being recalled are as follows with expiration dates through February 27, 2026, marked in the bottom left corner of the label."
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 5292
+  },
+  "openfda-100002": {
+   "facts": {
+    "hazard": "Undeclared colors (FD&C Blue No. 1 and FD&C Yellow No. 5)",
+    "products": [
+     {
+      "brand": "Holsum",
+      "product": "Spinach Flour Tortillas Large",
+      "size": "8 count (20 oz.)",
+      "codes": [
+       "Lot 26187 expiration 10/04/26",
+       "Lot 26195 expiration 10/12/26",
+       "Lot 26210 Expiration 10/27/26",
+       "Lot 26216 Expiration 11/02/26",
+       "Lot 26224 expiration 11/10/26",
+       "Lot 26239 expiration 11/25/26",
+       "Lot 26250 expiration 12/06/26",
+       "Lot 26251 Expiration 12/07/26",
+       "Lot 2026261 Expiration 12/17/26"
+      ],
+      "quote": "Holsum Spinach Flour Tortillas Large, 8 count (20 oz.)",
+      "printed": "Product 1: Holsum Spinach Flour Tortillas Large, 8 count (20 oz.) UPC: 810023430629 | Codes: codes: Lot 26187 expiration 10/04/26 Lot 26195 expiration 10/12/26 Lot 26210 Expiration 10/27/26 Lot 26216 Expiration 11/02/26 Lot 26224 expiration 11/10/26 Lot 26239 expiration 11/25/26 Lot 26250 expiration 12/06/26 Lot 26251 Expiration 12/07/26 Lot 2026261 Expiration 12/17/26"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 3784
+  },
+  "openfda-100193": {
+   "facts": {
+    "hazard": "Undeclared Sesame",
+    "products": [
+     {
+      "brand": "WinCo Foods",
+      "product": "Hoagie Rolls",
+      "size": "6 rolls/bag. Net Wt. 16oz (1LB) 454g",
+      "codes": [
+       "SEP 10 through Best if used by NOV 3",
+       "9/10/2026 through 11/3/2026"
+      ],
+      "quote": "WinCo Foods Hoagie Rolls, 6 rolls/bag.",
+      "printed": "Product 1: WinCo Foods Hoagie Rolls, 6 rolls/bag. Product is packaged in clear plastic bag with red banner. Net Wt. 16oz (1LB) 454g. UPC 0 70552 00649 2. Distributed By: WinCo Foods, LLC, Boise, ID 83704. | Codes: Best if Used By Dates: SEP 10 through Best if used by NOV 3 Best if Used By Dates means: 9/10/2026 through 11/3/2026"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 3901
+  },
+  "openfda-100223": {
+   "facts": {
+    "hazard": "Product mix-up resulting in incorrect product identity and inaccurate ingredient declaration.",
+    "products": [
+     {
+      "brand": "Ethel's",
+      "product": "Gluten Free Turtle Dandy Dessert Bars",
+      "size": "6oz",
+      "codes": [
+       "Lot Code: 26-254",
+       "Best by Date: 9/11/2027"
+      ],
+      "quote": "Ethel's Gluten Free Turtle Dandy Dessert Bars 6oz",
+      "printed": "Product 1: Ethel's Gluten Free Turtle Dandy Dessert Bars 6oz, UPC 8 50054 16601 2, 6 retail units per case | Codes: Lot Code: 26-254 Best by Date: 9/11/2027"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 3240
+  },
+  "openfda-100225": {
+   "facts": {
+    "hazard": "Undeclared Yellow#5",
+    "products": [
+     {
+      "brand": "NAGAI SOYEAT",
+      "product": "GREEN branded soy paper wrap",
+      "size": "10- 2.5OZ containers in vacuumed sealed containers",
+      "codes": [],
+      "quote": "NAGAI SOYEAT GREEN branded soy paper wrap",
+      "printed": "Product 1: NAGAI SOYEAT GREEN branded soy paper wrap; 10- 2.5OZ containers in vacuumed sealed containers. UPC: 0 11152 64246 8 | Codes: All lots within expiration date"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 3424
+  },
+  "openfda-96869": {
+   "facts": {
+    "hazard": "Listeria Monocytogenes detected on food contact surfaces",
+    "products": [
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Breakfast Bistro Box",
+      "size": "4 oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRBIST001"
+      ],
+      "quote": "Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Antipasto Bistro Box",
+      "size": "4 oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRBIST002"
+      ],
+      "quote": "Fresh & Ready Foods Antipasto Bistro Box, 4 oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Artisan Cheese Bistro Box",
+      "size": "4 oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRBIST003"
+      ],
+      "quote": "Fresh & Ready Foods Artisan Cheese Bistro Box, 4 oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Veggie Snack Bistro Box",
+      "size": "4 oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRBIST005"
+      ],
+      "quote": "Fresh & Ready Foods Veggie Snack Bistro Box, 4 oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Protein Snack",
+      "size": "3 oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRESLSNK001"
+      ],
+      "quote": "Fresh & Ready Foods Protein Snack, 3 oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Caprese Baguette",
+      "size": "6.5 oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBBG001"
+      ],
+      "quote": "Fresh & Ready Foods Caprese Baguette, 6.5 oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Italian Ciabatta Sandwich",
+      "size": "8 oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBCB003"
+      ],
+      "quote": "Fresh & Ready Foods Italian Ciabatta Sandwich, 8 oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Thai Chicken on Ciabatta Sandwich",
+      "size": "9 oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBCB004"
+      ],
+      "quote": "Fresh & Ready Foods Thai Chicken on Ciabatta Sandwich, 9 oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Turkey & Cheese Croissant Sandwich",
+      "size": "6 oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBCR001"
+      ],
+      "quote": "Fresh & Ready Foods Turkey & Cheese Croissant Sandwich, 6 oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Ham & Cheese Croissant Sandwich",
+      "size": "6.5 oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBCR002"
+      ],
+      "quote": "Fresh & Ready Foods Ham & Cheese Croissant Sandwich, 6.5 oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Chicken Salad Croissant Sandwich",
+      "size": "6oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBCR003"
+      ],
+      "quote": "Fresh & Ready Foods Chicken Salad Croissant Sandwich, 6oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Dark Wheat Sandwich",
+      "size": "7oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBDW001"
+      ],
+      "quote": "Fresh & Ready Foods Dark Wheat Sandwich, 7oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Ham & Cheese Dark Wheat Sandwich",
+      "size": "7oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBDW002"
+      ],
+      "quote": "Fresh & Ready Foods Ham & Cheese Dark Wheat Sandwich, 7oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "El Cubano Sandwich",
+      "size": "8oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBEC001"
+      ],
+      "quote": "Fresh & Ready Foods El Cubano Sandwich, 8oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Turkey & Cheese Focaccia Sandwich",
+      "size": "8oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBFO001"
+      ],
+      "quote": "Fresh & Ready Foods Turkey & Cheese Focaccia Sandwich, 8oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Turkey & Cheese Mega Sandwich",
+      "size": "7.5oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBME001"
+      ],
+      "quote": "Fresh & Ready Foods Turkey & Cheese Mega Sandwich, 7.5oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Ham & Cheese Mega Sandwich",
+      "size": "7.5oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBME002"
+      ],
+      "quote": "Fresh & Ready Foods Ham & Cheese Mega Sandwich, 7.5oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Mega Italian Sandwich",
+      "size": "7.5oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBME003"
+      ],
+      "quote": "Fresh & Ready Foods Mega Italian Sandwich, 7.5oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Turkey Cranberry Multigrain Sandwich",
+      "size": "7oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBMG001"
+      ],
+      "quote": "Fresh & Ready Foods Turkey Cranberry Multigrain Sandwich, 7oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Turkey & Cheese Multigrain Sandwich",
+      "size": "7oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBMG002"
+      ],
+      "quote": "Fresh & Ready Foods Turkey & Cheese Multigrain Sandwich, 7oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Tuna Salad Multigrain Sandwich",
+      "size": "6.5oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBMG004"
+      ],
+      "quote": "Fresh & Ready Foods Tuna Salad Multigrain Sandwich, 6.5oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Chicken Salad Multigrain Sandwich",
+      "size": "6oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBMG005"
+      ],
+      "quote": "Fresh & Ready Foods Chicken Salad Multigrain Sandwich, 6oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Roasted Chicken Multigrain Sandwich",
+      "size": "6.5oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBMG006"
+      ],
+      "quote": "Fresh & Ready Foods Roasted Chicken Multigrain Sandwich, 6.5oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Turkey & Bacon Club Multigrain Sandwich",
+      "size": "6oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBMG007"
+      ],
+      "quote": "Fresh & Ready Foods Turkey & Bacon Club Multigrain Sandwich, 6oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "\"Turkey & Cheese\" Pretzel Bun Sandwich",
+      "size": "8oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBPRZ001"
+      ],
+      "quote": "Fresh & Ready Foods \"Turkey & Cheese\" Pretzel Bun Sandwich, 8oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Mike's Tuna Mac Pasta",
+      "size": "9oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBPS001"
+      ],
+      "quote": "Fresh & Ready Foods Mike's Tuna Mac Pasta, 9oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Garlic Pesto Pasta",
+      "size": "9oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBPS002"
+      ],
+      "quote": "Fresh & Ready Foods Garlic Pesto Pasta, 9oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Almonds & Chocolate Snack",
+      "size": "3oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBSNK019"
+      ],
+      "quote": "Fresh & Ready Foods Almonds & Chocolate Snack, 3oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Street Corn Dipper Snack",
+      "size": "4oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBSNK020"
+      ],
+      "quote": "Fresh & Ready Foods Street Corn Dipper Snack, 4oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Turkey & Cheese Sub Sandwich",
+      "size": "6oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBSR001"
+      ],
+      "quote": "Fresh & Ready Foods Turkey & Cheese Sub Sandwich, 6oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Ham & Cheese Sub Sandwich",
+      "size": "6oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBSR002"
+      ],
+      "quote": "Fresh & Ready Foods Ham & Cheese Sub Sandwich, 6oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Sub Club Sandwich",
+      "size": "6oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBSR005"
+      ],
+      "quote": "Fresh & Ready Foods Sub Club Sandwich, 6oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Beef Cheesesteak Club Sandwich",
+      "size": "7oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBSR009"
+      ],
+      "quote": "Fresh & Ready Foods Beef Cheesesteak Club Sandwich, 7oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Turkey & Cheese on Wheat Sandwich",
+      "size": "5oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBTR001WW"
+      ],
+      "quote": "Fresh & Ready Foods Turkey & Cheese on Wheat Sandwich, 5oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Ham & Cheese on Wheat Sandwich",
+      "size": "5oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBTR004WW"
+      ],
+      "quote": "Fresh & Ready Foods Ham & Cheese on Wheat Sandwich, 5oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Tuna Salad on Wheat Sandwich",
+      "size": "4.5oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBTR005WW"
+      ],
+      "quote": "Fresh & Ready Foods Tuna Salad on Wheat Sandwich, 4.5oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Roast Beef on Wheat Sandwich",
+      "size": "5oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBTR006WW"
+      ],
+      "quote": "Fresh & Ready Foods Roast Beef on Wheat Sandwich, 5oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Egg Salad on Wheat Sandwich",
+      "size": "4.5oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBTR007WW"
+      ],
+      "quote": "Fresh & Ready Foods Egg Salad on Wheat Sandwich, 4.5oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "PB&J on White Sandwich",
+      "size": "5oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBTR008W"
+      ],
+      "quote": "Fresh & Ready Foods PB&J on White Sandwich, 5oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Club Sandwich on Wheat Sandwich",
+      "size": "5oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBTR011WW"
+      ],
+      "quote": "Fresh & Ready Foods Club Sandwich on Wheat Sandwich, 5oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Chicken Salad on Wheat Sandwich",
+      "size": "4.5oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBTR012WW"
+      ],
+      "quote": "Fresh & Ready Foods Chicken Salad on Wheat Sandwich, 4.5oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Roasted Chicken on Wheat Sandwich",
+      "size": "8.5oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBTR013WW"
+      ],
+      "quote": "Fresh & Ready Foods Roasted Chicken on Wheat Sandwich, 8.5oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Ham Torta Sandwich",
+      "size": "4.5oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBTS001"
+      ],
+      "quote": "Fresh & Ready Foods Ham Torta Sandwich, 4.5oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "Fresh & Ready Food",
+      "product": "Chicken Torta Sandwich",
+      "size": "9oz. plastic container",
+      "codes": [
+       "Best buy: 05/09/2025-05/12/2025",
+       "Item Number: 1-FRSLBTS002"
+      ],
+      "quote": "Fresh & Ready Food Chicken Torta Sandwich, 9oz. plastic container.",
+      "printed": "Product 1: Fresh & Ready Foods Breakfast Bistro Box, 4 oz. plastic container. Best buy: 05/09/2025-05/12/2025 UPC# 6 82906 89908 9 | Codes: Item Number: 1-FRBIST001"
+     },
+     {
+      "brand": "City Point Market",
+      "product": "Fresh Food to Go Turkey & Cheese on Wheat Sandwich",
+      "size": "5.5oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/18/2025",
+       "Item Number: 6-CPM024-CS"
+      ],
+      "quote": "City Point Market Fresh Food to Go Turkey & Cheese on Wheat Sandwich 5.5oz, PLASTIC CONTAINER",
+      "printed": "Product 45: City Point Market Fresh Food to Go Turkey & Cheese on Wheat Sandwich 5.5oz, PLASTIC CONTAINER Best By: 05/09/2025 - 05/18/2025 UPC# 4 00694 44186 6 | Codes: Item Number: 6-CPM024-CS"
+     },
+     {
+      "brand": "City Point Market",
+      "product": "Fresh Food to Go Ham & Cheese on Wheat Sandwich",
+      "size": "5oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/18/2025",
+       "Item Number: 6-CPM025-CS"
+      ],
+      "quote": "City Point Market Fresh Food to Go Ham & Cheese on Wheat Sandwich; 5oz, PLASTIC CONTAINER",
+      "printed": "Product 45: City Point Market Fresh Food to Go Turkey & Cheese on Wheat Sandwich 5.5oz, PLASTIC CONTAINER Best By: 05/09/2025 - 05/18/2025 UPC# 4 00694 44186 6 | Codes: Item Number: 6-CPM024-CS"
+     },
+     {
+      "brand": "City Point Market",
+      "product": "Fresh Food to Go Caprese Baguette",
+      "size": "6.5oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/18/2025",
+       "Item Number: 6-CPM030-CS"
+      ],
+      "quote": "City Point Market Fresh Food to Go Caprese Baguette; 6.5oz, PLASTIC CONTAINER",
+      "printed": "Product 45: City Point Market Fresh Food to Go Turkey & Cheese on Wheat Sandwich 5.5oz, PLASTIC CONTAINER Best By: 05/09/2025 - 05/18/2025 UPC# 4 00694 44186 6 | Codes: Item Number: 6-CPM024-CS"
+     },
+     {
+      "brand": "City Point Market",
+      "product": "Fresh Food to Go PB&J Crunch on Country White",
+      "size": "6oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/18/2025",
+       "Item Number: 6-CPM032-CS"
+      ],
+      "quote": "City Point Market Fresh Food to Go PB&J Crunch on Country White; 6oz, PLASTIC CONTAINER",
+      "printed": "Product 45: City Point Market Fresh Food to Go Turkey & Cheese on Wheat Sandwich 5.5oz, PLASTIC CONTAINER Best By: 05/09/2025 - 05/18/2025 UPC# 4 00694 44186 6 | Codes: Item Number: 6-CPM024-CS"
+     },
+     {
+      "brand": "City Point Market",
+      "product": "Fresh Food to Go Protein Snack",
+      "size": "3oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/18/2025",
+       "Item Number: 6-CPM041-CS"
+      ],
+      "quote": "City Point Market Fresh Food to Go Protein Snack; 3oz, PLASTIC CONTAINER",
+      "printed": "Product 45: City Point Market Fresh Food to Go Turkey & Cheese on Wheat Sandwich 5.5oz, PLASTIC CONTAINER Best By: 05/09/2025 - 05/18/2025 UPC# 4 00694 44186 6 | Codes: Item Number: 6-CPM024-CS"
+     },
+     {
+      "brand": "City Point Market",
+      "product": "Fresh Food to Go Turkey & Bacon Multigrain Sandwich",
+      "size": "6oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/18/2025",
+       "Item Number: 6-CPM045-CS"
+      ],
+      "quote": "City Point Market Fresh Food to Go Turkey & Bacon Multigrain Sandwich; 6oz, PLASTIC CONTAINER",
+      "printed": "Product 45: City Point Market Fresh Food to Go Turkey & Cheese on Wheat Sandwich 5.5oz, PLASTIC CONTAINER Best By: 05/09/2025 - 05/18/2025 UPC# 4 00694 44186 6 | Codes: Item Number: 6-CPM024-CS"
+     },
+     {
+      "brand": "City Point Market",
+      "product": "Fresh Food to Go Club Supreme Sub Sandwich",
+      "size": "6oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/18/2025",
+       "Item Number: 6-CPM046-CS"
+      ],
+      "quote": "City Point Market Fresh Food to Go Club Supreme Sub Sandwich; 6oz, PLASTIC CONTAINER",
+      "printed": "Product 45: City Point Market Fresh Food to Go Turkey & Cheese on Wheat Sandwich 5.5oz, PLASTIC CONTAINER Best By: 05/09/2025 - 05/18/2025 UPC# 4 00694 44186 6 | Codes: Item Number: 6-CPM024-CS"
+     },
+     {
+      "brand": "City Point Market",
+      "product": "Fresh Food to Go Italian Hoagie Sub Sandwich",
+      "size": "6oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/18/2025",
+       "Item Number: 6-CPM047-CS"
+      ],
+      "quote": "City Point Market Fresh Food to Go Italian Hoagie Sub Sandwich; 6oz, PLASTIC CONTAINER",
+      "printed": "Product 45: City Point Market Fresh Food to Go Turkey & Cheese on Wheat Sandwich 5.5oz, PLASTIC CONTAINER Best By: 05/09/2025 - 05/18/2025 UPC# 4 00694 44186 6 | Codes: Item Number: 6-CPM024-CS"
+     },
+     {
+      "brand": "City Point Market",
+      "product": "Fresh Food to Go Turkey & Cheese Sub Sandwich",
+      "size": "6oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/18/2025",
+       "Item Number: 6-CPM048-CS"
+      ],
+      "quote": "City Point Market Fresh Food to Go Turkey & Cheese Sub Sandwich; 6oz, PLASTIC CONTAINER",
+      "printed": "Product 45: City Point Market Fresh Food to Go Turkey & Cheese on Wheat Sandwich 5.5oz, PLASTIC CONTAINER Best By: 05/09/2025 - 05/18/2025 UPC# 4 00694 44186 6 | Codes: Item Number: 6-CPM024-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Turkey & Bacon Multigrain Sandwich",
+      "size": "6oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTESLMG001-CS"
+      ],
+      "quote": "Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Protein Snack",
+      "size": "3oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTESLSNK001-CS"
+      ],
+      "quote": "Fresh Take Crave Away Protein Snack; 3oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Club Supreme Sub Sandwich",
+      "size": "6oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTESLSR001-CS"
+      ],
+      "quote": "Fresh Take Crave Away Club Supreme Sub Sandwich; 6oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Italian Hoagie Sub Sandwich",
+      "size": "6oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTESLSR002-CS"
+      ],
+      "quote": "Fresh Take Crave Away Italian Hoagie Sub Sandwich; 6oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Turkey & Cheese Sub Sandwich",
+      "size": "6oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTESLSR003-CS"
+      ],
+      "quote": "Fresh Take Crave Away Turkey & Cheese Sub Sandwich; 6oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Beef Cheesesteak Sub Sandwich",
+      "size": "6oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTESLSR004-CS"
+      ],
+      "quote": "Fresh Take Crave Away Beef Cheesesteak Sub Sandwich; 6oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Turkey & Cheese Croissant",
+      "size": "6oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBCR001-CS"
+      ],
+      "quote": "Fresh Take Crave Away Turkey & Cheese Croissant; 6oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Chicken Salas Croissant",
+      "size": "6.5oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBCR003-CS"
+      ],
+      "quote": "Fresh Take Crave Away Chicken Salas Croissant; 6.5oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "PB&J on Country White",
+      "size": "6oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBCW002-CS"
+      ],
+      "quote": "Fresh Take Crave Away PB&J on Country White; 6oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "El Cubano Sandwich",
+      "size": "8oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBEC001-CS"
+      ],
+      "quote": "Fresh Take Crave Away El Cubano Sandwich; 8oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Turkey & Cheese Focaccia",
+      "size": "8oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBFO001-CS"
+      ],
+      "quote": "Fresh Take Crave Away Turkey & Cheese Focaccia; 8oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Ham & Cheese Mega",
+      "size": "8.5oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBME002-CS"
+      ],
+      "quote": "Fresh Take Crave Away Ham & Cheese Mega; 8.5oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Italian Mega",
+      "size": "9.5oz",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBME003-CS"
+      ],
+      "quote": "Fresh Take Crave Away Italian Mega; 9.5oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Turkey Cranberry Multigrain Sandwich",
+      "size": "6.5oz PLASTIC CONTAINER",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBMG001-CS"
+      ],
+      "quote": "Fresh Take Crave Away Turkey Cranberry Multigrain Sandwich; 6.5oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Chicken Salad Multigrain Sandwich",
+      "size": "6oz PLASTIC CONTAINER",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBMG005-CS"
+      ],
+      "quote": "Fresh Take Crave Away Chicken Salad Multigrain Sandwich; 6oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Turkey & Bacon Club Multigrain Sandwich",
+      "size": "6.5oz PLASTIC CONTAINER",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBMG007-CS"
+      ],
+      "quote": "Fresh Take Crave Away Turkey & Bacon Club Multigrain Sandwich; 6.5oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Mike's Tuna Mac Pasta",
+      "size": "9.5oz PLASTIC CONTAINER",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBPS001-CS"
+      ],
+      "quote": "Fresh Take Crave Away Mike's Tuna Mac Pasta; 9.5oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Garlic Pesto Pasta",
+      "size": "9.5oz PLASTIC CONTAINER",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBPS002-CS"
+      ],
+      "quote": "Fresh Take Crave Away Garlic Pesto Pasta; 9.5oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Street Corn Dipper",
+      "size": "4oz PLASTIC CONTAINER",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBSNK020-CS"
+      ],
+      "quote": "Fresh Take Crave Away Street Corn Dipper; 4oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Ham & Cheese Sub",
+      "size": "6oz PLASTIC CONTAINER",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBSR002-CS"
+      ],
+      "quote": "Fresh Take Crave Away Ham & Cheese Sub; 6oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Turkey & Cheese on Wheat Sandwich",
+      "size": "5.5oz PLASTIC CONTAINER",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBTR001WW-CS"
+      ],
+      "quote": "Fresh Take Crave Away Turkey & Cheese on Wheat Sandwich; 5.5oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Ham & Cheese on Wheat Sandwich",
+      "size": "5oz PLASTIC CONTAINER",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBTR004WW-CS"
+      ],
+      "quote": "Fresh Take Crave Away Ham & Cheese on Wheat Sandwich; 5oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Tuna Salad on Wheat Sandwich",
+      "size": "5oz PLASTIC CONTAINER",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBTR005WW-CS"
+      ],
+      "quote": "Fresh Take Crave Away Tuna Salad on Wheat Sandwich; 5oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Egg Salad on Wheat Sandwich",
+      "size": "5oz PLASTIC CONTAINER",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBTR007WW-CS"
+      ],
+      "quote": "Fresh Take Crave Away Egg Salad on Wheat Sandwich; 5oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Chicken Salad on Wheat Sandwich",
+      "size": "4.5oz PLASTIC CONTAINER",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBTR012WW-CS"
+      ],
+      "quote": "Fresh Take Crave Away Chicken Salad on Wheat Sandwich; 4.5oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Italian Hoagie Sandwich",
+      "size": "6oz PLASTIC CONTAINER",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 1-FRSLBSR004"
+      ],
+      "quote": "Fresh & Ready Foods Italian Hoagie Sandwich; 6oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh Take Crave Away",
+      "product": "Turkey & Cheese Mega",
+      "size": "8.5oz PLASTIC CONTAINER",
+      "codes": [
+       "Best By: 05/09/2025 - 05/19/2025",
+       "Item Number: 6-FTSLBME001-CS"
+      ],
+      "quote": "Fresh Take Crave Away Turkey & Cheese Mega; 8.5oz PLASTIC CONTAINER",
+      "printed": "Product 54: Fresh Take Crave Away Turkey & Bacon Multigrain Sandwich; 6oz PLASTIC CONTAINER; Best By: 05/09/2025 - 05/19/2025 UPC# 8 06795 61438 1 | Codes: Item Number: 6-FTESLMG001-CS"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Turkey & Cheese Croissant Sandwich",
+      "size": "6oz PLASTIC CONTAINER",
+      "codes": [
+       "Best by: 05/12/2025 -05/12/2025",
+       "Item Number: 6-COSSLBCR001-CS"
+      ],
+      "quote": "Fresh & Ready Foods Turkey & Cheese Croissant Sandwich 6oz PLASTIC CONTAINER",
+      "printed": "Product 81: Fresh & Ready Foods Turkey & Cheese Croissant Sandwich 6oz PLASTIC CONTAINER; Best by: 05/12/2025 -05/12/2025 UPC# 6 82906 89293 6 | Codes: Item Number: 6-COSSLBCR001-CS"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Turkey & Cheese Multigrain Sandwich",
+      "size": "7.5oz PLASTIC CONTAINER",
+      "codes": [
+       "Best by: 05/12/2025 -05/12/2025",
+       "Item Number: 6-COSSLBMG002-CS"
+      ],
+      "quote": "Fresh & Ready Foods Turkey & Cheese Multigrain Sandwich; 7.5oz PLASTIC CONTAINER",
+      "printed": "Product 81: Fresh & Ready Foods Turkey & Cheese Croissant Sandwich 6oz PLASTIC CONTAINER; Best by: 05/12/2025 -05/12/2025 UPC# 6 82906 89293 6 | Codes: Item Number: 6-COSSLBCR001-CS"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Turkey & Cheese Multigrain Sandwich",
+      "size": "7oz PLASTIC CONTAINER",
+      "codes": [
+       "Best by: 05/12/2025 -05/12/2025",
+       "Item Number: 6-COSSLBMG003-CS"
+      ],
+      "quote": "Fresh & Ready Foods Turkey & Cheese Multigrain Sandwich; 7oz PLASTIC CONTAINER",
+      "printed": "Product 81: Fresh & Ready Foods Turkey & Cheese Croissant Sandwich 6oz PLASTIC CONTAINER; Best by: 05/12/2025 -05/12/2025 UPC# 6 82906 89293 6 | Codes: Item Number: 6-COSSLBCR001-CS"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Turkey & Bacon Club Multigrain Sandwich",
+      "size": "6.5oz PLASTIC CONTAINER",
+      "codes": [
+       "Best by: 05/12/2025 -05/12/2025",
+       "Item Number: 6-COSSLBMG007-CS"
+      ],
+      "quote": "Fresh & Ready Foods Turkey & Bacon Club Multigrain Sandwich; 6.5oz PLASTIC CONTAINER",
+      "printed": "Product 81: Fresh & Ready Foods Turkey & Cheese Croissant Sandwich 6oz PLASTIC CONTAINER; Best by: 05/12/2025 -05/12/2025 UPC# 6 82906 89293 6 | Codes: Item Number: 6-COSSLBCR001-CS"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Garlic Pesto Pasta",
+      "size": "9.5oz PLASTIC CONTAINER",
+      "codes": [
+       "Best by: 05/12/2025 -05/12/2025",
+       "Item Number: 6-COSSLBPS002-CS"
+      ],
+      "quote": "Fresh & Ready Foods Garlic Pesto Pasta; 9.5oz PLASTIC CONTAINER",
+      "printed": "Product 81: Fresh & Ready Foods Turkey & Cheese Croissant Sandwich 6oz PLASTIC CONTAINER; Best by: 05/12/2025 -05/12/2025 UPC# 6 82906 89293 6 | Codes: Item Number: 6-COSSLBCR001-CS"
+     },
+     {
+      "brand": "Fresh & Ready Foods",
+      "product": "Egg Salad on Wheat Sandwich",
+      "size": "5oz PLASTIC CONTAINER",
+      "codes": [
+       "Best by: 05/12/2025 -05/12/2025",
+       "Item Number: 6-COSSLBTR007WW-CS"
+      ],
+      "quote": "Fresh & Ready Foods Egg Salad on Wheat Sandwich; 5oz PLASTIC CONTAINER",
+      "printed": "Product 81: Fresh & Ready Foods Turkey & Cheese Croissant Sandwich 6oz PLASTIC CONTAINER; Best by: 05/12/2025 -05/12/2025 UPC# 6 82906 89293 6 | Codes: Item Number: 6-COSSLBCR001-CS"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 20630
+  },
+  "openfda-97163": {
+   "facts": {
+    "hazard": "Potential Listeria Monocytogenes Contamination",
+    "products": [
+     {
+      "brand": "Rich Ice Cream Co",
+      "product": "Chocolate Crunch Cake Bar",
+      "size": "3 FL. Oz (89mL)",
+      "codes": [
+       "Lot # 24351 through lot # 25156 (Julian calendar)"
+      ],
+      "quote": "Chocolate Crunch Cake Bar (85000), stick novelties 3 FL. Oz (89mL).",
+      "printed": "Product 1: Chocolate Crunch Cake Bar (85000), stick novelties 3 FL. Oz (89mL)., Individually packaged in a plastic bag. Master case that consists of 4 packers with 24 units in each packer, total 96 units in a master case. Keep Frozen. | Codes: Lot # 24351 through lot # 25156 (Julian calendar)"
+     },
+     {
+      "brand": "Rich Ice Cream Co",
+      "product": "Strawberry Shortcake Bar",
+      "size": "3 FL. Oz (89mL)",
+      "codes": [
+       "Lot # 24351 through lot # 25156 (Julian calendar)"
+      ],
+      "quote": "Strawberry Shortcake Bar (85050), stick novelties 3 FL. Oz (89mL).",
+      "printed": "Product 1: Chocolate Crunch Cake Bar (85000), stick novelties 3 FL. Oz (89mL)., Individually packaged in a plastic bag. Master case that consists of 4 packers with 24 units in each packer, total 96 units in a master case. Keep Frozen. | Codes: Lot # 24351 through lot # 25156 (Julian calendar)"
+     },
+     {
+      "brand": "Rich Ice Cream Co",
+      "product": "Rich Bar",
+      "size": "3 FL. Oz (89mL)",
+      "codes": [
+       "Lot # 24351 through lot # 25156 (Julian calendar)"
+      ],
+      "quote": "Rich Bar (85155), stick novelties 3 FL. Oz (89mL).",
+      "printed": "Product 1: Chocolate Crunch Cake Bar (85000), stick novelties 3 FL. Oz (89mL)., Individually packaged in a plastic bag. Master case that consists of 4 packers with 24 units in each packer, total 96 units in a master case. Keep Frozen. | Codes: Lot # 24351 through lot # 25156 (Julian calendar)"
+     },
+     {
+      "brand": "Rich Ice Cream Co",
+      "product": "Crumbled Cookie Bar",
+      "size": "3 FL. Oz (89mL)",
+      "codes": [
+       "Lot # 24351 through lot # 25156 (Julian calendar)"
+      ],
+      "quote": "Crumbled Cookie Bar (85200), stick novelties 3 FL. Oz (89mL).",
+      "printed": "Product 1: Chocolate Crunch Cake Bar (85000), stick novelties 3 FL. Oz (89mL)., Individually packaged in a plastic bag. Master case that consists of 4 packers with 24 units in each packer, total 96 units in a master case. Keep Frozen. | Codes: Lot # 24351 through lot # 25156 (Julian calendar)"
+     },
+     {
+      "brand": "Rich Ice Cream Co",
+      "product": "Orange Cream Bar",
+      "size": "2.5 FL. Oz (74mL)",
+      "codes": [
+       "Lot # 24351 through lot # 25156 (Julian calendar)"
+      ],
+      "quote": "Orange Cream Bar (86010), stick novelties 2.5 FL. Oz (74mL).",
+      "printed": "Product 1: Chocolate Crunch Cake Bar (85000), stick novelties 3 FL. Oz (89mL)., Individually packaged in a plastic bag. Master case that consists of 4 packers with 24 units in each packer, total 96 units in a master case. Keep Frozen. | Codes: Lot # 24351 through lot # 25156 (Julian calendar)"
+     },
+     {
+      "brand": "Rich Ice Cream Co",
+      "product": "Fudge Frenzy Bar",
+      "size": "2.5 FL. Oz (74mL)",
+      "codes": [
+       "Lot # 24351 through lot # 25156 (Julian calendar)"
+      ],
+      "quote": "Fudge Frenzy Bar (86210), stick novelties 2.5 FL. Oz (74mL).",
+      "printed": "Product 1: Chocolate Crunch Cake Bar (85000), stick novelties 3 FL. Oz (89mL)., Individually packaged in a plastic bag. Master case that consists of 4 packers with 24 units in each packer, total 96 units in a master case. Keep Frozen. | Codes: Lot # 24351 through lot # 25156 (Julian calendar)"
+     },
+     {
+      "brand": "Rich Ice Cream Co",
+      "product": "Cotton Candy Twirl Bar",
+      "size": "2.5 FL. Oz (74mL)",
+      "codes": [
+       "Lot # 24351 through lot # 25156 (Julian calendar)"
+      ],
+      "quote": "Cotton Candy Twirl Bar (86260), stick novelties 2.5 FL. Oz (74mL).",
+      "printed": "Product 1: Chocolate Crunch Cake Bar (85000), stick novelties 3 FL. Oz (89mL)., Individually packaged in a plastic bag. Master case that consists of 4 packers with 24 units in each packer, total 96 units in a master case. Keep Frozen. | Codes: Lot # 24351 through lot # 25156 (Julian calendar)"
+     },
+     {
+      "brand": "Rich Ice Cream Co",
+      "product": "Savagely Sour BlueRasberry Bar",
+      "size": "2.5 FL. Oz (74mL)",
+      "codes": [
+       "Lot # 24351 through lot # 25156 (Julian calendar)"
+      ],
+      "quote": "Savagely Sour BlueRasberry Bar (86265), stick novelties 2.5 FL. Oz (74mL).",
+      "printed": "Product 1: Chocolate Crunch Cake Bar (85000), stick novelties 3 FL. Oz (89mL)., Individually packaged in a plastic bag. Master case that consists of 4 packers with 24 units in each packer, total 96 units in a master case. Keep Frozen. | Codes: Lot # 24351 through lot # 25156 (Julian calendar)"
+     },
+     {
+      "brand": "Rich Ice Cream Co",
+      "product": "Savagely Sour Cherry Bar",
+      "size": "2.5 FL. Oz (74mL)",
+      "codes": [
+       "Lot # 24351 through lot # 25156 (Julian calendar)"
+      ],
+      "quote": "Savagely Sour Cherry Bar (86266), stick novelties 2.5 FL. Oz (74mL).",
+      "printed": "Product 1: Chocolate Crunch Cake Bar (85000), stick novelties 3 FL. Oz (89mL)., Individually packaged in a plastic bag. Master case that consists of 4 packers with 24 units in each packer, total 96 units in a master case. Keep Frozen. | Codes: Lot # 24351 through lot # 25156 (Julian calendar)"
+     },
+     {
+      "brand": "Rich Ice Cream Co",
+      "product": "Cool Watermelon Bar",
+      "size": "2.5 FL. Oz (74mL)",
+      "codes": [
+       "Lot # 24351 through lot # 25156 (Julian calendar)"
+      ],
+      "quote": "Cool Watermelon Bar (86270), stick novelties 2.5 FL. Oz (74mL).",
+      "printed": "Product 1: Chocolate Crunch Cake Bar (85000), stick novelties 3 FL. Oz (89mL)., Individually packaged in a plastic bag. Master case that consists of 4 packers with 24 units in each packer, total 96 units in a master case. Keep Frozen. | Codes: Lot # 24351 through lot # 25156 (Julian calendar)"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 4921
+  },
+  "openfda-97177": {
+   "facts": {
+    "hazard": "Unpasteurized juice products in violation of Juice HACCP regulations",
+    "products": [
+     {
+      "brand": "SALAD AND GO",
+      "product": "Blueberry Basil Lemonade",
+      "size": "",
+      "codes": [],
+      "quote": "FG60005 Blueberry Basil Lemonade",
+      "printed": "Product 1: FG60005 Blueberry Basil Lemonade | Codes: All lot codes"
+     },
+     {
+      "brand": "SALAD AND GO",
+      "product": "Cucumber Mint Lemonade",
+      "size": "",
+      "codes": [],
+      "quote": "FG60002 Cucumber Mint Lemonade - point of service product",
+      "printed": "Product 2: FG60002 Cucumber Mint Lemonade - point of service product | Codes: All lot codes"
+     },
+     {
+      "brand": "SALAD AND GO",
+      "product": "Green Reviver Juice",
+      "size": "",
+      "codes": [],
+      "quote": "FG60007 Green Reviver Juice - point of service product",
+      "printed": "Product 3: FG60007 Green Reviver Juice - point of service product | Codes: All lot codes"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 3554
+  },
+  "openfda-97240": {
+   "facts": {
+    "hazard": "Salmonella contamination",
+    "products": [
+     {
+      "brand": "Emek",
+      "product": "Dubai emek SPREAD PISTACHIO CACAO CREAM WITH KADAYIF",
+      "size": "9.7oz",
+      "codes": [
+       "BEST BEFORE: APRIL 01 2027",
+       "BATCH NUMBER: 250401"
+      ],
+      "quote": "Dubai emek SPREAD PISTACHIO CACAO CREAM WITH KADAYIF NET WT. 9.7oz",
+      "printed": "Product 1: Dubai emek SPREAD PISTACHIO CACAO CREAM WITH KADAYIF NET WT. 9.7oz UPC 8 69652 10130 1 Manufacturer: Emek Dogal Saglik Urunlerilkl. Gida Turkey | Codes: BEST BEFORE: APRIL 01 2027; BATCH NUMBER: 250401"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 3129
+  },
+  "openfda-97352": {
+   "facts": {
+    "hazard": "Foreign material (plastic)",
+    "products": [
+     {
+      "brand": "Park Street Deli",
+      "product": "Cinnamon Bun Dessert Dip",
+      "size": "Net WT 7oz.",
+      "codes": [
+       "Lot 16225",
+       "Sell by 11-08-25"
+      ],
+      "quote": "Park Street Deli Cinnamon Bun Dessert Dip Net WT 7oz.",
+      "printed": "Product 1: Park Street Deli Cinnamon Bun Dessert Dip Net WT 7oz. in plastic tub UPC 4061462440151 | Codes: Lot 16225 Sell by 11-08-25"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 4097
+  },
+  "openfda-97687": {
+   "facts": {
+    "hazard": "contains undeclared wheat",
+    "products": [
+     {
+      "brand": "Scott & Jon's",
+      "product": "Honey Sesame Salmon Rice Bowl",
+      "size": "",
+      "codes": [
+       "LOT CODE: S235522",
+       "BEST IF USED BY: FEB 21 27"
+      ],
+      "quote": "Scott & Jon s Honey Sesame Salmon Rice Bowl",
+      "printed": "Product 1: Scott & Jon s Honey Sesame Salmon Rice Bowl | Codes: UPC 850016452627, LOT CODE: S235522, BEST IF USED BY: FEB 21 27"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 3728
+  },
+  "openfda-97695": {
+   "facts": {
+    "hazard": "Contaminated with Cesium-137 (Cs-137).",
+    "products": [
+     {
+      "brand": "Arctic Shores; Best Yet; Great American; Master Catch",
+      "product": "Frozen cooked shrimp",
+      "size": "2lbs; 1lbs; 12oz bags",
+      "codes": [
+       "Best By Date: 4/18/2027",
+       "4/19/2027",
+       "4/20/2027",
+       "4/21/2027",
+       "4/22/2027",
+       "4/23/2027",
+       "4/28/2027",
+       "4/29/2027",
+       "5/05/2027",
+       "5/10/2027",
+       "5/14/2027",
+       "5/16/2027",
+       "5/17/2027",
+       "5/18/2027",
+       "5/19/2027",
+       "5/20/2027",
+       "5/21/2027",
+       "5/22/2027",
+       "5/23/2027",
+       "5/24/2027",
+       "5/25/2027",
+       "5/26/2027",
+       "5/27/2027",
+       "6/12/2027",
+       "6/17/2027"
+      ],
+      "quote": "Arctic Shores; Best Yet; Great American; Master Catch branded Frozen cooked shrimp",
+      "printed": "Product 1: Arctic Shores; Best Yet; Great American; Master Catch branded Frozen cooked shrimp; 2lbs; 1lbs; 12oz bags; UPC: 041130810497; 041130810411; 041130811685; 041130810817; 042187002705; 829944012623; 042187002712; 829944012630; 042187002729; 829944011510; 041130812385; 042187002736; 042187002736; 829944013576; 829944012616; 829944093073; 041130810466; 041130810473; 042187002743; 829944011541; 717544137047; 829944012173; 829944002631; 042187002750; 829944011565; 829944010674; 829944011381;"
+     },
+     {
+      "brand": "Arctic Shores; Best Yet; Great American; Master Catch",
+      "product": "Frozen Raw shrimp",
+      "size": "2lbs; 1lbs",
+      "codes": [
+       "Best By Date: 4/18/2027",
+       "4/19/2027",
+       "4/20/2027",
+       "4/21/2027",
+       "4/22/2027",
+       "4/23/2027",
+       "4/24/2027",
+       "4/25/2027 4/26/2027",
+       "4/27/2027",
+       "4/28/2027",
+       "4/29/2027",
+       "4/30/2027",
+       "5/02/2027",
+       "5/03/2027",
+       "5/04/2027 5/05/2027",
+       "5/06/2027",
+       "5/07/2027",
+       "5/08/2027",
+       "5/10/2027",
+       "5/11/2027",
+       "5/12/2027",
+       "5/13/2027 5/14/2027",
+       "5/15/2027",
+       "5/16/2027",
+       "5/17/2027",
+       "5/18/2027",
+       "5/19/2027",
+       "5/20/2027",
+       "5/21/2027 5/22/2027",
+       "5/23/2027",
+       "5/24/2027",
+       "5/25/2027",
+       "5/26/2027",
+       "5/27/2027",
+       "6/7/2027",
+       "6/9/2027",
+       "6/12/2027",
+       "6/17/2027"
+      ],
+      "quote": "Arctic Shores; Best Yet; Great American; Master Catch branded Frozen Raw shrimp",
+      "printed": "Product 1: Arctic Shores; Best Yet; Great American; Master Catch branded Frozen cooked shrimp; 2lbs; 1lbs; 12oz bags; UPC: 041130810497; 041130810411; 041130811685; 041130810817; 042187002705; 829944012623; 042187002712; 829944012630; 042187002729; 829944011510; 041130812385; 042187002736; 042187002736; 829944013576; 829944012616; 829944093073; 041130810466; 041130810473; 042187002743; 829944011541; 717544137047; 829944012173; 829944002631; 042187002750; 829944011565; 829944010674; 829944011381;"
+     },
+     {
+      "brand": "Arctic Shores",
+      "product": "Frozen cooked salad shrimp",
+      "size": "6 oz bag",
+      "codes": [
+       "Best By Date: 5/4/2027",
+       "5/21/2027"
+      ],
+      "quote": "Arctic Shores branded Frozen cooked salad shrimp",
+      "printed": "Product 3: Arctic Shores branded Frozen cooked salad shrimp; 6 oz bag UPC: 041130811685 | Codes: Best By Date: 5/4/2027; 5/21/2027"
+     },
+     {
+      "brand": "Tovala",
+      "product": "Frozen raw phosphate free shrimp",
+      "size": "5oz IQF bag",
+      "codes": [
+       "Best By Date: 4/27/2027"
+      ],
+      "quote": "Tovala branded Frozen raw phosphate free shrimp",
+      "printed": "Product 4: Tovala branded Frozen raw phosphate free shrimp; 5oz IQF bag UPC: 829944085788 | Codes: Best By Date: 4/27/2027"
+     },
+     {
+      "brand": "Great American",
+      "product": "Frozen raw shrimp skewer",
+      "size": "1lb bag",
+      "codes": [
+       "Best By Date: 5/12/2027",
+       "5/11/2027",
+       "5/21/2027"
+      ],
+      "quote": "Great American branded Frozen raw shrimp skewer",
+      "printed": "Product 5: Great American branded Frozen raw shrimp skewer; 1lb bag UPC: 829944002716; 829944002372 | Codes: Best By Date: 5/12/2027; 5/11/2027; 5/21/2027"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 5457
+  },
+  "openfda-98162": {
+   "facts": {
+    "hazard": "Foreign material contamination",
+    "products": [
+     {
+      "brand": "So Delicious Dairy Free",
+      "product": "Salted Caramel Cluster Cashewmilk, Non-Dairy Frozen Dessert",
+      "size": "One Pint (473 mL)",
+      "codes": [
+       "All Best By dates from 11 DEC 2025 and before 8 AUG 2027",
+       "S05-33 25218 20:05",
+       "BB: 14 Feb 2026",
+       "BB: 13 Apr 2026",
+       "BB: 14 May 2026",
+       "BB: 4 Jun 2026",
+       "BB: 31 Jul 2026",
+       "BB: 13 Aug 2026",
+       "BB: 2 Jan 2027",
+       "BB: 3 Jan 2027",
+       "BB: 4 Jan 202",
+       "BB: 19 Jun 2027",
+       "BB: 20 Jun 2027",
+       "BB: 21 Jun 2027",
+       "BB: 9 Jul 2027",
+       "BB: 10 Jul 2027"
+      ],
+      "quote": "So Delicious Dairy Free Salted Caramel Cluster Cashewmilk, Non-Dairy Frozen Dessert, One Pint (473 mL).",
+      "printed": "Product 1: So Delicious Dairy Free Salted Caramel Cluster Cashewmilk, Non-Dairy Frozen Dessert, One Pint (473 mL). UPC 744473 476138. Manufactured By/For So Delicious Dairy Free Eugene, OR 97402 So Delicious Dairy Free Salted Caramel Cluster Cashewmilk, Non-Dairy Frozen Dessert. Net wt. 500mL. UPC 744473 276134. Product of the U.S.A. Distributed by Danone Inc., Boucherville, Quebec J4B 1E6 | Codes: ***In the US*** All Best By dates from 11 DEC 2025 and before 8 AUG 2027 S05-33 25218 20:05 S05-33"
+     },
+     {
+      "brand": "So Delicious Dairy Free",
+      "product": "Salted Caramel Cluster Cashewmilk, Non-Dairy Frozen Dessert",
+      "size": "Net wt. 500mL",
+      "codes": [
+       "All Best By dates from 11 DEC 2025 and before 8 AUG 2027",
+       "S05-33 25218 20:05",
+       "BB: 14 Feb 2026",
+       "BB: 13 Apr 2026",
+       "BB: 14 May 2026",
+       "BB: 4 Jun 2026",
+       "BB: 31 Jul 2026",
+       "BB: 13 Aug 2026",
+       "BB: 2 Jan 2027",
+       "BB: 3 Jan 2027",
+       "BB: 4 Jan 202",
+       "BB: 19 Jun 2027",
+       "BB: 20 Jun 2027",
+       "BB: 21 Jun 2027",
+       "BB: 9 Jul 2027",
+       "BB: 10 Jul 2027"
+      ],
+      "quote": "So Delicious Dairy Free Salted Caramel Cluster Cashewmilk, Non-Dairy Frozen Dessert. Net wt. 500mL.",
+      "printed": "Product 1: So Delicious Dairy Free Salted Caramel Cluster Cashewmilk, Non-Dairy Frozen Dessert, One Pint (473 mL). UPC 744473 476138. Manufactured By/For So Delicious Dairy Free Eugene, OR 97402 So Delicious Dairy Free Salted Caramel Cluster Cashewmilk, Non-Dairy Frozen Dessert. Net wt. 500mL. UPC 744473 276134. Product of the U.S.A. Distributed by Danone Inc., Boucherville, Quebec J4B 1E6 | Codes: ***In the US*** All Best By dates from 11 DEC 2025 and before 8 AUG 2027 S05-33 25218 20:05 S05-33"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 3552
+  },
+  "openfda-98410": {
+   "facts": {
+    "hazard": "Water was bottled under insanitary conditions.",
+    "products": [
+     {
+      "brand": "Valley Springs",
+      "product": "100% Natural Bottled Water",
+      "size": "1 Gal Net 128 Fl oz",
+      "codes": [],
+      "quote": "Valley Springs 100% Natural Bottled Water",
+      "printed": "Product 1: Valley Springs 100% Natural Bottled Water packaged in the following size plastic jug with plastic caps: 1. 1 Gal Net 128 Fl oz. UPC 0 31193-00701 9. Bottled by Valley Springs/Artesian Gold, LLC, Portage WI 53901. 2. 2.5 Gallon Net (320 Fl oz./9.4L). UPC 0 31193-01501 4. Bottled by Valley Springs/Artesian Gold, LLC, Portage WI 53901. 3. Infant Water, 1 Gal Net, 128 FL. Oz. Not sterile. Use as directed by physician or by labeling directions for use of infant formula. UPC 0 31193-01401 7"
+     },
+     {
+      "brand": "Valley Springs",
+      "product": "100% Natural Bottled Water",
+      "size": "2.5 Gallon Net (320 Fl oz./9.4L)",
+      "codes": [],
+      "quote": "Valley Springs 100% Natural Bottled Water",
+      "printed": "Product 1: Valley Springs 100% Natural Bottled Water packaged in the following size plastic jug with plastic caps: 1. 1 Gal Net 128 Fl oz. UPC 0 31193-00701 9. Bottled by Valley Springs/Artesian Gold, LLC, Portage WI 53901. 2. 2.5 Gallon Net (320 Fl oz./9.4L). UPC 0 31193-01501 4. Bottled by Valley Springs/Artesian Gold, LLC, Portage WI 53901. 3. Infant Water, 1 Gal Net, 128 FL. Oz. Not sterile. Use as directed by physician or by labeling directions for use of infant formula. UPC 0 31193-01401 7"
+     },
+     {
+      "brand": "Valley Springs",
+      "product": "Infant Water",
+      "size": "1 Gal Net, 128 FL. Oz",
+      "codes": [],
+      "quote": "Infant Water, 1 Gal Net, 128 FL. Oz.",
+      "printed": "Product 1: Valley Springs 100% Natural Bottled Water packaged in the following size plastic jug with plastic caps: 1. 1 Gal Net 128 Fl oz. UPC 0 31193-00701 9. Bottled by Valley Springs/Artesian Gold, LLC, Portage WI 53901. 2. 2.5 Gallon Net (320 Fl oz./9.4L). UPC 0 31193-01501 4. Bottled by Valley Springs/Artesian Gold, LLC, Portage WI 53901. 3. Infant Water, 1 Gal Net, 128 FL. Oz. Not sterile. Use as directed by physician or by labeling directions for use of infant formula. UPC 0 31193-01401 7"
+     },
+     {
+      "brand": "Daisy's",
+      "product": "Doggy Water",
+      "size": "1 Gal Net, 128 FL. Oz",
+      "codes": [],
+      "quote": "Daisy's Doggy Water, 1 Gal Net, 128 FL. Oz.",
+      "printed": "Product 1: Valley Springs 100% Natural Bottled Water packaged in the following size plastic jug with plastic caps: 1. 1 Gal Net 128 Fl oz. UPC 0 31193-00701 9. Bottled by Valley Springs/Artesian Gold, LLC, Portage WI 53901. 2. 2.5 Gallon Net (320 Fl oz./9.4L). UPC 0 31193-01501 4. Bottled by Valley Springs/Artesian Gold, LLC, Portage WI 53901. 3. Infant Water, 1 Gal Net, 128 FL. Oz. Not sterile. Use as directed by physician or by labeling directions for use of infant formula. UPC 0 31193-01401 7"
+     },
+     {
+      "brand": "Valley Springs",
+      "product": "100% Natural Bottled Water. Fluoride Added",
+      "size": "1 Gal Net, 128 Fl. Oz",
+      "codes": [],
+      "quote": "Valley Springs 100% Natural Bottled Water. Fluoride Added.",
+      "printed": "Product 2: Valley Springs 100% Natural Bottled Water. Fluoride Added. 1 Gal Net, 128 Fl. Oz. UPC 0 31193-01301 0. Bottled by Valley Springs/Artesian Gold, LLC, Portage WI 53901. | Codes: All Codes"
+     },
+     {
+      "brand": "Valley Springs",
+      "product": "Steamed Distilled Water",
+      "size": "1 Gal Net, 128 Fl. Oz",
+      "codes": [],
+      "quote": "Valley Springs Steamed Distilled Water.",
+      "printed": "Product 3: Valley Springs Steamed Distilled Water. 1 Gal Net, 128 Fl. Oz. UPC 0 31193-00601 2. Bottled by Valley Springs/Artesian Gold, LLC, Portage WI 53901. | Codes: All Codes"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 3785
+  },
+  "openfda-98926": {
+   "facts": {
+    "hazard": "Unapproved colors chlorophyll E140 and E141",
+    "products": [
+     {
+      "brand": "MID DOLCIARIA SRL",
+      "product": "CANNOLI SICILIANI",
+      "size": "Net wt. 240g 8.47 oz",
+      "codes": [
+       "product code: .110 Sicilian cannoli code",
+       "lot/batch code: 2523000008",
+       "BEST BEFORE: 10/17/2026"
+      ],
+      "quote": "CANNOLI SICILIANI intended use: DESSERT condition: shelf stable shelf life: 12 month type of packaging: box, Net wt. 240g 8.47 oz",
+      "printed": "Product 1: CANNOLI SICILIANI intended use: DESSERT condition: shelf stable shelf life: 12 month type of packaging: box, Net wt. 240g 8.47 oz UPC: 8056093851380 firm name & address listed on label: MID DOLCIARIA SRL VIA CASALINI, 8 -95032 - BELPASSO (CT) | Codes: product code: .110 Sicilian cannoli code, lot/batch code: 2523000008, BEST BEFORE: 10/17/2026"
+     },
+     {
+      "brand": "MID DOLCIARIA SRL",
+      "product": ".155 CRUNCHY CANNOLI GLUTEN FREE",
+      "size": "190g 6.70 oz",
+      "codes": [
+       "LOT: 2523000012",
+       "BEST BEFORE: 10/17/2026"
+      ],
+      "quote": ".155 CRUNCHY CANNOLI GLUTEN FREE intended use: DESSERT condition: shelf stable shelf life: 12 month type of packaging: box, 190g 6.70 oz - 20 packages per case",
+      "printed": "Product 2: .155 CRUNCHY CANNOLI GLUTEN FREE intended use: DESSERT condition: shelf stable shelf life: 12 month type of packaging: box, 190g 6.70 oz - 20 packages per case LOT: 2523000012 - BEST BEFORE: 10/17/2026 firm name & address listed on label: MID DOLCIARIA SRL VIA CASALINI, 8 -95032 - BELPASSO (CT) | Codes: LOT: 2523000012 -10/17/2026"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 3630
+  },
+  "openfda-99030": {
+   "facts": {
+    "hazard": "Undeclared egg",
+    "products": [
+     {
+      "brand": "Birch Benders",
+      "product": "Sweet Potato Pancake and Waffle Mix",
+      "size": "12oz bag",
+      "codes": [
+       "Lot 5 265",
+       "Best if Used By MAR 24 2027"
+      ],
+      "quote": "Birch Benders Sweet Potato Pancake and Waffle Mix 12oz bag",
+      "printed": "Product 1: Birch Benders Sweet Potato Pancake and Waffle Mix 12oz bag, UPC 8 1000156076 8, 6 bags per case | Codes: Lot 5 265 Best if Used By MAR 24 2027"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 3134
+  },
+  "openfda-99038": {
+   "facts": {
+    "hazard": "Contains undeclared allergen (shrimp).",
+    "products": [
+     {
+      "brand": "Whole Foods Market Kitchens",
+      "product": "Minestrone Soup, VEGETARIAN",
+      "size": "24 OZ (1 Lb 8OZ) 680g",
+      "codes": [
+       "05/27/26",
+       "1762181"
+      ],
+      "quote": "Whole Foods Market Kitchens Minestrone Soup, VEGETARIAN NET WT 24 OZ (1 Lb 8OZ) 680g",
+      "printed": "Product 1: Individual Unit Label (both lid and front of cup): Whole Foods Market Kitchens Minestrone Soup, VEGETARIAN NET WT 24 OZ (1 Lb 8OZ) 680g. Case Label: Whole Foods Global Minestrone Soup 702505, KEEP REFRIGERATED, Distributed by Whole Foods Market Austin, TX 78703. Eight (8)/ 24 oz. Cups (Net Wt. 12 LBS)/case. | Codes: Use by: 05/27/26 Lot/Unit Numbers: 1762181 UPC Codes: 099482502065"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 3069
+  },
+  "openfda-99368": {
+   "facts": {
+    "hazard": "Undeclared milk.",
+    "products": [
+     {
+      "brand": "OLA-OLA",
+      "product": "Pounded Yam (Iyan) IYANINSTANT",
+      "size": "NET WT. 2 lbs.",
+      "codes": [],
+      "quote": "OLA-OLA Pounded Yam (Iyan) IYANINSTANT, NET WT. 2 lbs.",
+      "printed": "Product 1: OLA-OLA Pounded Yam (Iyan) IYANINSTANT, NET WT. 2 lbs., 4 lbs., 5 lbs., 10 lbs, packed in flexible plastic bags. INGREDIENTS: Processed Dehydrated Yam Flour, freshness preserved by BHT & sodium bisulfite. UPCs: (2 lb): 650655244825, (4 lb): 650655496873, (5 lb): 650655244856, (10 lb): 650655244702 Manufacturer information is printed on the front label panel: Manufactured by: Yusol International Foods Sacramento CA 95828 www.yusolfood.com. The 10-lb bag is distributed to multiple consi"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 4272
+  },
+  "openfda-99717": {
+   "facts": {
+    "hazard": "Potential Wheat Kernel contamination.",
+    "products": [
+     {
+      "brand": "United",
+      "product": "Light Brown Sugar",
+      "size": "Net Wt. 50 lbs., (22.68kg)",
+      "codes": [
+       "MHD26223",
+       "MHD26224",
+       "MHD26225",
+       "MHD26226",
+       "MHD26227",
+       "MHD26228",
+       "MHD26229",
+       "MHD26223",
+       "MHD26225",
+       "MHD26226",
+       "MHD26223",
+       "MHD26225",
+       "MHD26226"
+      ],
+      "quote": "Product 1: Light Brown Sugar, Packaged in the following configurations: 1. United, Net Wt. 50 lbs., (22.68kg).",
+      "printed": "Product 1: Light Brown Sugar, Packaged in the following configurations: 1. United, Net Wt. 50 lbs., (22.68kg). Item Number 810051. UPC 0 11110-11888 2. Distributed By: United Sugar Producers & Refiners, Minneapolis, MN 55439. 2. Net Wt 2 lb. (32 oz) 907g in clear plastic packages. Item Number 817773. UPC 0 85239-08454 0. | Codes: 1. Batch Numbers: MHD26223, MHD26224, MHD26225, MHD26226, MHD26227, MHD26228, MHD26229, MHD26223, MHD26225, MHD26226, MHD26223, MHD26225, MHD26226. 2. Batch Numbers: MH"
+     },
+     {
+      "brand": "United Sugar Producers & Refiners",
+      "product": "Light Brown Sugar",
+      "size": "Net Wt 2 lb. (32 oz) 907g",
+      "codes": [
+       "MHD26223",
+       "MHD26224",
+       "MHD26225",
+       "MHD26226",
+       "MHD26227",
+       "MHD26228",
+       "MHD26229"
+      ],
+      "quote": "2. Distributed By: United Sugar Producers & Refiners, Minneapolis, MN 55439. 2. Net Wt 2 lb. (32 oz) 907g in clear plastic packages.",
+      "printed": "Product 1: Light Brown Sugar, Packaged in the following configurations: 1. United, Net Wt. 50 lbs., (22.68kg). Item Number 810051. UPC 0 11110-11888 2. Distributed By: United Sugar Producers & Refiners, Minneapolis, MN 55439. 2. Net Wt 2 lb. (32 oz) 907g in clear plastic packages. Item Number 817773. UPC 0 85239-08454 0. | Codes: 1. Batch Numbers: MHD26223, MHD26224, MHD26225, MHD26226, MHD26227, MHD26228, MHD26229, MHD26223, MHD26225, MHD26226, MHD26223, MHD26225, MHD26226. 2. Batch Numbers: MH"
+     },
+     {
+      "brand": "United",
+      "product": "Powdered Sugar 6X",
+      "size": "Net Wt. 50 lbs. (22.68kg)",
+      "codes": [
+       "MHD26223",
+       "MHD26224",
+       "MHD26225",
+       "MHD26226",
+       "MHD26227",
+       "MHD26229"
+      ],
+      "quote": "Product 2: Powdered Sugar, Packaged in the following configurations: 1. United 6X, Net Wt. 50 lbs. (22.68kg)",
+      "printed": "Product 1: Light Brown Sugar, Packaged in the following configurations: 1. United, Net Wt. 50 lbs., (22.68kg). Item Number 810051. UPC 0 11110-11888 2. Distributed By: United Sugar Producers & Refiners, Minneapolis, MN 55439. 2. Net Wt 2 lb. (32 oz) 907g in clear plastic packages. Item Number 817773. UPC 0 85239-08454 0. | Codes: 1. Batch Numbers: MHD26223, MHD26224, MHD26225, MHD26226, MHD26227, MHD26228, MHD26229, MHD26223, MHD26225, MHD26226, MHD26223, MHD26225, MHD26226. 2. Batch Numbers: MH"
+     },
+     {
+      "brand": "Crystal Sugar",
+      "product": "Powdered Sugar",
+      "size": "Net Wt. 25 lbs. (11.3 kg)",
+      "codes": [
+       "MHD26230"
+      ],
+      "quote": "2. Crystal Sugar, Net Wt. 25 lbs. (11.3 kg)",
+      "printed": "Product 2: Powdered Sugar, Packaged in the following configurations: 1. United 6X, Net Wt. 50 lbs. (22.68kg), Item Number 810087. UPC 7 85921-07090 4. Distributed by: United Sugar Producers & Refiners, Minneapolis, MN 55439. 2. Crystal Sugar, Net Wt. 25 lbs. (11.3 kg), Item Number 810097. UPC 0 70090-08090 9. Distributed by Crystal Sugars Corporation, Moorhead, MN 3. Net Wt 2 lb. (32oz) 907g in clear plastic packages. Item Number 817774. UPC 0 85239-08455 7. | Codes: 1. Batch Numbers: MHD26223, "
+     },
+     {
+      "brand": "United Sugar Producers & Refiners",
+      "product": "Powdered Sugar",
+      "size": "Net Wt 2 lb. (32oz) 907g",
+      "codes": [
+       "MHD26223",
+       "MHD26224",
+       "MHD26225",
+       "MHD26226",
+       "MHD26227",
+       "MHD26228",
+       "MHD26229"
+      ],
+      "quote": "3. Net Wt 2 lb. (32oz) 907g in clear plastic packages.",
+      "printed": "Product 1: Light Brown Sugar, Packaged in the following configurations: 1. United, Net Wt. 50 lbs., (22.68kg). Item Number 810051. UPC 0 11110-11888 2. Distributed By: United Sugar Producers & Refiners, Minneapolis, MN 55439. 2. Net Wt 2 lb. (32 oz) 907g in clear plastic packages. Item Number 817773. UPC 0 85239-08454 0. | Codes: 1. Batch Numbers: MHD26223, MHD26224, MHD26225, MHD26226, MHD26227, MHD26228, MHD26229, MHD26223, MHD26225, MHD26226, MHD26223, MHD26225, MHD26226. 2. Batch Numbers: MH"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 3998
+  },
+  "raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk": {
+   "facts": {
+    "hazard": "Elevated levels of lead detected in the product.",
+    "products": [
+     {
+      "brand": "Raley's",
+      "product": "Fruit Cocktail in Peach and Pear Juice from Concentrate",
+      "size": "15 oz",
+      "codes": [
+       "6FCB 04 D2215",
+       "SEP 01 2028"
+      ],
+      "quote": "Raley’s is voluntarily recalling Raley’s Fruit Cocktail in Peach and Pear Juice from Concentrate, 15 oz, from one lot because it may contain elevated levels of lead.",
+      "printed": "Lot code: 6FCB 04 D2215"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 3156
+  },
+  "rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk": {
+   "facts": {
+    "hazard": "Salmonella contamination",
+    "products": [
+     {
+      "brand": "RAWR",
+      "product": "Chicken Eats frozen raw cat food",
+      "size": "2.5 lb.",
+      "codes": [
+       "CCS26229",
+       "26229",
+       "FEB 17 2028"
+      ],
+      "quote": "Chicken Eats frozen raw cat food",
+      "printed": "The recalled product is RAWR Chicken Eats Frozen Raw Cat Food (bone-in formula) in a dark yellow and white 2.5 lb. plastic bag with red and black writing, production lot CCS26229, lot number 26229 printed on the packaging, with a Sell By date of FEB 17 2028 and UPC 617390742863. The lot number and Sell By date are printed on the back of the bag."
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 3180
+  },
+  "sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut": {
+   "facts": {
+    "hazard": "Undeclared peanut",
+    "products": [
+     {
+      "brand": "Rabbit Creek",
+      "product": "Butterscotch Cookie Mix",
+      "size": "13.5-ounce (328g)",
+      "codes": [
+       "CM-603",
+       "22926RC00",
+       "August 17, 2028"
+      ],
+      "quote": "Rabbit Creek brand Butterscotch Cookie Mix",
+      "printed": "Product # CM-603"
+     }
+    ]
+   },
+   "provider": "gemini-3.5-flash-lite",
+   "ms": 3218
+  }
+ },
+ "unread": {},
+ "cases": {
+  "H04": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, another kind of food, another variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (96% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 695
+  },
+  "H40": {
+   "verdict": "no_match",
+   "code": "not_listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 625
+  },
+  "H49": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 596
+  },
+  "H01": {
+   "verdict": "hold",
+   "code": "listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (70% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (96% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 664
+  },
+  "H25": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, another kind of food, another variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 667
+  },
+  "H30": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (70% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (96% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 590
+  },
+  "H08": {
+   "verdict": "hold",
+   "code": "all",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 602
+  },
+  "H39": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, kind of food unclear, another variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 689
+  },
+  "H53": {
+   "verdict": "no_match",
+   "code": "all",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, kind of food unclear, another variety (97% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 586
+  },
+  "H18": {
+   "verdict": "no_match",
+   "code": "all",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, kind of food unclear, variety unclear (75% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (92% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 700
+  },
+  "H20": {
+   "verdict": "check",
+   "code": "all",
+   "step": "agents",
+   "judge": {
+    "decision": "check",
+    "reason": "The notice names this brand, kind of food unclear, another variety (74% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 596
+  },
+  "H46": {
+   "verdict": "hold",
+   "code": "all",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (83% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 643
+  },
+  "H02": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 615
+  },
+  "H29": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, kind of food unclear, another variety (91% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (93% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 757
+  },
+  "H59": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, kind of food unclear, another variety (65% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (61% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 736
+  },
+  "H03": {
+   "verdict": "hold",
+   "code": "listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (96% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 591
+  },
+  "H36": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (96% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 644
+  },
+  "H41": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (97% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 659
+  },
+  "H44": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 614
+  },
+  "H54": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 576
+  },
+  "H56": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, kind of food unclear, another variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 657
+  },
+  "H11": {
+   "verdict": "hold",
+   "code": "listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 654
+  },
+  "H52": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, another kind of food, another variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 667
+  },
+  "H57": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, same kind of food, another variety (79% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (79% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 574
+  },
+  "H15": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, another kind of food, another variety (77% sure)"
+   },
+   "challenger": {
+    "decision": "check",
+    "reason": "It could be the recalled product under another name (66%)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 573
+  },
+  "H22": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (91% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (89% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 709
+  },
+  "H45": {
+   "verdict": "hold",
+   "code": "all",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (97% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (96% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 613
+  },
+  "H12": {
+   "verdict": "check",
+   "code": "listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (95% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (89% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 886
+  },
+  "H60": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (96% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 648
+  },
+  "H42": {
+   "verdict": "hold",
+   "code": "all",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 650
+  },
+  "H23": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, kind of food unclear, another variety (89% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (85% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 435
+  },
+  "H58": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "check",
+    "reason": "The notice names this brand, same kind of food, variety unclear (62% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (84% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 724
+  },
+  "H34": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "check",
+    "reason": "The brand is unclear, same kind of food, same variety (66% sure)"
+   },
+   "challenger": {
+    "decision": "check",
+    "reason": "The notice itself does not settle it (66% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 582
+  },
+  "H37": {
+   "verdict": "hold",
+   "code": "listed",
+   "step": "agents",
+   "judge": {
+    "decision": "check",
+    "reason": "The brand is unclear, same kind of food, same variety (66% sure)"
+   },
+   "challenger": {
+    "decision": "check",
+    "reason": "The notice itself does not settle it (66% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 632
+  },
+  "H17": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 553
+  },
+  "H38": {
+   "verdict": "no_match",
+   "code": "not_listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 582
+  },
+  "H47": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, another kind of food, another variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 548
+  },
+  "H31": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, same kind of food, another variety (96% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (88% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 661
+  },
+  "H16": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, another kind of food, another variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 581
+  },
+  "H19": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (55% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (65% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 640
+  },
+  "H21": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (55% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (65% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 573
+  },
+  "H13": {
+   "verdict": "hold",
+   "code": "all",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 577
+  },
+  "H07": {
+   "verdict": "hold",
+   "code": "listed",
+   "step": "agents",
+   "judge": {
+    "decision": "check",
+    "reason": "Another brand, same kind of food, same variety (64% sure)"
+   },
+   "challenger": {
+    "decision": "check",
+    "reason": "The notice itself does not settle it (69% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 551
+  },
+  "H35": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "check",
+    "reason": "Another brand, same kind of food, same variety (64% sure)"
+   },
+   "challenger": {
+    "decision": "check",
+    "reason": "The notice itself does not settle it (69% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 421
+  },
+  "H05": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, another kind of food, another variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (97% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 579
+  },
+  "H27": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (92% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (94% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 619
+  },
+  "H51": {
+   "verdict": "no_match",
+   "code": "not_listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (92% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (94% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 639
+  },
+  "H26": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (91% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (93% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 639
+  },
+  "H48": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, kind of food unclear, same variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (97% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 668
+  },
+  "H55": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, another kind of food, another variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 563
+  },
+  "H32": {
+   "verdict": "hold",
+   "code": "all",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (96% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (98% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 576
+  },
+  "H24": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "check",
+    "reason": "Another brand, same kind of food, same variety (52% sure)"
+   },
+   "challenger": {
+    "decision": "check",
+    "reason": "The notice itself does not settle it (53% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 571
+  },
+  "H33": {
+   "verdict": "check",
+   "code": "not_listed",
+   "step": "agents",
+   "judge": {
+    "decision": "check",
+    "reason": "Another brand, same kind of food, same variety (52% sure)"
+   },
+   "challenger": {
+    "decision": "check",
+    "reason": "The notice itself does not settle it (53% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 685
+  },
+  "H06": {
+   "verdict": "no_match",
+   "code": "not_listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, variety unclear (77% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (82% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 647
+  },
+  "H09": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, variety unclear (77% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (82% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 555
+  },
+  "H50": {
+   "verdict": "hold",
+   "code": "listed",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, variety unclear (77% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (82% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 667
+  },
+  "H10": {
+   "verdict": "check",
+   "code": "listed",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, another kind of food, another variety (86% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (95% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 580
+  },
+  "H14": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "The notice names this brand, another kind of food, another variety (99% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 658
+  },
+  "H28": {
+   "verdict": "check",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "match",
+    "reason": "The notice names this brand, same kind of food, same variety (97% sure)"
+   },
+   "challenger": {
+    "decision": "match",
+    "reason": "The notice itself names this product (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 564
+  },
+  "H43": {
+   "verdict": "no_match",
+   "code": "unknown",
+   "step": "agents",
+   "judge": {
+    "decision": "no_match",
+    "reason": "Another brand, another kind of food, another variety (98% sure)"
+   },
+   "challenger": {
+    "decision": "no_match",
+    "reason": "The notice itself is about something else (99% sure)"
+   },
+   "providers": [
+    "gemini-decision-2",
+    "gemini-decision-2"
+   ],
+   "ms": 521
+  }
+ }
+}
