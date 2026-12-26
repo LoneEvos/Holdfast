@@ -58,7 +58,7 @@ async function turn() {
   while (sent.filter((t) => t > Date.now() - 60_000).length >= PER_MINUTE) await sleep(500);
 }
 
-/** Neither provider could answer because of a limit or a refused key. That says nothing about the app, so it is never scored. */
+/** No provider could answer because of a limit, a refused key or this computer being offline. That says nothing about the app, so it is never scored. */
 class NoAnswer extends Error {}
 
 /** The same tries as a workflow step: three more after 10, 20 and 30 seconds. */
@@ -69,7 +69,7 @@ async function step<T>(call: () => Promise<T>): Promise<T> {
       return await call();
     } catch (e) {
       const why = (e as Error).message;
-      if (/free limit|answered 40[013]|No AI key/.test(why)) throw new NoAnswer(why);
+      if (/free limit|answered 40[013]|No AI key|fetch failed/.test(why)) throw new NoAnswer(why);
       if (tries === 3) throw e;
       await sleep(10_000 * (tries + 1));
     }
