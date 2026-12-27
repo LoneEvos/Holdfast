@@ -2,7 +2,7 @@
 
 **Reads new food recalls, checks a small kitchen's deliveries, dishes and batches for affected products, and puts the stock on hold until a person makes a decision.**
 
-[Open the live app](https://holdfast.teddysteven-g.workers.dev) · [Try to break it](https://holdfast.teddysteven-g.workers.dev/test)
+[Open the live app](https://holdfast.teddysteven-g.workers.dev) · [Try to break it](https://holdfast.teddysteven-g.workers.dev/test) · [Watch the demo video](https://youtu.be/k8w0LxhqEn0) (3 minutes)
 
 ![The start page: three deliveries on hold and one that needs a check, on a shelf behind clear strips](docs/holds.png)
 
@@ -198,3 +198,4 @@ All code, prompts and pictures were made for the Zyrelyx Global AI Hackathon in 
 - **Typeface:** [Geist](https://github.com/vercel/geist-font), SIL Open Font License, in `public/fonts`
 - **Icons:** [Phosphor Icons](https://phosphoricons.com), MIT license
 - **Tools:** TypeScript and Wrangler. The app itself uses no other packages
+- **Demo video:** made with [Unveo](https://unveo.dev), MIT license. Its icons come from [Lucide](https://lucide.dev), ISC license, and [Tabler](https://tabler.io/icons), MIT license. The voice is my own, cleaned with [RNNoise](https://github.com/xiph/rnnoise), BSD license
